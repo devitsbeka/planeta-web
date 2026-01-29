@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>People and Machines - Enterprise AI Automation Platform | PAM</title>
+    <meta name="description" content="PAM brings FAANG-level software infrastructure and AI automation to enterprise organizations. Transform operations with intelligent automation.">
+    <link rel="icon" href="assets/favicon/favicon.xxWKiVhdqu.ico" sizes="32x32">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #010101;
+            color: #FFFFFF;
+            line-height: 1.6;
+        }
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 2rem; }
+
+        /* Header/Nav */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(1,1,1,0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #222;
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 700; color: #FFF; text-decoration: none; letter-spacing: 2px; }
+        .nav-links { display: flex; gap: 2rem; list-style: none; }
+        .nav-links a { color: #CCC; text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+        .nav-links a:hover { color: #FFF; }
+
+        /* Main content */
+        main { margin-top: 80px; min-height: 100vh; }
+
+        /* Hero section */
+        .hero {
+            padding: 8rem 0 4rem;
+            background: linear-gradient(180deg, #010101 0%, #0a0a0a 100%);
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, #FFF 0%, #999 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero p {
+            font-size: 1.5rem;
+            color: #AAA;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+
+        /* Product grid */
+        .section { padding: 4rem 0; }
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            color: #F1F0EA;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        .card {
+            background: #0a0a0a;
+            border: 1px solid #222;
+            border-radius: 12px;
+            padding: 2rem;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        .card:hover {
+            border-color: #444;
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.5);
+        }
+        .card-tag {
+            color: #888;
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+        .card h3 {
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+            color: #FFF;
+        }
+        .card p {
+            color: #AAA;
+            line-height: 1.8;
+        }
+
+        /* Page content */
+        .page-content {
+            padding: 4rem 0;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .page-header {
+            margin-bottom: 3rem;
+            padding: 3rem 0;
+            border-bottom: 1px solid #222;
+        }
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .page-header .subtitle {
+            font-size: 1.25rem;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 1rem;
+        }
+        .page-description {
+            font-size: 1.25rem;
+            color: #AAA;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        /* Features/Qualities */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        .feature {
+            background: #FFFFFF;
+            color: #010101;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+        .feature h4 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: #010101;
+        }
+        .feature p {
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* Applications */
+        .applications {
+            background: #F1F0EA;
+            color: #010101;
+            padding: 4rem 2rem;
+            margin: 4rem 0;
+            border-radius: 12px;
+        }
+        .applications h3 {
+            color: #010101;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .app-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .app-card {
+            background: #FFF;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+        .app-card h4 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: #010101;
+        }
+        .app-card p {
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        footer {
+            background: #000;
+            border-top: 1px solid #222;
+            padding: 3rem 0;
+            margin-top: 4rem;
+            text-align: center;
+        }
+        footer p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        /* Loading state */
+        .loading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 50vh;
+            font-size: 1.5rem;
+            color: #666;
+        }
+
+        /* Utility */
+        .text-center { text-align: center; }
+        .mb-4 { margin-bottom: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/" class="logo" id="nav-logo">PAM</a>
+                <ul class="nav-links">
+                    <li><a href="/platform">Platform</a></li>
+                    <li><a href="/solutions">Solutions</a></li>
+                    <li><a href="/company">Company</a></li>
+                    <li><a href="/mission">Mission</a></li>
+                    <li><a href="/leadership">Leadership</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="app">
+        <div class="loading">Loading PAM Platform...</div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 People and Machines. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const routes = {
+            '/': 'home',
+            '/platform': 'platform',
+            '/lattice': 'lattice',
+            '/ghost': 'ghost',
+            '/bolt': 'bolt',
+            '/altius': 'altius',
+            '/barracuda': 'barracuda',
+            '/fury': 'fury',
+            '/anvil': 'anvil',
+            '/dive-ld': 'dive-ld',
+            '/roadrunner': 'roadrunner',
+            '/copperhead': 'copperhead',
+            '/sentry-tower': 'sentry-tower',
+            '/pulsar': 'pulsar',
+            '/solutions': 'solutions',
+            '/cloud-infrastructure': 'air',
+            '/data-analytics': 'sea',
+            '/ai-ml': 'space',
+            '/enterprise-apps': 'land',
+            '/company': 'company',
+            '/mission': 'mission',
+            '/leadership': 'anduril-leadership'
+        };
+
+        const app = document.getElementById('app');
+
+        function navigate(path) {
+            window.history.pushState({}, '', path);
+            render(path);
+        }
+
+        async function render(path) {
+            const route = routes[path] || 'home';
+
+            if (route === 'home') {
+                renderHome();
+            } else if (route === 'platform') {
+                renderPlatform();
+            } else if (route === 'solutions') {
+                renderSolutions();
+            } else if (route === 'company') {
+                renderCompany();
+            } else {
+                await renderPage(route);
+            }
+        }
+
+        function renderHome() {
+            app.innerHTML = `
+                <section class="hero">
+                    <div class="container">
+                        <h1>People and Machines</h1>
+                        <p>Transform enterprise operations through intelligent automation. PAM brings FAANG-level software infrastructure and AI capabilities to traditional enterprises.</p>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <div class="container">
+                        <h2 class="section-title">Core Platform</h2>
+                        <div class="grid">
+                            <div class="card" onclick="navigate('/lattice')">
+                                <div class="card-tag">Orchestration</div>
+                                <h3>Lattice Platform</h3>
+                                <p>Intelligent orchestration platform managing workflows across multi-cloud and hybrid environments.</p>
+                            </div>
+                        </div>
+
+                        <h2 class="section-title">Products</h2>
+                        <div class="grid">
+                            <div class="card" onclick="navigate('/ghost')">
+                                <div class="card-tag">Workflow Automation</div>
+                                <h3>Ghost Engine</h3>
+                                <p>Autonomous workflow execution engine with intelligent decision-making capabilities.</p>
+                            </div>
+                            <div class="card" onclick="navigate('/bolt')">
+                                <div class="card-tag">Microservices</div>
+                                <h3>Bolt Framework</h3>
+                                <p>Rapid deployment framework for cloud-native microservices with built-in security.</p>
+                            </div>
+                            <div class="card" onclick="navigate('/altius')">
+                                <div class="card-tag">Analytics</div>
+                                <h3>Altius Analytics</h3>
+                                <p>Real-time streaming analytics platform processing millions of events per second.</p>
+                            </div>
+                            <div class="card" onclick="navigate('/barracuda')">
+                                <div class="card-tag">Data Warehouse</div>
+                                <h3>Barracuda Data Lake</h3>
+                                <p>Next-generation data warehouse with sub-second query latency at petabyte scale.</p>
+                            </div>
+                            <div class="card" onclick="navigate('/fury')">
+                                <div class="card-tag">CI/CD</div>
+                                <h3>Fury CI/CD</h3>
+                                <p>Continuous integration and deployment platform with lightning-fast builds.</p>
+                            </div>
+                            <div class="card" onclick="navigate('/anvil')">
+                                <div class="card-tag">Observability</div>
+                                <h3>Anvil Monitor</h3>
+                                <p>Comprehensive observability platform for metrics, logs, and distributed traces.</p>
+                            </div>
+                            <div class="card" onclick="navigate('/dive-ld')">
+                                <div class="card-tag">Infrastructure as Code</div>
+                                <h3>Dive Infrastructure</h3>
+                                <p>Declarative infrastructure management with automatic drift detection.</p>
+                            </div>
+                            <div class="card" onclick="navigate('/roadrunner')">
+                                <div class="card-tag">Deployment</div>
+                                <h3>Roadrunner Deploy</h3>
+                                <p>Zero-downtime deployment system with advanced rollout strategies.</p>
+                            </div>
+                            <div class="card" onclick="navigate('/copperhead')">
+                                <div class="card-tag">API Gateway</div>
+                                <h3>Copperhead Gateway</h3>
+                                <p>High-performance API gateway with intelligent routing and rate limiting.</p>
+                            </div>
+                            <div class="card" onclick="navigate('/sentry-tower')">
+                                <div class="card-tag">Security</div>
+                                <h3>Sentry Guard</h3>
+                                <p>Automated security monitoring and compliance controls across infrastructure.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            `;
+        }
+
+        function renderPlatform() {
+            app.innerHTML = `
+                <section class="hero">
+                    <div class="container">
+                        <h1>Lattice Platform</h1>
+                        <p>Core AI orchestration and automation platform</p>
+                    </div>
+                </section>
+                <section class="section">
+                    <div class="container">
+                        <div class="grid">
+                            <div class="card" onclick="navigate('/lattice')">
+                                <h3>Lattice Core</h3>
+                                <p>Explore the full platform capabilities</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            `;
+        }
+
+        function renderSolutions() {
+            app.innerHTML = `
+                <section class="hero">
+                    <div class="container">
+                        <h1>Solutions</h1>
+                        <p>Enterprise solutions for every domain</p>
+                    </div>
+                </section>
+                <section class="section">
+                    <div class="container">
+                        <div class="grid">
+                            <div class="card" onclick="navigate('/cloud-infrastructure')">
+                                <div class="card-tag">Infrastructure</div>
+                                <h3>Cloud & Infrastructure</h3>
+                                <p>Modern cloud infrastructure automation and management tools.</p>
+                            </div>
+                            <div class="card" onclick="navigate('/data-analytics')">
+                                <div class="card-tag">Data</div>
+                                <h3>Data & Analytics</h3>
+                                <p>Transform raw data into actionable insights at petabyte scale.</p>
+                            </div>
+                            <div class="card" onclick="navigate('/ai-ml')">
+                                <div class="card-tag">AI</div>
+                                <h3>AI & Machine Learning</h3>
+                                <p>Bring AI to every workflow with production-grade reliability.</p>
+                            </div>
+                            <div class="card" onclick="navigate('/enterprise-apps')">
+                                <div class="card-tag">Applications</div>
+                                <h3>Enterprise Applications</h3>
+                                <p>Automate business processes and accelerate digital transformation.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            `;
+        }
+
+        function renderCompany() {
+            app.innerHTML = `
+                <section class="hero">
+                    <div class="container">
+                        <h1>Company</h1>
+                        <p>About People and Machines</p>
+                    </div>
+                </section>
+                <section class="section">
+                    <div class="container">
+                        <div class="grid">
+                            <div class="card" onclick="navigate('/mission')">
+                                <h3>Mission & Values</h3>
+                                <p>Our mission to transform enterprise operations through intelligent automation.</p>
+                            </div>
+                            <div class="card" onclick="navigate('/leadership')">
+                                <h3>Leadership Team</h3>
+                                <p>Meet the team bringing FAANG-level technology to enterprises.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            `;
+        }
+
+        async function renderPage(route) {
+            try {
+                const response = await fetch(`${route}.json`);
+                const data = await response.json();
+
+                let html = `<div class="page-content container">`;
+
+                // Render slices
+                if (data.slices) {
+                    for (const slice of data.slices) {
+                        if (slice._type === 'productHeaderSlice') {
+                            html += renderProductHeader(slice, data.title);
+                        } else if (slice._type === 'productQualitiesSlice') {
+                            html += renderQualities(slice);
+                        } else if (slice._type === 'productApplicationSlice') {
+                            html += renderApplications(slice);
+                        } else if (slice._type === 'productVariationsSlice') {
+                            html += renderVariations(slice);
+                        } else if (slice._type === 'headlineSlice') {
+                            html += renderHeadline(slice);
+                        } else if (slice._type === 'featureSlice') {
+                            html += renderFeatures(slice);
+                        } else if (slice._type === 'peopleSlice') {
+                            html += renderPeople(slice);
+                        }
+                    }
+                }
+
+                html += `</div>`;
+                app.innerHTML = html;
+            } catch (error) {
+                app.innerHTML = `
+                    <div class="page-content container">
+                        <div class="page-header">
+                            <h1>Page Not Found</h1>
+                            <p>The requested page could not be loaded.</p>
+                            <p><a href="/" style="color: #666;">Return to home</a></p>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        function renderProductHeader(slice, title) {
+            const col1Text = slice.column1?.map(b => b.children?.map(c => c.text).join('')).join(' ') || '';
+            const col2Text = slice.column2?.map(b => b.children?.map(c => c.text).join('')).join(' ') || '';
+
+            return `
+                <div class="page-header">
+                    <div class="subtitle">${col1Text}</div>
+                    <h1>${slice.title || title}</h1>
+                    <p class="page-description">${col2Text}</p>
+                </div>
+            `;
+        }
+
+        function renderQualities(slice) {
+            if (!slice.qualities) return '';
+
+            return `
+                <div class="section">
+                    <h3 class="section-title">${slice.title || 'Features'}</h3>
+                    <div class="features-grid">
+                        ${slice.qualities.map(q => `
+                            <div class="feature">
+                                <h4>${q.title}</h4>
+                                <p>${q.description}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderApplications(slice) {
+            if (!slice.applications) return '';
+
+            return `
+                <div class="applications">
+                    <h3>${slice.title || 'Use Cases'}</h3>
+                    <div class="app-grid">
+                        ${slice.applications.map(app => `
+                            <div class="app-card">
+                                <h4>${app.title}</h4>
+                                <p>${app.description}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderVariations(slice) {
+            if (!slice.variations && !slice.products) return '';
+
+            const items = slice.variations || slice.products || [];
+
+            return `
+                <div class="section">
+                    <h3 class="section-title">${slice.title || 'Variants'}</h3>
+                    <div class="features-grid">
+                        ${items.map(v => `
+                            <div class="feature">
+                                <h4>${v.title || v.productTitle || ''}</h4>
+                                <p>${v.description || v.productDescription || ''}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderHeadline(slice) {
+            return `
+                <div class="page-header">
+                    <div class="subtitle">${slice.subheadline || ''}</div>
+                    <h1 class="page-description">${slice.headline || ''}</h1>
+                </div>
+            `;
+        }
+
+        function renderFeatures(slice) {
+            if (!slice.features) return '';
+
+            return `
+                <div class="section">
+                    <div class="features-grid">
+                        ${slice.features.map(f => `
+                            <div class="feature">
+                                <div class="card-tag">${f.subheadline || ''}</div>
+                                <h4>${f.headline}</h4>
+                                <p>${f.description?.map(b => b.children?.map(c => c.text).join('')).join(' ') || ''}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderPeople(slice) {
+            if (!slice.people) return '';
+
+            return `
+                <div class="section">
+                    <h3 class="section-title">${slice.title || 'Team'}</h3>
+                    <div class="features-grid">
+                        ${slice.people.map(p => `
+                            <div class="feature">
+                                <h4>${p.name}</h4>
+                                <div class="card-tag">${p.title || ''}</div>
+                                <p>${p.bio?.map(b => b.children?.map(c => c.text).join('')).join(' ') || ''}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+        }
+
+        // Handle browser navigation
+        window.addEventListener('popstate', () => {
+            render(window.location.pathname);
+        });
+
+        // Handle link clicks
+        document.addEventListener('click', (e) => {
+            if (e.target.tagName === 'A' && e.target.href.startsWith(window.location.origin)) {
+                e.preventDefault();
+                navigate(new URL(e.target.href).pathname);
+            }
+        });
+
+        // Initial render
+        render(window.location.pathname);
+    </script>
+</body>
+</html>

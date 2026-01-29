@@ -1,0 +1,160 @@
+{
+  "_createdAt": "2026-01-12T17:54:59Z",
+  "_id": "c1c86b6c-f9a6-4c94-a798-ec8fc634a099",
+  "_rev": "PKiTyTx1bRP4VxqSFZPov8",
+  "_system": {
+    "base": {
+      "id": "432b562b-c62a-4ba2-bf03-215bd6433b8d",
+      "rev": "r6y3VL5o4hyzrRaEJSIEsy"
+    }
+  },
+  "_type": "page",
+  "_updatedAt": "2026-01-15T19:08:06Z",
+  "category": "none",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "c7eb9b0f737a",
+      "_type": "navColorSlice",
+      "navColorMode": "dark"
+    },
+    {
+      "_key": "b58a82e6f6a9",
+      "_type": "pageHero",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "shortTitle": "PAM",
+      "showIcon": false,
+      "title": "UK Modern Slavery Act"
+    },
+    {
+      "_key": "9ecebbc31173",
+      "_type": "privacySlice",
+      "slices": [
+        {
+          "_key": "7115a54a1ad5",
+          "_type": "horizontalRule",
+          "spacingBottom": "base",
+          "spacingTop": "base"
+        },
+        {
+          "_key": "b5d239ff9ec6",
+          "_type": "twoColumnRichText",
+          "backgroundColor": {
+            "_createdAt": "2025-03-28T19:48:15Z",
+            "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+            "_system": {
+              "base": {
+                "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+                "rev": "7VWAhJjM6fDIh2mauhtJEa"
+              }
+            },
+            "_type": "color",
+            "_updatedAt": "2025-09-03T17:57:51Z",
+            "contrastColor": "#010101",
+            "hex": "#FFFFFF",
+            "name": "White"
+          },
+          "column2": [
+            {
+              "_key": "2ac83a0172d7",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "4c8d1c96066b",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "In accordance with Section 54 of the Modern Slavery Act 2015 of the United Kingdom, People and Machines UK Ltd has issued a statement outlining the steps taken to combat and prevent slavery and human trafficking from taking place within its own operations and supply chains."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "9553510d193a",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "0640d62158eb",
+                  "_type": "span",
+                  "marks": [],
+                  "text": ""
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "1076e3f47c88",
+              "_type": "download",
+              "asset": {
+                "_createdAt": "2025-11-09T00:30:18Z",
+                "_id": "file-5cb5949226479d7ad0072b9f6f4268b0621f7475-pdf",
+                "_rev": "RnQQLMracyPg7O7Lg2wkqW",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2025-11-09T00:30:18Z",
+                "assetId": "5cb5949226479d7ad0072b9f6f4268b0621f7475",
+                "extension": "pdf",
+                "mimeType": "application/pdf",
+                "originalFilename": "PAM UK_Modern Slavery Policy Statement_2025_final.pdf",
+                "path": "files/61nocsj5/production/5cb5949226479d7ad0072b9f6f4268b0621f7475.pdf",
+                "sha1hash": "5cb5949226479d7ad0072b9f6f4268b0621f7475",
+                "size": 204209,
+                "uploadId": "c0shpAs9rzR9gQjOKoM0BM1B7yZjaxb2",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/5cb5949226479d7ad0072b9f6f4268b0621f7475.pdf"
+              },
+              "title": "Modern Slavery Policy General Statement",
+              "useExternalLink": false,
+              "useIcon": true
+            },
+            {
+              "_key": "f0a0201c7054",
+              "_type": "download",
+              "asset": {
+                "_createdAt": "2026-01-12T18:03:10Z",
+                "_id": "file-f098165a92f1764d404dad366564dccf7a20781a-pdf",
+                "_rev": "4fDOFDPUAxdSxfyoV6iV3w",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2026-01-12T18:03:10Z",
+                "assetId": "f098165a92f1764d404dad366564dccf7a20781a",
+                "extension": "pdf",
+                "mimeType": "application/pdf",
+                "originalFilename": "PAM UK_Modern Slavery Transparency Statement_2025.pdf",
+                "path": "files/61nocsj5/production/f098165a92f1764d404dad366564dccf7a20781a.pdf",
+                "sha1hash": "f098165a92f1764d404dad366564dccf7a20781a",
+                "size": 493584,
+                "uploadId": "P0x4OcCkqr2MVFGGDU0JH1zgEkam5fWY",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/f098165a92f1764d404dad366564dccf7a20781a.pdf"
+              },
+              "title": "2025 Modern Slavery Transparency Statement",
+              "useExternalLink": false,
+              "useIcon": true
+            }
+          ],
+          "columnRatio": "ratio-5-7"
+        }
+      ]
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "modern-anti-slavery-policy"
+  },
+  "title": "Modern Anti-Slavery Policy",
+  "path": "modern-anti-slavery-policy"
+}

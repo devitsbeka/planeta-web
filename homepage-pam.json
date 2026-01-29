@@ -1,0 +1,97 @@
+{
+  "_createdAt": "2026-01-27T00:00:00Z",
+  "_id": "pam-home-001",
+  "_rev": "PAM-HOME001",
+  "_type": "page",
+  "_updatedAt": "2026-01-27T00:00:00Z",
+  "category": "",
+  "meta": {
+    "_type": "meta",
+    "description": "Dale helps you navigate your career globally with AI. Create ATS-ready resumes, find jobs worldwide, relocate seamlessly, and advance your career with gamified experiences.",
+    "title": "Dale - AI-Powered Global Employment Platform"
+  },
+  "parent": null,
+  "slices": [
+    {
+      "_key": "nav-slice",
+      "_type": "navColorSlice",
+      "navColorMode": "solid-black"
+    },
+    {
+      "_key": "hero-slice",
+      "_type": "homeHero",
+      "title": "Dale",
+      "subtitle": "AI-Powered Global Employment Platform"
+    },
+    {
+      "_key": "headline-slice",
+      "_type": "headlineSlice",
+      "backgroundColor": {"hex": "#F1F0EA", "name": "Sand"},
+      "headline": "Navigate your career globally with AI. From creating ATS-ready resumes to finding your dream job anywhere in the world, Dale guides you through every step of your employment journey.",
+      "subheadline": "GLOBAL EMPLOYMENT PLATFORM"
+    },
+    {
+      "_key": "products-grid",
+      "_type": "productGrid",
+      "backgroundColor": {"hex": "#010101", "name": "Black"},
+      "title": "Career Solutions",
+      "products": [
+        {
+          "_key": "id-system-card",
+          "title": "ID System",
+          "subtitle": "Identity Verification",
+          "description": "Secure global identity verification and authentication for seamless employment onboarding.",
+          "link": "/id-system"
+        },
+        {
+          "_key": "market-snapshot-card",
+          "title": "Market Snapshot",
+          "subtitle": "Real-Time Market Intelligence",
+          "description": "Live salary data, demand trends, and competitive insights across global job markets.",
+          "link": "/market-snapshot"
+        },
+        {
+          "_key": "signals-card",
+          "title": "Signals",
+          "subtitle": "Career Opportunities",
+          "description": "AI-powered job matching that surfaces perfect-fit opportunities from your professional network.",
+          "link": "/signals"
+        },
+        {
+          "_key": "connect-card",
+          "title": "Connect",
+          "subtitle": "Professional Network",
+          "description": "Build meaningful connections with recruiters, hiring managers, and industry leaders worldwide.",
+          "link": "/connect"
+        },
+        {
+          "_key": "mentor-card",
+          "title": "Mentor",
+          "subtitle": "Career Guidance",
+          "description": "One-on-one mentorship from seasoned professionals to accelerate your career growth.",
+          "link": "/mentor"
+        },
+        {
+          "_key": "relocate-card",
+          "title": "Relocate",
+          "subtitle": "Global Mobility",
+          "description": "White-glove relocation concierge for seamless international career moves.",
+          "link": "/relocate"
+        },
+        {
+          "_key": "retirement-card",
+          "title": "Retirement",
+          "subtitle": "Financial Planning",
+          "description": "Comprehensive retirement planning and wealth management for global professionals.",
+          "link": "/retirement"
+        }
+      ]
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "home"
+  },
+  "title": "Dale",
+  "path": "/"
+}

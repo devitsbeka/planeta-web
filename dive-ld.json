@@ -1,0 +1,164 @@
+{
+  "_createdAt": "2026-01-27T00:00:00Z",
+  "_id": "pam-dive-001",
+  "_rev": "PAM-DIV001",
+  "_type": "page",
+  "_updatedAt": "2026-01-27T00:00:00Z",
+  "category": "product",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "header-slice",
+      "_type": "productHeaderSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "column1": [
+        {
+          "_key": "col1-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span1",
+              "_type": "span",
+              "marks": [],
+              "text": "Infrastructure as Code Platform"
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "col1-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span2",
+              "_type": "span",
+              "marks": [],
+              "text": "[IaC]"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "column2": [
+        {
+          "_key": "col2-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span3",
+              "_type": "span",
+              "marks": [],
+              "text": "Dive Infrastructure enables declarative infrastructure management with automatic drift detection and self-healing capabilities."
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "col2-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span4",
+              "_type": "span",
+              "marks": [],
+              "text": "Define your entire cloud infrastructure as code and let Dive handle provisioning, updates, and compliance across AWS, Azure, GCP, and on-premise environments."
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        }
+      ],
+      "title": "Dive Infrastructure"
+    },
+    {
+      "_key": "qualities-slice",
+      "_type": "productQualitiesSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "cardColor": {
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "qualities": [
+        {
+          "_key": "qual-1",
+          "_type": "productQuality",
+          "description": "Write infrastructure definitions in YAML, JSON, or Python. Rich type system prevents misconfigurations before deployment.",
+          "title": "Declarative Configuration"
+        },
+        {
+          "_key": "qual-2",
+          "_type": "productQuality",
+          "description": "Continuous monitoring detects configuration drift and automatically remediates to maintain desired state. Audit trail tracks all infrastructure changes.",
+          "title": "Drift Detection & Remediation"
+        },
+        {
+          "_key": "qual-3",
+          "_type": "productQuality",
+          "description": "Deploy across AWS, Azure, GCP, Kubernetes, and on-premise with unified syntax. Abstract cloud-specific details while maintaining full provider capabilities.",
+          "title": "Multi-Cloud Support"
+        },
+        {
+          "_key": "qual-4",
+          "_type": "productQuality",
+          "description": "Preview changes before applying with detailed diff views. Automated rollback on failures ensures infrastructure stability.",
+          "title": "Safe Deployments"
+        }
+      ],
+      "title": "Infrastructure Management"
+    },
+    {
+      "_key": "applications-slice",
+      "_type": "productApplicationSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "applications": [
+        {
+          "_key": "app-1",
+          "_type": "productApplication",
+          "description": "Provision entire environments from code with repeatable, versioned configurations. Dev, staging, and production parity guaranteed.",
+          "title": "Environment Provisioning"
+        },
+        {
+          "_key": "app-2",
+          "_type": "productApplication",
+          "description": "Integrate infrastructure changes into CI/CD pipelines. Automated testing and validation before production deployment.",
+          "title": "GitOps Workflows"
+        },
+        {
+          "_key": "app-3",
+          "_type": "productApplication",
+          "description": "Built-in compliance policies for SOC 2, HIPAA, PCI-DSS. Automatic enforcement of security best practices and organizational standards.",
+          "title": "Compliance & Security"
+        }
+      ],
+      "title": "Use Cases"
+    },
+    {
+      "_key": "spacer-slice",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "xxl"
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "dive-ld"
+  },
+  "title": "Dive Infrastructure LD",
+  "path": "dive-ld"
+}

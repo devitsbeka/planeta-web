@@ -1,0 +1,1242 @@
+{
+  "_createdAt": "2025-09-26T00:01:48Z",
+  "_id": "23f19b19-7764-4076-b423-edfdd6116036",
+  "_rev": "t0noUj7T9ZkKWYUByH80tl",
+  "_system": {
+    "base": {
+      "id": "23f19b19-7764-4076-b423-edfdd6116036",
+      "rev": "04lJrnLiR37Jb1hD8BBERC"
+    }
+  },
+  "_type": "page",
+  "_updatedAt": "2025-11-21T01:14:11Z",
+  "category": "",
+  "excludeFromSearch": false,
+  "parent": null,
+  "slices": [
+    {
+      "_key": "26c327041a9f",
+      "_type": "productHeaderSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "column1": [
+        {
+          "_key": "ef4b72d8a33a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b459db26d43d",
+              "_type": "span",
+              "marks": [],
+              "text": "X/KU-Band Radar "
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "4a14566cee88",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "abe6033af1cc",
+              "_type": "span",
+              "marks": [],
+              "text": ""
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "49ef6550d923",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "945fbb5bbc67",
+              "_type": "span",
+              "marks": [],
+              "text": "[SENSOR]"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "column2": [
+        {
+          "_key": "99ce183e8d51",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8a47d77657ff",
+              "_type": "span",
+              "marks": [],
+              "text": "Spark is a dual band, hemispheric radar purpose-built for on-the-move sensing of both fast, low vehicle threats and slow, high air threats in a single package. "
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        }
+      ],
+      "media": [
+        {
+          "_key": "7e021de4560d",
+          "_type": "videoWithMeta",
+          "asset": {
+            "_createdAt": "2025-11-20T06:06:44Z",
+            "_id": "file-1d52bc6503764c3c620dab8ecfc02cc4fd880beb-mp4",
+            "_rev": "qFb22GbNaBfWG51jcBaLER",
+            "_type": "sanity.fileAsset",
+            "_updatedAt": "2025-11-20T06:07:31Z",
+            "assetId": "1d52bc6503764c3c620dab8ecfc02cc4fd880beb",
+            "duration": 10.927583,
+            "extension": "mp4",
+            "height": 1080,
+            "mimeType": "video/mp4",
+            "optimized": [
+              {
+                "_key": "38162e7f17b3",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-11-20T06:07:24Z",
+                  "_id": "file-2a7b49af6a52a3eb925f99d50b17060ab9b9fa3e-mp4",
+                  "_rev": "xegIpuks1wSCscM9vERKbP",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-12-11T00:12:41Z",
+                  "assetId": "2a7b49af6a52a3eb925f99d50b17060ab9b9fa3e",
+                  "duration": 10.927583,
+                  "extension": "mp4",
+                  "height": 1080,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "xegIpuks1wSCscM9vERLpD",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Spark_Masthead_V2_autooptimized_1920x1080.mp4",
+                  "path": "files/61nocsj5/production/2a7b49af6a52a3eb925f99d50b17060ab9b9fa3e.mp4",
+                  "sha1hash": "2a7b49af6a52a3eb925f99d50b17060ab9b9fa3e",
+                  "size": 3271423,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-0f5f2789d15ac22d66e840f5f0c8247fbdb57d17-1920x1080-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "6b7hEKdZ9opPQNHUsVfraqa0AKiM8VSD",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/2a7b49af6a52a3eb925f99d50b17060ab9b9fa3e.mp4",
+                  "width": 1920
+                }
+              },
+              {
+                "_key": "7f64f1da8aa3",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-11-20T06:07:27Z",
+                  "_id": "file-010ea619ad14c4a3bf3f59ed3845a677627075ff-mp4",
+                  "_rev": "xegIpuks1wSCscM9vERKbP",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-12-11T00:12:41Z",
+                  "assetId": "010ea619ad14c4a3bf3f59ed3845a677627075ff",
+                  "duration": 10.927583,
+                  "extension": "mp4",
+                  "height": 720,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "xegIpuks1wSCscM9vERS3p",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Spark_Masthead_V2_autooptimized_1280x720.mp4",
+                  "path": "files/61nocsj5/production/010ea619ad14c4a3bf3f59ed3845a677627075ff.mp4",
+                  "sha1hash": "010ea619ad14c4a3bf3f59ed3845a677627075ff",
+                  "size": 1255507,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-0f5f2789d15ac22d66e840f5f0c8247fbdb57d17-1920x1080-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "iSqOSiZ8Elsm1cyWREzrUv8pvt90u5Et",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/010ea619ad14c4a3bf3f59ed3845a677627075ff.mp4",
+                  "width": 1280
+                }
+              }
+            ],
+            "originalFilename": "2025_Spark_Masthead_V2.mp4",
+            "path": "files/61nocsj5/production/1d52bc6503764c3c620dab8ecfc02cc4fd880beb.mp4",
+            "processingCompleted": "2025-11-20T06:07:31.117Z",
+            "processingStarted": "2025-11-20T06:06:48.163Z",
+            "processingStatus": "completed",
+            "sha1hash": "1d52bc6503764c3c620dab8ecfc02cc4fd880beb",
+            "size": 21313624,
+            "thumbnail": {
+              "_type": "image",
+              "asset": {
+                "_createdAt": "2025-11-20T06:06:59Z",
+                "_id": "image-0f5f2789d15ac22d66e840f5f0c8247fbdb57d17-1920x1080-png",
+                "_rev": "OOVdaG20VLKOE3xcKyvTNg",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-11-20T06:06:59Z",
+                "assetId": "0f5f2789d15ac22d66e840f5f0c8247fbdb57d17",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "blurHash": "MDB42J~n?Y%H%KM}t7WBM|j[?aV[RkM|Rk",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.7777777777777777,
+                    "height": 1080,
+                    "width": 1920
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAACZklEQVR4nB3CC1OaAAAAYP7KsjoVX4DIQyFegi8IxBLNR5piCYiatWnNWs+1tVXTylV366furu8+4OCwvj+qj8ftL2Oz16+ZdnnXqVhu3Rk0a61Niid9UCiM4zF2LUziGEsqm2K1lW93q3t2E7j+YZ1fWmdn7tep+3niHB71JtPB8clofDzc6dTYFAuRMZSOYxwTxPFADI0m8DibSClSub4BPDy5t/eDq5uDgyO37XSaVqfl7Jmu1bL3io1aUpUJgcW4NYxjAji2CsGrYcgHwTBJ0CIPzF+7D8/25U+7028qW8V0cSNTMrLlUrZUShtFXtNwQcBYhuC5II6vhKGVELQKIT4kBsYw4PXdWbzZ599bFXNDLCi8vi4UVKGgCXqe1/N0LodQFEpRBMcGUMwDhpbAoCcQWg5GloMR4GnR/zNzj6atQlXl1DSjZj5mGTXHqDIpiSEUjaAoQhLeSOST17/k9Xt8oMcHLnlB4O6+9+u3e3xiFmoqoyRpWaRlkZKlj6kYz/phGISgUAz1Q5A/EgmjUZTAERwPIijw/Oo+v7gXN2ZxW6bSDCkxZIol0xyR5okUjzCUH4aD0ShM4EicIGiKTyV1I59TZXKNAd7e3bd//du7XdPS0xqfEBIERxHCGsbTKJsIExiIRGOJBCWwjCSwIp9Zz27vbKn6epymgcWLs/jrzubOxXW7NyhvVbViOa8bak7LSjmRSbKcxCt5WTc03dCyakbRlUa7WjDyYkYCHufW49yezez7B/vyqjudOmffRqenw8mkN9zv2L1mf2AORrtOv212tysNo96qDA9tq29WGqX/VrfWINPxQR0AAAAASUVORK5CYII=",
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#3c4c43",
+                      "foreground": "#fff",
+                      "population": 5.67,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#484a39",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#a0a276",
+                      "foreground": "#000",
+                      "population": 6.19,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#bcbfac",
+                      "foreground": "#000",
+                      "population": 0.02,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c2c5b4",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#a0a276",
+                      "foreground": "#000",
+                      "population": 6.19,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#8a8f6f",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "0fa70b7a-6705-4d5e-a0ae-ddeb2be2702e.png",
+                "path": "images/61nocsj5/production/0f5f2789d15ac22d66e840f5f0c8247fbdb57d17-1920x1080.png",
+                "sha1hash": "0f5f2789d15ac22d66e840f5f0c8247fbdb57d17",
+                "size": 791387,
+                "uploadId": "2ZPjSLworLYFrnzhk5KPKtrnRYeGKdUC",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/0f5f2789d15ac22d66e840f5f0c8247fbdb57d17-1920x1080.png"
+              }
+            },
+            "uploadId": "GpVCzzbwkN0ouZr6gEdppS2qndVIgUjc",
+            "url": "https://cdn.sanity.io/files/61nocsj5/production/1d52bc6503764c3c620dab8ecfc02cc4fd880beb.mp4",
+            "width": 1920
+          }
+        }
+      ],
+      "title": "Spark",
+      "video": {
+        "_type": "videoWithMeta",
+        "asset": {
+          "_createdAt": "2025-07-02T20:24:34Z",
+          "_id": "file-5c74a2b0aaa5dc322aa6ee3bf55fd84672fac519-mp4",
+          "_rev": "D4r3X4EzJ2A1fTpCRny0eu",
+          "_system": {
+            "base": {
+              "id": "file-5c74a2b0aaa5dc322aa6ee3bf55fd84672fac519-mp4",
+              "rev": "1jtCdTkcaAd0i2szlHJtT5"
+            }
+          },
+          "_type": "sanity.fileAsset",
+          "_updatedAt": "2025-07-03T14:50:08Z",
+          "assetId": "5c74a2b0aaa5dc322aa6ee3bf55fd84672fac519",
+          "duration": 12.095417,
+          "extension": "mp4",
+          "height": 1080,
+          "mimeType": "video/mp4",
+          "optimized": [
+            {
+              "_key": "cd9cd679fe92",
+              "_type": "videoWithMeta",
+              "asset": {
+                "_createdAt": "2025-07-02T20:25:08Z",
+                "_id": "file-95c0d57e49c3dc468dcc836f9cfc3d59d9910ff4-mp4",
+                "_rev": "NHQt83J1WoMv22VJca4N0m",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2025-07-11T22:31:11Z",
+                "assetId": "95c0d57e49c3dc468dcc836f9cfc3d59d9910ff4",
+                "duration": 12.095417,
+                "extension": "mp4",
+                "height": 1080,
+                "mimeType": "video/mp4",
+                "opt": {
+                  "media": {
+                    "tags": [
+                      {
+                        "_key": "NHQt83J1WoMv22VJca4Tnp",
+                        "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                        "_type": "reference",
+                        "_weak": true
+                      }
+                    ]
+                  }
+                },
+                "originalFilename": "2025_Spyglass_Masthead-V1_autooptimized_1920x1080.mp4",
+                "path": "files/61nocsj5/production/95c0d57e49c3dc468dcc836f9cfc3d59d9910ff4.mp4",
+                "sha1hash": "95c0d57e49c3dc468dcc836f9cfc3d59d9910ff4",
+                "size": 1998300,
+                "thumbnail": {
+                  "_type": "image",
+                  "asset": {
+                    "_ref": "image-abfa56431af8bda79323a6a01ce6654397165511-1920x1080-png",
+                    "_type": "reference"
+                  }
+                },
+                "uploadId": "DkiQEEyXZgSkut7BqXSndy6qJoiiVFPM",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/95c0d57e49c3dc468dcc836f9cfc3d59d9910ff4.mp4",
+                "width": 1920
+              }
+            },
+            {
+              "_key": "49c87a0094a2",
+              "_type": "videoWithMeta",
+              "asset": {
+                "_createdAt": "2025-07-02T20:25:11Z",
+                "_id": "file-1752bac0b7d160d7d8de08b1468ac2efea4e53f8-mp4",
+                "_rev": "NHQt83J1WoMv22VJca4N0m",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2025-07-11T22:31:11Z",
+                "assetId": "1752bac0b7d160d7d8de08b1468ac2efea4e53f8",
+                "duration": 12.095417,
+                "extension": "mp4",
+                "height": 720,
+                "mimeType": "video/mp4",
+                "opt": {
+                  "media": {
+                    "tags": [
+                      {
+                        "_key": "NHQt83J1WoMv22VJca4TZB",
+                        "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                        "_type": "reference",
+                        "_weak": true
+                      }
+                    ]
+                  }
+                },
+                "originalFilename": "2025_Spyglass_Masthead-V1_autooptimized_1280x720.mp4",
+                "path": "files/61nocsj5/production/1752bac0b7d160d7d8de08b1468ac2efea4e53f8.mp4",
+                "sha1hash": "1752bac0b7d160d7d8de08b1468ac2efea4e53f8",
+                "size": 690511,
+                "thumbnail": {
+                  "_type": "image",
+                  "asset": {
+                    "_ref": "image-abfa56431af8bda79323a6a01ce6654397165511-1920x1080-png",
+                    "_type": "reference"
+                  }
+                },
+                "uploadId": "o1IFdd8eEfiCRahSkJ8JIdY4YpmIK2YQ",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/1752bac0b7d160d7d8de08b1468ac2efea4e53f8.mp4",
+                "width": 1280
+              }
+            }
+          ],
+          "originalFilename": "2025_Spyglass_Masthead-V1.mp4",
+          "path": "files/61nocsj5/production/5c74a2b0aaa5dc322aa6ee3bf55fd84672fac519.mp4",
+          "processingCompleted": "2025-07-03T14:50:08.628Z",
+          "processingStarted": "2025-07-03T14:49:33.552Z",
+          "processingStatus": "completed",
+          "sha1hash": "5c74a2b0aaa5dc322aa6ee3bf55fd84672fac519",
+          "size": 15141001,
+          "thumbnail": {
+            "_type": "image",
+            "asset": {
+              "_createdAt": "2025-07-02T20:24:47Z",
+              "_id": "image-abfa56431af8bda79323a6a01ce6654397165511-1920x1080-png",
+              "_rev": "1jtCdTkcaAd0i2szlbf0TH",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-07-03T14:49:39Z",
+              "assetId": "abfa56431af8bda79323a6a01ce6654397165511",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "MUI=V^xuIVRjxu?wRjofofWB4ojZj[ofRj",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.7777777777777777,
+                  "height": 1080,
+                  "width": 1920
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAACY0lEQVR4nD3NWU8TQQAA4P0rHEo5RVM1kkDFHliIvGhifPGICYixAZVgLDdE0IIKmhgJaXqwvbZ7z87sMbO7ne6WbfFPGU00+d4/JluSchW1yGksj0qCXpaMqmTWZLOmWP9VJKsimWXRLAnGGY+KdVSowVwVMLmqUuQAy8OyqFdls65aPMCiRiRk/+VIyBGgzWs2p2KWRwUOsAIqiwYr6AzLg7IIqxLiVIPXLAliRSfAdKDlItzQCUX4D4ipBPFJvnL0M8/WgQBJHVhMRQI1BfJAF6GpGkQzHYhdnbiWQ7HbJNQj1CfUt6kvacbe4fH6boblJERcYNkMpwAeQAnqqmEhTAzbsdwGaVCHNl3Pa/h+o9WirRZ23WzxbGkl/W59sy7Lruc5lDICUGSoAR0hyzQJxq5tU9f1Gk2/6QeeH/h+4LfaLd3UPx5+fvx8biWdVjUlaPtB4DEyEFUoQwOY+F9Miec7QUAvOs1Opxm0m+fn1HHNXD77+u1yem1NUYUgoJ02ZWS5AgCHIG8ZErFUG2sNB3nUaPv4okV+nZO2jy1DKZfy346/pBaX5l6++nSQKRSyslhhjr5msqffa6VTsZZT+CIQWSSXTVAlkLNR3UF1U62c/Diem5+fnrk3fjs2FonFkrMPHj5KpVJMcvb+k6fPlt8sbqyubG+8391a3dtZz3zYPNjfPtjfyext7W6tvVhYmLiTCA1e7e0b6g2NXBoYDQ2Hw7cmma7Q6MCV6zfGJsYno5FYYjI+FU3cjU8l48npeHImmpyOJKZuRqIj4bHQ8LWevqGunv7uy0Pd/aO9g+Hf+0GQYS44ijIAAAAASUVORK5CYII=",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#2b333e",
+                    "foreground": "#fff",
+                    "population": 3.18,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#0b141f",
+                    "foreground": "#fff",
+                    "population": 0.08,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#acb3ba",
+                    "foreground": "#000",
+                    "population": 10.5,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#acb3ba",
+                    "foreground": "#000",
+                    "population": 10.5,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#9db9dc",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#847c7a",
+                    "foreground": "#fff",
+                    "population": 0.01,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#4279bc",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "a10fdfb2-a3e5-4d8c-aecd-595b09cea2b4.png",
+              "path": "images/61nocsj5/production/abfa56431af8bda79323a6a01ce6654397165511-1920x1080.png",
+              "sha1hash": "abfa56431af8bda79323a6a01ce6654397165511",
+              "size": 829312,
+              "uploadId": "lAMxVYfW2VrSJmfk1YLCH8w5RjFNOs7C",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/abfa56431af8bda79323a6a01ce6654397165511-1920x1080.png"
+            }
+          },
+          "uploadId": "U8gl35rYf8PrfuANnXkFUsyjEdgyS1pq",
+          "url": "https://cdn.sanity.io/files/61nocsj5/production/5c74a2b0aaa5dc322aa6ee3bf55fd84672fac519.mp4",
+          "width": 1920
+        }
+      }
+    },
+    {
+      "_key": "3c83fa571892",
+      "_type": "productVariationsSlice",
+      "products": [
+        {
+          "_key": "43c058ca6cb8",
+          "_type": "product",
+          "characteristics": [
+            {
+              "_key": "37cde00795fa",
+              "_type": "characteristic",
+              "label": "RADIO FREQUENCY ",
+              "value": "X/Ku-band"
+            },
+            {
+              "_key": "2748bc0ef3f7",
+              "_type": "characteristic",
+              "label": "SCAN VOLUME ",
+              "value": "Hemispheric "
+            },
+            {
+              "_key": "7e1c2fbaf5a2",
+              "_type": "characteristic",
+              "label": "DETECTION RANGE",
+              "value": " Group 1 UAS (10km); Group 3 UAS (18km); Ground Vehicle (12km)"
+            },
+            {
+              "_key": "a4ab03330be4",
+              "_type": "characteristic",
+              "label": "DIMENSIONS ",
+              "value": "20\" x 13\" x 5\""
+            }
+          ],
+          "productImage": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-10-16T19:21:10Z",
+              "_id": "image-3c3e9c8ac367fa7115871ce3bbcf9169077babca-4000x2659-png",
+              "_rev": "d0sAC9qCB78kRtjFyDjFhx",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-10-16T19:21:10Z",
+              "assetId": "3c3e9c8ac367fa7115871ce3bbcf9169077babca",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.504324934185784,
+                  "height": 2659,
+                  "width": 4000
+                },
+                "hasAlpha": true,
+                "isOpaque": false,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#444444",
+                    "foreground": "#fff",
+                    "population": 0.17,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#424242",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#666666",
+                    "foreground": "#fff",
+                    "population": 0.47,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#4c4c4c",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bcbcbc",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#666666",
+                    "foreground": "#fff",
+                    "population": 0.47,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7f7f7f",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "SPARK.png",
+              "path": "images/61nocsj5/production/3c3e9c8ac367fa7115871ce3bbcf9169077babca-4000x2659.png",
+              "sha1hash": "3c3e9c8ac367fa7115871ce3bbcf9169077babca",
+              "size": 2179573,
+              "uploadId": "rVE37n9lLqhEHzHUrJvB6RSuzY2BCfAi",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/3c3e9c8ac367fa7115871ce3bbcf9169077babca-4000x2659.png"
+            }
+          },
+          "productTitle": "Spark"
+        }
+      ],
+      "title": " "
+    },
+    {
+      "_key": "f70f9dec174a",
+      "_type": "productQualitiesSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "cardColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "qualities": [
+        {
+          "_key": "ae34e72d889b",
+          "_type": "productQuality",
+          "description": "Low RF signature while providing the precision and performance to support vehicle self-protection measures in harsh environments. Simple to mount, integrate, and maintain in a compact and rugged form factor. \n",
+          "media": [
+            {
+              "_key": "00035c2aa1d4",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-11-19T01:56:50Z",
+                "_id": "image-173cfc8a3390b1a210e1436ca708c0dba14df76c-5968x3979-jpg",
+                "_rev": "cxYZiU7Nl5zdkSk2OLZhaR",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-11-19T01:56:50Z",
+                "assetId": "173cfc8a3390b1a210e1436ca708c0dba14df76c",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.4998743402865042,
+                    "height": 3979,
+                    "width": 5968
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4a4c38",
+                      "foreground": "#fff",
+                      "population": 4.86,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#585b29",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4a4c38",
+                      "foreground": "#fff",
+                      "population": 4.86,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#d3d4c1",
+                      "foreground": "#000",
+                      "population": 0.56,
+                      "title": "#000"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#ebecfc",
+                      "foreground": "#000",
+                      "population": 0.03,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#9c8c5c",
+                      "foreground": "#fff",
+                      "population": 0.01,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#a7ac4e",
+                      "foreground": "#000",
+                      "population": 1,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "2025-PAM-GDELS-ManueverProtection-8.jpg",
+                "path": "images/61nocsj5/production/173cfc8a3390b1a210e1436ca708c0dba14df76c-5968x3979.jpg",
+                "sha1hash": "173cfc8a3390b1a210e1436ca708c0dba14df76c",
+                "size": 11135203,
+                "uploadId": "M3Np0yZgs6Z2kuLuI32g12ayLDtaKcc1",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/173cfc8a3390b1a210e1436ca708c0dba14df76c-5968x3979.jpg"
+              }
+            }
+          ],
+          "title": "Optimized for Expeditionary Applications "
+        },
+        {
+          "_key": "9e33d0e00881",
+          "_type": "productQuality",
+          "description": "On-radar software extends detection range for true hemispheric sensing, enabling vehicles to self-protect from top-attack threats. ",
+          "media": [
+            {
+              "_key": "099cb9a1d6e9",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-11-19T01:57:26Z",
+                "_id": "image-6d8a515588a64a46edcfac0ee59d5964440ea3d3-6000x4000-jpg",
+                "_rev": "vF70CHcCgVKNA9cU1tyGL8",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-11-19T01:57:26Z",
+                "assetId": "6d8a515588a64a46edcfac0ee59d5964440ea3d3",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.5,
+                    "height": 4000,
+                    "width": 6000
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c3d",
+                      "foreground": "#fff",
+                      "population": 7.85,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#2b6cb1",
+                      "foreground": "#fff",
+                      "population": 0.03,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c3d",
+                      "foreground": "#fff",
+                      "population": 7.85,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c3d0dc",
+                      "foreground": "#000",
+                      "population": 6.45,
+                      "title": "#000"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#52a6f0",
+                      "foreground": "#fff",
+                      "population": 0.01,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#5b8cb0",
+                      "foreground": "#fff",
+                      "population": 0.04,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#3885c3",
+                      "foreground": "#fff",
+                      "population": 2.06,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "2025-PAM-GDELS-ManueverProtection-5.jpg",
+                "path": "images/61nocsj5/production/6d8a515588a64a46edcfac0ee59d5964440ea3d3-6000x4000.jpg",
+                "sha1hash": "6d8a515588a64a46edcfac0ee59d5964440ea3d3",
+                "size": 12588690,
+                "uploadId": "wrSeW3rx1YKkwyvTaN2bMEhmuaXI3dJE",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/6d8a515588a64a46edcfac0ee59d5964440ea3d3-6000x4000.jpg"
+              }
+            }
+          ],
+          "title": "Improved Awareness & Reaction Time "
+        },
+        {
+          "_key": "c0f17ce382ab",
+          "_type": "productQuality",
+          "description": "Advanced signal processing algorithms provide high-precision, real-time data that improves targeting and fully automates the kill chain for soft and hard-kill effectors. \n",
+          "media": [
+            {
+              "_key": "33adf26ab40c",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-11-19T01:57:44Z",
+                "_id": "image-46a41967166818e67630f957abe66534da510e99-6000x4000-jpg",
+                "_rev": "vF70CHcCgVKNA9cU1tyGaI",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-11-19T01:57:44Z",
+                "assetId": "46a41967166818e67630f957abe66534da510e99",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.5,
+                    "height": 4000,
+                    "width": 6000
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#33454e",
+                      "foreground": "#fff",
+                      "population": 0.12,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#1c243c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#acbed3",
+                      "foreground": "#000",
+                      "population": 3.26,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#acbed3",
+                      "foreground": "#000",
+                      "population": 3.26,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#bacbe4",
+                      "foreground": "#000",
+                      "population": 0.03,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#73808f",
+                      "foreground": "#fff",
+                      "population": 0.16,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#5168ad",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "2025-PAM-GDELS-ManueverProtection-7.jpg",
+                "path": "images/61nocsj5/production/46a41967166818e67630f957abe66534da510e99-6000x4000.jpg",
+                "sha1hash": "46a41967166818e67630f957abe66534da510e99",
+                "size": 12754172,
+                "uploadId": "AQqsSRo3jJu02zjK1wD7wgGDAcLB4BUB",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/46a41967166818e67630f957abe66534da510e99-6000x4000.jpg"
+              }
+            }
+          ],
+          "title": "Autonomous Defeat "
+        }
+      ],
+      "title": "Build Qualities"
+    },
+    {
+      "_key": "0f2bcca0d35b",
+      "_type": "productApplicationSlice",
+      "applications": [
+        {
+          "_key": "a1dbf8ffd9c7",
+          "_type": "productApplicationBlock",
+          "media": [
+            {
+              "_key": "030893e8cefa",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-11-19T01:57:26Z",
+                "_id": "image-6d8a515588a64a46edcfac0ee59d5964440ea3d3-6000x4000-jpg",
+                "_rev": "vF70CHcCgVKNA9cU1tyGL8",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-11-19T01:57:26Z",
+                "assetId": "6d8a515588a64a46edcfac0ee59d5964440ea3d3",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.5,
+                    "height": 4000,
+                    "width": 6000
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c3d",
+                      "foreground": "#fff",
+                      "population": 7.85,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#2b6cb1",
+                      "foreground": "#fff",
+                      "population": 0.03,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c3d",
+                      "foreground": "#fff",
+                      "population": 7.85,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c3d0dc",
+                      "foreground": "#000",
+                      "population": 6.45,
+                      "title": "#000"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#52a6f0",
+                      "foreground": "#fff",
+                      "population": 0.01,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#5b8cb0",
+                      "foreground": "#fff",
+                      "population": 0.04,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#3885c3",
+                      "foreground": "#fff",
+                      "population": 2.06,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "2025-PAM-GDELS-ManueverProtection-5.jpg",
+                "path": "images/61nocsj5/production/6d8a515588a64a46edcfac0ee59d5964440ea3d3-6000x4000.jpg",
+                "sha1hash": "6d8a515588a64a46edcfac0ee59d5964440ea3d3",
+                "size": 12588690,
+                "uploadId": "wrSeW3rx1YKkwyvTaN2bMEhmuaXI3dJE",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/6d8a515588a64a46edcfac0ee59d5964440ea3d3-6000x4000.jpg"
+              }
+            }
+          ],
+          "text": [
+            {
+              "_key": "133e42cbf59f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "054cc4b964c0",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "On-the-Move (OTM) UAS & Ballistic Sensing"
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "22bb16f79c3c",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "4b3aec0146b9",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "M-SHORAD for Formation Based Defense"
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "22cf59669599",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ce3013a8e075",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Ground Target Sensing "
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "25bfd1842d89",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "9d6a02d5cba3",
+                  "_type": "span",
+                  "marks": [],
+                  "text": ""
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Defense"
+        },
+        {
+          "_key": "3413254fcb54",
+          "_type": "productApplicationBlock",
+          "media": [
+            {
+              "_key": "7ef2052d2832",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-11-19T01:59:27Z",
+                "_id": "image-ab3a88843244825702d9b656c3a1ff6cca09682a-5683x3789-jpg",
+                "_rev": "a3Cu574FX0sxgfGRb6k9z2",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-11-19T01:59:27Z",
+                "assetId": "ab3a88843244825702d9b656c3a1ff6cca09682a",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.4998680390604382,
+                    "height": 3789,
+                    "width": 5683
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#34505d",
+                      "foreground": "#fff",
+                      "population": 0.19,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#0d0d04",
+                      "foreground": "#fff",
+                      "population": 1.09,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#e0dbd1",
+                      "foreground": "#000",
+                      "population": 1.2,
+                      "title": "#000"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#e0dbd1",
+                      "foreground": "#000",
+                      "population": 1.2,
+                      "title": "#000"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#dfdf99",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7e8199",
+                      "foreground": "#fff",
+                      "population": 0.01,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c2c33c",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "2025-PAM-GDELS-ManueverProtection-5.jpg",
+                "path": "images/61nocsj5/production/ab3a88843244825702d9b656c3a1ff6cca09682a-5683x3789.jpg",
+                "sha1hash": "ab3a88843244825702d9b656c3a1ff6cca09682a",
+                "size": 11516916,
+                "uploadId": "GKrGoWirMAYTzoffZrplSqiXSzjtDWfa",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/ab3a88843244825702d9b656c3a1ff6cca09682a-5683x3789.jpg"
+              }
+            }
+          ],
+          "text": [
+            {
+              "_key": "6ebfdaeaf077",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "20045d4e13eb",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Civil On-the-Move (OTM) Counter-UAS Detection "
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Commercial"
+        }
+      ],
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      }
+    },
+    {
+      "_key": "99eab9d484f2",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "xxl"
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "spark"
+  },
+  "title": "Spark",
+  "path": "spark"
+}

@@ -1,0 +1,187 @@
+{
+  "_createdAt": "2026-01-27T00:00:00Z",
+  "_id": "pam-copperhead-001",
+  "_rev": "PAM-COP001",
+  "_type": "page",
+  "_updatedAt": "2026-01-27T00:00:00Z",
+  "category": "product",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "header-slice",
+      "_type": "productHeaderSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "column1": [
+        {
+          "_key": "col1-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span1",
+              "_type": "span",
+              "marks": [],
+              "text": "API Gateway & Management Platform"
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "col1-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span2",
+              "_type": "span",
+              "marks": [],
+              "text": "[AGM]"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "column2": [
+        {
+          "_key": "col2-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span3",
+              "_type": "span",
+              "marks": [],
+              "text": "Copperhead provides high-performance API gateway capabilities with intelligent routing, rate limiting, and comprehensive API lifecycle management."
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "col2-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span4",
+              "_type": "span",
+              "marks": [],
+              "text": "Secure, scale, and monitor your APIs with built-in authentication, traffic management, and real-time analytics for internal and external API consumers."
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        }
+      ],
+      "title": "Copperhead API Gateway"
+    },
+    {
+      "_key": "variations-slice",
+      "_type": "productVariationsSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "variations": [
+        {
+          "_key": "var-100",
+          "_type": "productVariation",
+          "description": "Entry-level API gateway for startups and small teams. Handles 100K requests/min with essential features including rate limiting, authentication, and basic analytics.",
+          "title": "Copperhead 100"
+        },
+        {
+          "_key": "var-500",
+          "_type": "productVariation",
+          "description": "Enterprise API gateway for high-traffic applications. Scales to 1M+ requests/min with advanced features including GraphQL federation, custom plugins, and multi-region deployment.",
+          "title": "Copperhead 500"
+        }
+      ],
+      "title": "Gateway Tiers"
+    },
+    {
+      "_key": "qualities-slice",
+      "_type": "productQualitiesSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "cardColor": {
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "qualities": [
+        {
+          "_key": "qual-1",
+          "_type": "productQuality",
+          "description": "<3ms p99 latency with intelligent request routing and load balancing. Built on Rust for maximum performance and reliability.",
+          "title": "High Performance"
+        },
+        {
+          "_key": "qual-2",
+          "_type": "productQuality",
+          "description": "OAuth 2.0, JWT, API keys, and custom authentication providers. Fine-grained authorization policies with role-based access control.",
+          "title": "Security & Authentication"
+        },
+        {
+          "_key": "qual-3",
+          "_type": "productQuality",
+          "description": "Per-endpoint rate limiting with burst handling. Prevent abuse and ensure fair usage across API consumers.",
+          "title": "Rate Limiting & Quotas"
+        },
+        {
+          "_key": "qual-4",
+          "_type": "productQuality",
+          "description": "Real-time API metrics, latency tracking, and error monitoring. Integration with Anvil Monitor for comprehensive observability.",
+          "title": "API Analytics"
+        }
+      ],
+      "title": "Gateway Features"
+    },
+    {
+      "_key": "applications-slice",
+      "_type": "productApplicationSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "applications": [
+        {
+          "_key": "app-1",
+          "_type": "productApplication",
+          "description": "Expose internal microservices through a unified API layer. Version management, request transformation, and protocol translation.",
+          "title": "API Management"
+        },
+        {
+          "_key": "app-2",
+          "_type": "productApplication",
+          "description": "Federate multiple GraphQL services into a unified gateway. Automatic schema stitching and optimized query execution.",
+          "title": "GraphQL Federation"
+        },
+        {
+          "_key": "app-3",
+          "_type": "productApplication",
+          "description": "Monetize APIs with built-in metering and billing integration. Track usage per customer and enforce subscription limits.",
+          "title": "API Monetization"
+        }
+      ],
+      "title": "Use Cases"
+    },
+    {
+      "_key": "spacer-slice",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "xxl"
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "copperhead"
+  },
+  "title": "Copperhead API Gateway",
+  "path": "copperhead"
+}

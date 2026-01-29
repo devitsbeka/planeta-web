@@ -1,0 +1,118 @@
+{
+  "_createdAt": "2026-01-27T00:00:00Z",
+  "_id": "dale-career-001",
+  "_rev": "DALE-CR001",
+  "_type": "page",
+  "_updatedAt": "2026-01-27T00:00:00Z",
+  "category": "solution",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "nav-slice",
+      "_type": "navColorSlice",
+      "navColorMode": "dark"
+    },
+    {
+      "_key": "hero-slice",
+      "_type": "pageHero",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "shortTitle": "Career Services",
+      "title": "Professional Career Development"
+    },
+    {
+      "_key": "headline-slice",
+      "_type": "headlineSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "headline": "Accelerate your career growth with expert guidance. Dale's career services provide personalized coaching, skills development, and strategic planning to help you achieve your professional goals.",
+      "subheadline": "CAREER DEVELOPMENT"
+    },
+    {
+      "_key": "products-section",
+      "_type": "featureSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "features": [
+        {
+          "_key": "feat-coaching",
+          "_type": "featureSliceBlock",
+          "headline": "1-on-1 Career Coaching",
+          "subheadline": "EXPERT GUIDANCE",
+          "description": [
+            {
+              "_key": "desc-1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-1",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Work directly with experienced career coaches who provide personalized strategies for advancement. Get insights on salary negotiation, career pivots, and leadership development."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "feat-skills",
+          "_type": "featureSliceBlock",
+          "headline": "Skills Assessment",
+          "subheadline": "IDENTIFY STRENGTHS",
+          "description": [
+            {
+              "_key": "desc-2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-2",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Comprehensive skills evaluation identifies your strengths and gaps. Receive personalized learning recommendations to build in-demand capabilities that boost your marketability."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "feat-interview-prep",
+          "_type": "featureSliceBlock",
+          "headline": "Interview Preparation",
+          "subheadline": "ACE YOUR INTERVIEWS",
+          "description": [
+            {
+              "_key": "desc-3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-3",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Practice with AI-powered mock interviews tailored to your target role and industry. Get real-time feedback on your responses, body language, and communication skills."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "career-services"
+  },
+  "title": "Career Services",
+  "path": "career-services"
+}

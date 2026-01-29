@@ -1,0 +1,66 @@
+// Seamless Video Carousel for Dale Hero Section
+(function() {
+    const videos = [
+        '/assets/video/whale.webm',
+        '/assets/video/skate.webm',
+        '/assets/video/woman.webm',
+        '/assets/video/earth.webm'
+    ];
+
+    // Start with a random video instead of always starting at 0
+    let currentIndex = Math.floor(Math.random() * videos.length);
+    let videoElement = null;
+    let initialized = false;
+    
+    function init() {
+        if (initialized) return;
+        
+        videoElement = document.querySelector('video');
+        if (!videoElement) {
+            setTimeout(init, 500);
+            return;
+        }
+        
+        initialized = true;
+
+        console.log('Found video element, setting up carousel');
+        console.log('Starting with random video #' + currentIndex + ': ' + videos[currentIndex]);
+
+        // Replace the source with random video
+        videoElement.src = videos[currentIndex];
+        videoElement.muted = true;
+        videoElement.autoplay = true;
+        videoElement.playsInline = true;
+        videoElement.load();
+        videoElement.play().then(() => {
+            console.log('First video playing');
+        }).catch(e => {
+            console.log('Play error:', e);
+        });
+        
+        // Listen for video end to switch to next
+        videoElement.addEventListener('ended', playNextVideo);
+        
+        console.log('Video carousel ready');
+    }
+    
+    function playNextVideo() {
+        currentIndex = (currentIndex + 1) % videos.length;
+        var nextVideo = videos[currentIndex];
+        console.log('Playing next video: ' + nextVideo);
+        
+        videoElement.src = nextVideo;
+        videoElement.load();
+        videoElement.play().catch(e => console.log('Play error:', e));
+    }
+    
+    // Initialize
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+    } else {
+        init();
+    }
+    setTimeout(init, 500);
+    setTimeout(init, 1000);
+    setTimeout(init, 2000);
+})();

@@ -1,0 +1,118 @@
+{
+  "_createdAt": "2026-01-27T00:00:00Z",
+  "_id": "dale-jobsearch-001",
+  "_rev": "DALE-JS001",
+  "_type": "page",
+  "_updatedAt": "2026-01-27T00:00:00Z",
+  "category": "solution",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "nav-slice",
+      "_type": "navColorSlice",
+      "navColorMode": "dark"
+    },
+    {
+      "_key": "hero-slice",
+      "_type": "pageHero",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "shortTitle": "Job Search",
+      "title": "Global Job Search Platform"
+    },
+    {
+      "_key": "headline-slice",
+      "_type": "headlineSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "headline": "Find your perfect role anywhere in the world. Dale's AI-powered job search connects you with opportunities across industries, locations, and experience levels—matching your skills to the right positions.",
+      "subheadline": "JOB SEARCH SOLUTIONS"
+    },
+    {
+      "_key": "products-section",
+      "_type": "featureSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "features": [
+        {
+          "_key": "feat-smart-matching",
+          "_type": "featureSliceBlock",
+          "headline": "Smart Job Matching",
+          "subheadline": "AI-POWERED SEARCH",
+          "description": [
+            {
+              "_key": "desc-1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-1",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Advanced AI algorithms analyze your skills, experience, and preferences to surface the most relevant opportunities. Get matched with jobs that align with your career goals and earning potential."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "feat-global-reach",
+          "_type": "featureSliceBlock",
+          "headline": "Global Opportunities",
+          "subheadline": "WORLDWIDE ACCESS",
+          "description": [
+            {
+              "_key": "desc-2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-2",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Access job openings from over 190 countries. Whether you're seeking remote work or international relocation, Dale connects you with employers actively hiring global talent."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "feat-application-tracking",
+          "_type": "featureSliceBlock",
+          "headline": "Application Tracking",
+          "subheadline": "ORGANIZED WORKFLOW",
+          "description": [
+            {
+              "_key": "desc-3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-3",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Track all your job applications in one place. Get real-time updates on application status, interview scheduling, and employer responses. Never miss an opportunity."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "job-search"
+  },
+  "title": "Job Search",
+  "path": "job-search"
+}

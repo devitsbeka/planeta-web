@@ -1,0 +1,2383 @@
+{
+  "_createdAt": "2025-05-01T14:35:28Z",
+  "_id": "d0694438-eb62-4035-829d-1f366f2f5546",
+  "_rev": "cxYZiU7Nl5zdkSk2OLZmRD",
+  "_system": {
+    "base": {
+      "id": "d0694438-eb62-4035-829d-1f366f2f5546",
+      "rev": "cxYZiU7Nl5zdkSk2OKVMQZ"
+    }
+  },
+  "_type": "page",
+  "_updatedAt": "2025-11-19T01:57:05Z",
+  "category": "product",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "c3b9fb04bb62",
+      "_type": "productHeaderSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "column1": [
+        {
+          "_key": "dbb0b0cd4e03",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c987ebb58c51",
+              "_type": "span",
+              "marks": [],
+              "text": "Electromagnetic Warfare"
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "6c2a1fd4f3ad",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ef962ebc444b",
+              "_type": "span",
+              "marks": [],
+              "text": ""
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a18996647360",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "bcae79878421",
+              "_type": "span",
+              "marks": [],
+              "text": "[EW]"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "column2": [
+        {
+          "_key": "190bfdbbd7d0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d0d802a6db8a",
+              "_type": "span",
+              "marks": [],
+              "text": "Pulsar is a family of software-defined Electromagnetic Warfare (EW) systems that leverages AI at the edge to rapidly adapt to emerging threats in hours to days, not months to years."
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        }
+      ],
+      "media": [
+        {
+          "_key": "0b01c1b34c41",
+          "_type": "videoWithMeta",
+          "asset": {
+            "_createdAt": "2025-06-04T22:09:31Z",
+            "_id": "file-bab72b4ba5ad51d1dc062aa005beb7290e25fbbd-mp4",
+            "_rev": "6Bn3nBUMkG0O7G05wtqW5Z",
+            "_type": "sanity.fileAsset",
+            "_updatedAt": "2025-06-06T03:32:59Z",
+            "assetId": "bab72b4ba5ad51d1dc062aa005beb7290e25fbbd",
+            "duration": 24.024,
+            "extension": "mp4",
+            "height": 1080,
+            "mimeType": "video/mp4",
+            "optimized": [
+              {
+                "_key": "324af6c31f53",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-06-06T03:32:57Z",
+                  "_id": "file-3d11d889970b07f80143496217a3d602789cb247-mp4",
+                  "_rev": "NHQt83J1WoMv22VJca4N0m",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-07-11T22:31:11Z",
+                  "assetId": "3d11d889970b07f80143496217a3d602789cb247",
+                  "duration": 24.024,
+                  "extension": "mp4",
+                  "height": 1080,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "NHQt83J1WoMv22VJca4YaO",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Pulsar-Family_Masthead_autooptimized_1920x1080.mp4",
+                  "path": "files/61nocsj5/production/3d11d889970b07f80143496217a3d602789cb247.mp4",
+                  "sha1hash": "3d11d889970b07f80143496217a3d602789cb247",
+                  "size": 6367714,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-b78fcd2a11d35a1a1de5bc0b2eecd1f4c88555e7-1920x1080-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "AJuKRgm3FhTWiRPc6Wphc76BtJRbqBXB",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/3d11d889970b07f80143496217a3d602789cb247.mp4",
+                  "width": 1920
+                }
+              },
+              {
+                "_key": "4652f46ec417",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-06-06T03:32:56Z",
+                  "_id": "file-26dfb23b86bc9276b6f006f50dce1c3ece7e0073-mp4",
+                  "_rev": "NHQt83J1WoMv22VJca4N0m",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-07-11T22:31:11Z",
+                  "assetId": "26dfb23b86bc9276b6f006f50dce1c3ece7e0073",
+                  "duration": 24.024,
+                  "extension": "mp4",
+                  "height": 720,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "NHQt83J1WoMv22VJca4QCU",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Pulsar-Family_Masthead_autooptimized_1280x720.mp4",
+                  "path": "files/61nocsj5/production/26dfb23b86bc9276b6f006f50dce1c3ece7e0073.mp4",
+                  "sha1hash": "26dfb23b86bc9276b6f006f50dce1c3ece7e0073",
+                  "size": 3325538,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-eca8b6e67ee03484eaa1a5ef5c9d6c0e7c489775-1280x720-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "bMEBhhBKKL7SIvLxT3dZ4Q342vwlXHT7",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/26dfb23b86bc9276b6f006f50dce1c3ece7e0073.mp4",
+                  "width": 1280
+                }
+              }
+            ],
+            "originalFilename": "2025_Pulsar-Family_Masthead.mp4",
+            "path": "files/61nocsj5/production/bab72b4ba5ad51d1dc062aa005beb7290e25fbbd.mp4",
+            "sha1hash": "bab72b4ba5ad51d1dc062aa005beb7290e25fbbd",
+            "size": 9139167,
+            "thumbnail": {
+              "_type": "image",
+              "asset": {
+                "_createdAt": "2025-06-04T22:09:39Z",
+                "_id": "image-cffdce84bcd7893dd2c206f1afeb9b2bf05c2228-1920x1080-png",
+                "_rev": "tx4qBzF693e3MRewHNjEVa",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-04T22:09:39Z",
+                "assetId": "cffdce84bcd7893dd2c206f1afeb9b2bf05c2228",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "blurHash": "M5F5:I048^8^0000-oS7?a%L00R4?b_N^+",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.7777777777777777,
+                    "height": 1080,
+                    "width": 1920
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAACgElEQVR4nAXBh1LaAAAA0PyS13rFOiAYCSTMhJVBCFNGGIoMjRCRcexRFESoVUJKB7V3HZ7aeifYD+t7gEYNMbTN7yJITIWhmziyadfLKVzJWCDWpgqyOn6PqGU9lSN3Nm7f85kCNOIlVAEK5pwosPHmlRYGbZjaYoAwLaSFQYN6E9dumXVyi0HOklAibCodupq5UOUwwEedMY816DAGaV3IgQBrq6+QHdCOo04SYwirSa836RDCrKdsRrtZY8OVHhrOcFSNjzSz++U0l4t60wFmz2OLsSZAtQPjJowm7bs+bzwaC+yG/D5/hOOSiUSUCzsIjLGh+7tUMcU1swdnhUxXSBQTwWPOLURYgCAZmmasVrvb5eN5IZ8v5XJ5QSiUS9UcL7gZp5u05pPcoJL90CpIvfJ166Sd269muCYfARxOL0kxOG4Nh6Pn50NJmklTaTqVpKnUbXVcDOuwWhpC+vtV55fY+3nTvR03xO7pZYUflNIAZqENJovBiKdSR/P57fPzYrlc/nt5eVkupqLIMk6zXtc+zTzMLp6+jh5mgzux921Un3ROxzUe0GGURosjqDEePxAnH+9+3z/cP/7987R4XkzFqYNyGFGkmc/cfxo+fhndSf0fN735ZWPSLYzrx4DRwqIGGwzradp1IhQbtXar0T5717++mjTqLTNmQWFNNpW47nfEQXs2bM3Hnc/D+qRbGNV4ADEQahTfku+AoArH7ISdoUini/WFQzEX69sGVUol7HEHDtNHxSw/qBem5zWxVx7Vcr18ElBAOhDSyt6CKyuy16vrMpl8fUOpUMDbEKJQqNbW5ApQg5vpgD+YzyT6VeF9q3BRzXbzyUo6/B8JvSERjHPjpAAAAABJRU5ErkJggg==",
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4b453a",
+                      "foreground": "#fff",
+                      "population": 6.93,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4e4135",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#b9a798",
+                      "foreground": "#000",
+                      "population": 8.06,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#b9a798",
+                      "foreground": "#000",
+                      "population": 8.06,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c9bbb0",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#99887b",
+                      "foreground": "#fff",
+                      "population": 6.46,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#977d67",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "e8d042dc-04f0-4897-a48d-b648c61f8f1f.png",
+                "path": "images/61nocsj5/production/cffdce84bcd7893dd2c206f1afeb9b2bf05c2228-1920x1080.png",
+                "sha1hash": "cffdce84bcd7893dd2c206f1afeb9b2bf05c2228",
+                "size": 892842,
+                "uploadId": "VEVJGWMH1jyKmLbhhl52ptxMW0dau93M",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/cffdce84bcd7893dd2c206f1afeb9b2bf05c2228-1920x1080.png"
+              }
+            },
+            "uploadId": "BD6y91k3wNpGJtNRYCGeGoZEsEz9yxGS",
+            "url": "https://cdn.sanity.io/files/61nocsj5/production/bab72b4ba5ad51d1dc062aa005beb7290e25fbbd.mp4",
+            "width": 1920
+          }
+        }
+      ],
+      "title": "Pulsar",
+      "video": {
+        "_type": "videoWithMeta",
+        "asset": {
+          "_createdAt": "2025-06-04T22:09:31Z",
+          "_id": "file-bab72b4ba5ad51d1dc062aa005beb7290e25fbbd-mp4",
+          "_rev": "6Bn3nBUMkG0O7G05wtqW5Z",
+          "_type": "sanity.fileAsset",
+          "_updatedAt": "2025-06-06T03:32:59Z",
+          "assetId": "bab72b4ba5ad51d1dc062aa005beb7290e25fbbd",
+          "duration": 24.024,
+          "extension": "mp4",
+          "height": 1080,
+          "mimeType": "video/mp4",
+          "optimized": [
+            {
+              "_key": "324af6c31f53",
+              "_type": "videoWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-06T03:32:57Z",
+                "_id": "file-3d11d889970b07f80143496217a3d602789cb247-mp4",
+                "_rev": "NHQt83J1WoMv22VJca4N0m",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2025-07-11T22:31:11Z",
+                "assetId": "3d11d889970b07f80143496217a3d602789cb247",
+                "duration": 24.024,
+                "extension": "mp4",
+                "height": 1080,
+                "mimeType": "video/mp4",
+                "opt": {
+                  "media": {
+                    "tags": [
+                      {
+                        "_key": "NHQt83J1WoMv22VJca4YaO",
+                        "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                        "_type": "reference",
+                        "_weak": true
+                      }
+                    ]
+                  }
+                },
+                "originalFilename": "2025_Pulsar-Family_Masthead_autooptimized_1920x1080.mp4",
+                "path": "files/61nocsj5/production/3d11d889970b07f80143496217a3d602789cb247.mp4",
+                "sha1hash": "3d11d889970b07f80143496217a3d602789cb247",
+                "size": 6367714,
+                "thumbnail": {
+                  "_type": "image",
+                  "asset": {
+                    "_ref": "image-b78fcd2a11d35a1a1de5bc0b2eecd1f4c88555e7-1920x1080-png",
+                    "_type": "reference"
+                  }
+                },
+                "uploadId": "AJuKRgm3FhTWiRPc6Wphc76BtJRbqBXB",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/3d11d889970b07f80143496217a3d602789cb247.mp4",
+                "width": 1920
+              }
+            },
+            {
+              "_key": "4652f46ec417",
+              "_type": "videoWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-06T03:32:56Z",
+                "_id": "file-26dfb23b86bc9276b6f006f50dce1c3ece7e0073-mp4",
+                "_rev": "NHQt83J1WoMv22VJca4N0m",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2025-07-11T22:31:11Z",
+                "assetId": "26dfb23b86bc9276b6f006f50dce1c3ece7e0073",
+                "duration": 24.024,
+                "extension": "mp4",
+                "height": 720,
+                "mimeType": "video/mp4",
+                "opt": {
+                  "media": {
+                    "tags": [
+                      {
+                        "_key": "NHQt83J1WoMv22VJca4QCU",
+                        "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                        "_type": "reference",
+                        "_weak": true
+                      }
+                    ]
+                  }
+                },
+                "originalFilename": "2025_Pulsar-Family_Masthead_autooptimized_1280x720.mp4",
+                "path": "files/61nocsj5/production/26dfb23b86bc9276b6f006f50dce1c3ece7e0073.mp4",
+                "sha1hash": "26dfb23b86bc9276b6f006f50dce1c3ece7e0073",
+                "size": 3325538,
+                "thumbnail": {
+                  "_type": "image",
+                  "asset": {
+                    "_ref": "image-eca8b6e67ee03484eaa1a5ef5c9d6c0e7c489775-1280x720-png",
+                    "_type": "reference"
+                  }
+                },
+                "uploadId": "bMEBhhBKKL7SIvLxT3dZ4Q342vwlXHT7",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/26dfb23b86bc9276b6f006f50dce1c3ece7e0073.mp4",
+                "width": 1280
+              }
+            }
+          ],
+          "originalFilename": "2025_Pulsar-Family_Masthead.mp4",
+          "path": "files/61nocsj5/production/bab72b4ba5ad51d1dc062aa005beb7290e25fbbd.mp4",
+          "sha1hash": "bab72b4ba5ad51d1dc062aa005beb7290e25fbbd",
+          "size": 9139167,
+          "thumbnail": {
+            "_type": "image",
+            "asset": {
+              "_createdAt": "2025-06-04T22:09:39Z",
+              "_id": "image-cffdce84bcd7893dd2c206f1afeb9b2bf05c2228-1920x1080-png",
+              "_rev": "tx4qBzF693e3MRewHNjEVa",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-06-04T22:09:39Z",
+              "assetId": "cffdce84bcd7893dd2c206f1afeb9b2bf05c2228",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "M5F5:I048^8^0000-oS7?a%L00R4?b_N^+",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.7777777777777777,
+                  "height": 1080,
+                  "width": 1920
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAACgElEQVR4nAXBh1LaAAAA0PyS13rFOiAYCSTMhJVBCFNGGIoMjRCRcexRFESoVUJKB7V3HZ7aeifYD+t7gEYNMbTN7yJITIWhmziyadfLKVzJWCDWpgqyOn6PqGU9lSN3Nm7f85kCNOIlVAEK5pwosPHmlRYGbZjaYoAwLaSFQYN6E9dumXVyi0HOklAibCodupq5UOUwwEedMY816DAGaV3IgQBrq6+QHdCOo04SYwirSa836RDCrKdsRrtZY8OVHhrOcFSNjzSz++U0l4t60wFmz2OLsSZAtQPjJowm7bs+bzwaC+yG/D5/hOOSiUSUCzsIjLGh+7tUMcU1swdnhUxXSBQTwWPOLURYgCAZmmasVrvb5eN5IZ8v5XJ5QSiUS9UcL7gZp5u05pPcoJL90CpIvfJ166Sd269muCYfARxOL0kxOG4Nh6Pn50NJmklTaTqVpKnUbXVcDOuwWhpC+vtV55fY+3nTvR03xO7pZYUflNIAZqENJovBiKdSR/P57fPzYrlc/nt5eVkupqLIMk6zXtc+zTzMLp6+jh5mgzux921Un3ROxzUe0GGURosjqDEePxAnH+9+3z/cP/7987R4XkzFqYNyGFGkmc/cfxo+fhndSf0fN735ZWPSLYzrx4DRwqIGGwzradp1IhQbtXar0T5717++mjTqLTNmQWFNNpW47nfEQXs2bM3Hnc/D+qRbGNV4ADEQahTfku+AoArH7ISdoUini/WFQzEX69sGVUol7HEHDtNHxSw/qBem5zWxVx7Vcr18ElBAOhDSyt6CKyuy16vrMpl8fUOpUMDbEKJQqNbW5ApQg5vpgD+YzyT6VeF9q3BRzXbzyUo6/B8JvSERjHPjpAAAAABJRU5ErkJggg==",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#4b453a",
+                    "foreground": "#fff",
+                    "population": 6.93,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#4e4135",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b9a798",
+                    "foreground": "#000",
+                    "population": 8.06,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b9a798",
+                    "foreground": "#000",
+                    "population": 8.06,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c9bbb0",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#99887b",
+                    "foreground": "#fff",
+                    "population": 6.46,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#977d67",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "e8d042dc-04f0-4897-a48d-b648c61f8f1f.png",
+              "path": "images/61nocsj5/production/cffdce84bcd7893dd2c206f1afeb9b2bf05c2228-1920x1080.png",
+              "sha1hash": "cffdce84bcd7893dd2c206f1afeb9b2bf05c2228",
+              "size": 892842,
+              "uploadId": "VEVJGWMH1jyKmLbhhl52ptxMW0dau93M",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/cffdce84bcd7893dd2c206f1afeb9b2bf05c2228-1920x1080.png"
+            }
+          },
+          "uploadId": "BD6y91k3wNpGJtNRYCGeGoZEsEz9yxGS",
+          "url": "https://cdn.sanity.io/files/61nocsj5/production/bab72b4ba5ad51d1dc062aa005beb7290e25fbbd.mp4",
+          "width": 1920
+        }
+      }
+    },
+    {
+      "_key": "239d02c8785a",
+      "_type": "productVariationsSlice",
+      "products": [
+        {
+          "_key": "c5e3d0362e35c105e56449c6e1aa983c",
+          "_type": "product",
+          "characteristics": [
+            {
+              "_key": "9b9af14743af",
+              "_type": "characteristic",
+              "label": "Fixed Site ",
+              "value": "360° or Directional Detect & Denial "
+            },
+            {
+              "_key": "ca109fc44ca4",
+              "_type": "characteristic",
+              "label": "Environmental",
+              "value": "IP65, MIL-STD-810H​"
+            },
+            {
+              "_key": "ddc3d437fad5",
+              "_type": "characteristic",
+              "label": "Weight",
+              "value": "184 lbs"
+            },
+            {
+              "_key": "8c8bdc32298e",
+              "_type": "characteristic",
+              "label": "Dimensions",
+              "value": "11” L x 11” W x 18.7” H"
+            }
+          ],
+          "productDescription": "Pulsar in a fixed-site configuration offers 360-degree or directional detection and denial and enables customized coverage for the conditions and environment. Multiple Pulsars can be networked together to provide adaptable and comprehensive coverage based on environment and mission requirements. ​",
+          "productImage": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-07-16T18:33:19Z",
+              "_id": "image-9d701da3047c960f4b320411e343e5a4c91cb8b5-4000x2659-png",
+              "_rev": "kFQNc6AL9mHPiFq5aXSJvX",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-07-16T18:33:19Z",
+              "assetId": "9d701da3047c960f4b320411e343e5a4c91cb8b5",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.504324934185784,
+                  "height": 2659,
+                  "width": 4000
+                },
+                "hasAlpha": true,
+                "isOpaque": false,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#414141",
+                    "foreground": "#fff",
+                    "population": 1.91,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#0c0c04",
+                    "foreground": "#fff",
+                    "population": 0.05,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#414141",
+                    "foreground": "#fff",
+                    "population": 1.91,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#a7a7a7",
+                    "foreground": "#000",
+                    "population": 0.01,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#dddd9b",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#000"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#747473",
+                    "foreground": "#fff",
+                    "population": 1.14,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bfbf3f",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "PULSAR FIXED SITE SINGLE CORE.png",
+              "path": "images/61nocsj5/production/9d701da3047c960f4b320411e343e5a4c91cb8b5-4000x2659.png",
+              "sha1hash": "9d701da3047c960f4b320411e343e5a4c91cb8b5",
+              "size": 2109649,
+              "uploadId": "YBOpdF2ukfWzzgonJK7X3Ece45QljPrx",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/9d701da3047c960f4b320411e343e5a4c91cb8b5-4000x2659.png"
+            }
+          },
+          "productTitle": "Pulsar"
+        },
+        {
+          "_key": "d6bd5eaceeaf",
+          "_type": "product",
+          "characteristics": [
+            {
+              "_key": "1ace4bce080f",
+              "_type": "characteristic",
+              "label": "Lite",
+              "value": "Man-Portable Expeditionary, Bolt-On Aircraft Survivability"
+            },
+            {
+              "_key": "be60f2495be9",
+              "_type": "characteristic",
+              "label": "Environmental",
+              "value": "MIL-STD-810H​"
+            },
+            {
+              "_key": "628bfb8e4bf5",
+              "_type": "characteristic",
+              "label": "Weight",
+              "value": "< 25 lbs"
+            },
+            {
+              "_key": "4667b62c9a00",
+              "_type": "characteristic",
+              "label": "Dimensions",
+              "value": "16” L x 14” W x 8.5” H"
+            }
+          ],
+          "productDescription": "Pulsar-L is a compact, lightweight EW system that brings software-defined, AI-enabled EW capability to every warfighter.  It can be configured to support dismounted operations, expeditionary fixed site deployments, vehicle operations, and roll-on, roll-off aircraft survivability missions",
+          "productImage": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-06-09T21:00:44Z",
+              "_id": "image-f424c91ee7b77e33d227c6a0dac1c40308ac244b-4000x2659-png",
+              "_rev": "T0U3Nwz4AsE7r2IN40d4uK",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-06-09T21:00:44Z",
+              "assetId": "f424c91ee7b77e33d227c6a0dac1c40308ac244b",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.504324934185784,
+                  "height": 2659,
+                  "width": 4000
+                },
+                "hasAlpha": true,
+                "isOpaque": false,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#444444",
+                    "foreground": "#fff",
+                    "population": 0.38,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#424242",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#444444",
+                    "foreground": "#fff",
+                    "population": 0.38,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#acacac",
+                    "foreground": "#000",
+                    "population": 0.06,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bcbcbc",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7c7c7c",
+                    "foreground": "#fff",
+                    "population": 0.23,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7f7f7f",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "PULSAR L SIDE.png",
+              "path": "images/61nocsj5/production/f424c91ee7b77e33d227c6a0dac1c40308ac244b-4000x2659.png",
+              "sha1hash": "f424c91ee7b77e33d227c6a0dac1c40308ac244b",
+              "size": 2194279,
+              "uploadId": "c6SYFDfOaGzEMe4JK1HFx6SVh9gFNgXa",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/f424c91ee7b77e33d227c6a0dac1c40308ac244b-4000x2659.png"
+            },
+            "crop": {
+              "_type": "sanity.imageCrop",
+              "bottom": 0.18272313566564907,
+              "left": 0.24359481273450856,
+              "right": 0.24960821207855402,
+              "top": 0.20406802576944902
+            },
+            "hotspot": {
+              "_type": "sanity.imageHotspot",
+              "height": 0.6132088385649019,
+              "width": 0.5067969751869374,
+              "x": 0.4969933003279773,
+              "y": 0.5106724450518999
+            }
+          },
+          "productTitle": "Pulsar-L"
+        },
+        {
+          "_key": "5878221ad6a5",
+          "_type": "product",
+          "characteristics": [
+            {
+              "_key": "8dc70e74933e",
+              "_type": "characteristic",
+              "label": "Vehicles & Vessels",
+              "value": "Mounted Via Standard NATO"
+            },
+            {
+              "_key": "13a0796a9567",
+              "_type": "characteristic",
+              "label": "Environmental",
+              "value": "IP65"
+            },
+            {
+              "_key": "03d44499d83a",
+              "_type": "characteristic",
+              "label": "Weight ",
+              "value": "68.5 lbs"
+            },
+            {
+              "_key": "4d0a8c5fdc66",
+              "_type": "characteristic",
+              "label": "Dimensions ",
+              "value": "11” L x 11” W x 18.7” H"
+            }
+          ],
+          "productDescription": "Pulsar-V is a ground vehicle variant for Pulsar that can be mounted and integrated into a variety of vehicles leveraging a standard NATO mount. ​",
+          "productImage": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-06-09T21:00:55Z",
+              "_id": "image-478b50dbef78c1a37f84c05d278634a59cd5ad17-4000x2659-png",
+              "_rev": "JbcYEUlxq1VrWXe8kX0689",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-06-09T21:00:55Z",
+              "assetId": "478b50dbef78c1a37f84c05d278634a59cd5ad17",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.504324934185784,
+                  "height": 2659,
+                  "width": 4000
+                },
+                "hasAlpha": true,
+                "isOpaque": false,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3f3f3f",
+                    "foreground": "#fff",
+                    "population": 0.28,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#424242",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3f3f3f",
+                    "foreground": "#fff",
+                    "population": 0.28,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#4c4c4c",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bcbcbc",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7d7d7d",
+                    "foreground": "#fff",
+                    "population": 0.19,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7f7f7f",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "PULSAR V.png",
+              "path": "images/61nocsj5/production/478b50dbef78c1a37f84c05d278634a59cd5ad17-4000x2659.png",
+              "sha1hash": "478b50dbef78c1a37f84c05d278634a59cd5ad17",
+              "size": 575107,
+              "uploadId": "CCxOFjfxJSD8MjuKPyxNmaeR4c2EyIxa",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/478b50dbef78c1a37f84c05d278634a59cd5ad17-4000x2659.png"
+            },
+            "crop": {
+              "_type": "sanity.imageCrop",
+              "bottom": 0.06533146912221335,
+              "left": 0.3343867149694595,
+              "right": 0.3867971400038619,
+              "top": 0.11548830054691876
+            },
+            "hotspot": {
+              "_type": "sanity.imageHotspot",
+              "height": 0.819180230330868,
+              "width": 0.2788161450266786,
+              "x": 0.4737947874827988,
+              "y": 0.5250784157123527
+            }
+          },
+          "productTitle": "Pulsar-V"
+        },
+        {
+          "_key": "6d97bc9edd99",
+          "_type": "product",
+          "characteristics": [
+            {
+              "_key": "91861db924ff",
+              "_type": "characteristic",
+              "label": "Airborne",
+              "value": "Payload For Autonomous Air Vehicles"
+            },
+            {
+              "_key": "986e86b6a1a8",
+              "_type": "characteristic",
+              "label": "Environmental",
+              "value": "MIL-STD-810H​"
+            },
+            {
+              "_key": "c11bb28d79f2",
+              "_type": "characteristic",
+              "label": "Weight",
+              "value": "4.1 lbs"
+            },
+            {
+              "_key": "08e72f2d22b6",
+              "_type": "characteristic",
+              "label": "Dimensions ",
+              "value": "7.5\" L x 4.3\" W x 2.4\" H"
+            }
+          ],
+          "productDescription": "Pulsar-A is an airborne payload variant of Pulsar that can be adapted to support a variety of manned and unmanned aircraft. ​",
+          "productImage": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-06-09T21:01:10Z",
+              "_id": "image-157a064dc69aa189c474631d36079bbcb0f3fcfe-4000x2659-png",
+              "_rev": "JbcYEUlxq1VrWXe8kX07Qi",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-06-09T21:01:10Z",
+              "assetId": "157a064dc69aa189c474631d36079bbcb0f3fcfe",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.504324934185784,
+                  "height": 2659,
+                  "width": 4000
+                },
+                "hasAlpha": true,
+                "isOpaque": false,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#444443",
+                    "foreground": "#fff",
+                    "population": 0.25,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#424242",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#d7d7d7",
+                    "foreground": "#000",
+                    "population": 0.29,
+                    "title": "#000"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#d7d7d7",
+                    "foreground": "#000",
+                    "population": 0.29,
+                    "title": "#000"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bcbcbc",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7c7c7c",
+                    "foreground": "#fff",
+                    "population": 0.2,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7f7f7f",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "PULSAR A.png",
+              "path": "images/61nocsj5/production/157a064dc69aa189c474631d36079bbcb0f3fcfe-4000x2659.png",
+              "sha1hash": "157a064dc69aa189c474631d36079bbcb0f3fcfe",
+              "size": 1111760,
+              "uploadId": "sy0E7dtI0zLEQQokdQCfbsrHuooj4LFT",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/157a064dc69aa189c474631d36079bbcb0f3fcfe-4000x2659.png"
+            },
+            "crop": {
+              "_type": "sanity.imageCrop",
+              "bottom": 0.052436687398555615,
+              "left": 0.31261334300928595,
+              "right": 0.3212615150139015,
+              "top": 0.082963749727312
+            },
+            "hotspot": {
+              "_type": "sanity.imageHotspot",
+              "height": 0.8645995628741323,
+              "width": 0.3661251419768126,
+              "x": 0.4956759139976922,
+              "y": 0.5152635311643782
+            }
+          },
+          "productTitle": "Pulsar-A"
+        }
+      ],
+      "title": " "
+    },
+    {
+      "_key": "e79fdd907e72",
+      "_type": "product3dSlice",
+      "content": [
+        {
+          "_key": "1b6e0c7ed8c8",
+          "description": "180-degree coverage for detect and defeat ",
+          "title": "Sectorized Coverage"
+        },
+        {
+          "_key": "25b1934330af",
+          "description": "Contains software defined radio (SDR) to power amplifiers, high speed interfaces, compute resources, storage",
+          "title": "Pulsar Core"
+        },
+        {
+          "_key": "b54f62e222d7",
+          "description": "Simple, accessible power management interface",
+          "title": "Power Conditioning Module"
+        },
+        {
+          "_key": "05f40524c9a8",
+          "description": "360-degree detection for direction finding and geolocation",
+          "title": "Direction-Finding (DF) Antenna"
+        }
+      ],
+      "sceneName": "PulsarScene"
+    },
+    {
+      "_key": "c24fd439d03b",
+      "_type": "productQualitiesSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "cardColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "qualities": [
+        {
+          "_key": "c8579e162a08",
+          "_type": "productQuality",
+          "description": "Pulsar integrates on-board GPU compute, machine learning algorithms, and Software Defined Radios (SDR) into a compact and powerful capability to rapidly deploy new detection/defeat capabilities at the edge​.",
+          "media": [
+            {
+              "_key": "375d4f8ae033",
+              "_type": "videoWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-09T21:01:46Z",
+                "_id": "file-13f6863f11e9cffc7e0c6263d3c03e5e891b28d8-mp4",
+                "_rev": "CNV5mjBBP7fc6WN3bjcdIs",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2025-06-11T23:21:52Z",
+                "assetId": "13f6863f11e9cffc7e0c6263d3c03e5e891b28d8",
+                "duration": 7.007,
+                "extension": "mp4",
+                "height": 1080,
+                "mimeType": "video/mp4",
+                "optimized": [
+                  {
+                    "_key": "05ffeada3e67",
+                    "_type": "videoWithMeta",
+                    "asset": {
+                      "_createdAt": "2025-06-11T23:21:49Z",
+                      "_id": "file-bf1764b90bc9dc12c366c31f80716c22c5295fae-mp4",
+                      "_rev": "NHQt83J1WoMv22VJca4N0m",
+                      "_type": "sanity.fileAsset",
+                      "_updatedAt": "2025-07-11T22:31:11Z",
+                      "assetId": "bf1764b90bc9dc12c366c31f80716c22c5295fae",
+                      "duration": 7.007,
+                      "extension": "mp4",
+                      "height": 1080,
+                      "mimeType": "video/mp4",
+                      "opt": {
+                        "media": {
+                          "tags": [
+                            {
+                              "_key": "NHQt83J1WoMv22VJca4SGd",
+                              "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                              "_type": "reference",
+                              "_weak": true
+                            }
+                          ]
+                        }
+                      },
+                      "originalFilename": "Rapidly-Identify_autooptimized_1920x1080.mp4",
+                      "path": "files/61nocsj5/production/bf1764b90bc9dc12c366c31f80716c22c5295fae.mp4",
+                      "sha1hash": "bf1764b90bc9dc12c366c31f80716c22c5295fae",
+                      "size": 504446,
+                      "thumbnail": {
+                        "_type": "image",
+                        "asset": {
+                          "_ref": "image-2bf5f37ed31194c540d4535fea1333f092fe473c-1920x1080-png",
+                          "_type": "reference"
+                        }
+                      },
+                      "uploadId": "nrdPZ8OKb823eSRly14AucVnOdiTQ1Da",
+                      "url": "https://cdn.sanity.io/files/61nocsj5/production/bf1764b90bc9dc12c366c31f80716c22c5295fae.mp4",
+                      "width": 1920
+                    }
+                  },
+                  {
+                    "_key": "fce09577c7d2",
+                    "_type": "videoWithMeta",
+                    "asset": {
+                      "_createdAt": "2025-06-11T23:21:50Z",
+                      "_id": "file-9f612a24aa13cde124612f9065561e5eddb5ed03-mp4",
+                      "_rev": "NHQt83J1WoMv22VJca4N0m",
+                      "_type": "sanity.fileAsset",
+                      "_updatedAt": "2025-07-11T22:31:11Z",
+                      "assetId": "9f612a24aa13cde124612f9065561e5eddb5ed03",
+                      "duration": 7.007,
+                      "extension": "mp4",
+                      "height": 720,
+                      "mimeType": "video/mp4",
+                      "opt": {
+                        "media": {
+                          "tags": [
+                            {
+                              "_key": "NHQt83J1WoMv22VJca4a7a",
+                              "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                              "_type": "reference",
+                              "_weak": true
+                            }
+                          ]
+                        }
+                      },
+                      "originalFilename": "Rapidly-Identify_autooptimized_1280x720.mp4",
+                      "path": "files/61nocsj5/production/9f612a24aa13cde124612f9065561e5eddb5ed03.mp4",
+                      "sha1hash": "9f612a24aa13cde124612f9065561e5eddb5ed03",
+                      "size": 253119,
+                      "thumbnail": {
+                        "_type": "image",
+                        "asset": {
+                          "_ref": "image-38cd4108a42d13f64f9f3f3f888f6645e0dbe1f5-1280x720-png",
+                          "_type": "reference"
+                        }
+                      },
+                      "uploadId": "tQb34BnLpUPvuOzrXAvRjMAkoXnxi3B5",
+                      "url": "https://cdn.sanity.io/files/61nocsj5/production/9f612a24aa13cde124612f9065561e5eddb5ed03.mp4",
+                      "width": 1280
+                    }
+                  }
+                ],
+                "originalFilename": "Rapidly-Identify.mp4",
+                "path": "files/61nocsj5/production/13f6863f11e9cffc7e0c6263d3c03e5e891b28d8.mp4",
+                "sha1hash": "13f6863f11e9cffc7e0c6263d3c03e5e891b28d8",
+                "size": 3479271,
+                "thumbnail": {
+                  "_type": "image",
+                  "asset": {
+                    "_createdAt": "2025-06-09T21:01:52Z",
+                    "_id": "image-0d21c956b40e635d2807e0d2a48dcdb0f29a39c2-1920x1080-png",
+                    "_rev": "T0U3Nwz4AsE7r2IN40dFLI",
+                    "_type": "sanity.imageAsset",
+                    "_updatedAt": "2025-06-09T21:01:52Z",
+                    "assetId": "0d21c956b40e635d2807e0d2a48dcdb0f29a39c2",
+                    "extension": "png",
+                    "metadata": {
+                      "_type": "sanity.imageMetadata",
+                      "blurHash": "M1D9#C#[vKq[xu^,xtWRE2S54TMw.8-?t7",
+                      "dimensions": {
+                        "_type": "sanity.imageDimensions",
+                        "aspectRatio": 1.7777777777777777,
+                        "height": 1080,
+                        "width": 1920
+                      },
+                      "hasAlpha": false,
+                      "isOpaque": true,
+                      "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAABhklEQVR4nF2S6W4bMQyE9y0Dx+t4RR17iuIhbdwmQd0CRV+7kNZpgALzk59mNGRH0TACR1C0mqwkmxASO87jliBMF+vPBk4DnFw4RxyIgdVrDppDR5vhCByNIGiynCDGIRJEdn4ajDPgoL9eTv3zYPsNBxZgsaJO1HUpAjVnSTaTE7KYAMVHCn6CcfbLNo+zd2GYVyBxog+SxXacnLLP7IuEXaeSZyobvlJ6JeSZOIhOrEG05sylquxj2cdcQpdlLBIKh8qzL2XT92/y84fe3/WGop7F1n+2tFwDW83ueKITcrUnBMbanJQt3z9uf37vvz7ybWN1xJDIJDLEX2Kxmm13tH3AhAZ5wu9F7m/8JpxHaW7/wfxIARUWBEnACBTNGoeR3brPmMMRkgS+GK1M66yqti1tvYf5vF6G5WTxZWPDbYK5wokGOuBPUtR3FOt6j/NghGntL9PTdT0vbbrCNWQL/M8zO8n1Tipcz6OJEcLSn8enl+V5xmt6fA8+267Obcle2tr+AiscFkcQA37bAAAAAElFTkSuQmCC",
+                      "palette": {
+                        "_type": "sanity.imagePalette",
+                        "darkMuted": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#56443e",
+                          "foreground": "#fff",
+                          "population": 0.01,
+                          "title": "#fff"
+                        },
+                        "darkVibrant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#1e4c66",
+                          "foreground": "#fff",
+                          "population": 0,
+                          "title": "#fff"
+                        },
+                        "dominant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#708693",
+                          "foreground": "#fff",
+                          "population": 0.56,
+                          "title": "#fff"
+                        },
+                        "lightMuted": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#a8c2c6",
+                          "foreground": "#000",
+                          "population": 0.07,
+                          "title": "#fff"
+                        },
+                        "lightVibrant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#98c7e0",
+                          "foreground": "#000",
+                          "population": 0,
+                          "title": "#fff"
+                        },
+                        "muted": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#708693",
+                          "foreground": "#fff",
+                          "population": 0.56,
+                          "title": "#fff"
+                        },
+                        "vibrant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#317ca5",
+                          "foreground": "#fff",
+                          "population": 0.02,
+                          "title": "#fff"
+                        }
+                      }
+                    },
+                    "mimeType": "image/png",
+                    "originalFilename": "47bd6b06-b829-45b3-9922-e6a93f75b5f0.png",
+                    "path": "images/61nocsj5/production/0d21c956b40e635d2807e0d2a48dcdb0f29a39c2-1920x1080.png",
+                    "sha1hash": "0d21c956b40e635d2807e0d2a48dcdb0f29a39c2",
+                    "size": 482901,
+                    "uploadId": "zTcpP1iaXlPX5eP76tFOW1evSLAdiPIc",
+                    "url": "https://cdn.sanity.io/images/61nocsj5/production/0d21c956b40e635d2807e0d2a48dcdb0f29a39c2-1920x1080.png"
+                  }
+                },
+                "uploadId": "4bndG0mkfZmCsJ32UsK4BAFbWplxNGJO",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/13f6863f11e9cffc7e0c6263d3c03e5e891b28d8.mp4",
+                "width": 1920
+              }
+            }
+          ],
+          "title": "Rapidly Identify & Counter New Threats"
+        },
+        {
+          "_key": "0beb68f36f8f",
+          "_type": "productQuality",
+          "description": "Pulsar’s modular form factor can be adapted to fixed site, man-portable, vehicle, payload, and airborne configurations to support deployments across platforms and domains.\n",
+          "media": [
+            {
+              "_key": "422341566ee3",
+              "_type": "videoWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-09T21:02:12Z",
+                "_id": "file-dc3b2d405561e868126a383d4f3c261c83e71da4-mp4",
+                "_rev": "CNV5mjBBP7fc6WN3bjcnrS",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2025-06-11T23:22:57Z",
+                "assetId": "dc3b2d405561e868126a383d4f3c261c83e71da4",
+                "duration": 8.842167,
+                "extension": "mp4",
+                "height": 1080,
+                "mimeType": "video/mp4",
+                "optimized": [
+                  {
+                    "_key": "563d779da6cc",
+                    "_type": "videoWithMeta",
+                    "asset": {
+                      "_createdAt": "2025-06-11T23:22:56Z",
+                      "_id": "file-efbcf2a2c12b957e011ce400ced9ef64a2882528-mp4",
+                      "_rev": "NHQt83J1WoMv22VJca4N0m",
+                      "_type": "sanity.fileAsset",
+                      "_updatedAt": "2025-07-11T22:31:11Z",
+                      "assetId": "efbcf2a2c12b957e011ce400ced9ef64a2882528",
+                      "duration": 8.842167,
+                      "extension": "mp4",
+                      "height": 1080,
+                      "mimeType": "video/mp4",
+                      "opt": {
+                        "media": {
+                          "tags": [
+                            {
+                              "_key": "NHQt83J1WoMv22VJca4Ruf",
+                              "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                              "_type": "reference",
+                              "_weak": true
+                            }
+                          ]
+                        }
+                      },
+                      "originalFilename": "Modular_Form-Factor_autooptimized_1920x1080.mp4",
+                      "path": "files/61nocsj5/production/efbcf2a2c12b957e011ce400ced9ef64a2882528.mp4",
+                      "sha1hash": "efbcf2a2c12b957e011ce400ced9ef64a2882528",
+                      "size": 4433392,
+                      "thumbnail": {
+                        "_type": "image",
+                        "asset": {
+                          "_ref": "image-42f86cc16baef0772e38ff594192699f85f09c31-1920x1080-png",
+                          "_type": "reference"
+                        }
+                      },
+                      "uploadId": "oyebexkpJ8mXiBlcma1CGJWVu2m6BFG1",
+                      "url": "https://cdn.sanity.io/files/61nocsj5/production/efbcf2a2c12b957e011ce400ced9ef64a2882528.mp4",
+                      "width": 1920
+                    }
+                  },
+                  {
+                    "_key": "a6d9d85bf959",
+                    "_type": "videoWithMeta",
+                    "asset": {
+                      "_createdAt": "2025-06-11T23:22:56Z",
+                      "_id": "file-d577143924727fe82d854caa15d2631c8e01f376-mp4",
+                      "_rev": "NHQt83J1WoMv22VJca4N0m",
+                      "_type": "sanity.fileAsset",
+                      "_updatedAt": "2025-07-11T22:31:11Z",
+                      "assetId": "d577143924727fe82d854caa15d2631c8e01f376",
+                      "duration": 8.842167,
+                      "extension": "mp4",
+                      "height": 720,
+                      "mimeType": "video/mp4",
+                      "opt": {
+                        "media": {
+                          "tags": [
+                            {
+                              "_key": "NHQt83J1WoMv22VJca4WzX",
+                              "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                              "_type": "reference",
+                              "_weak": true
+                            }
+                          ]
+                        }
+                      },
+                      "originalFilename": "Modular_Form-Factor_autooptimized_1280x720.mp4",
+                      "path": "files/61nocsj5/production/d577143924727fe82d854caa15d2631c8e01f376.mp4",
+                      "sha1hash": "d577143924727fe82d854caa15d2631c8e01f376",
+                      "size": 2216922,
+                      "thumbnail": {
+                        "_type": "image",
+                        "asset": {
+                          "_ref": "image-fed7fb41add5a08320a0c7307162ca3d6b5815e1-1280x720-png",
+                          "_type": "reference"
+                        }
+                      },
+                      "uploadId": "guEeDEUSgDsD5YqWikB9H7hanN7Qc1iC",
+                      "url": "https://cdn.sanity.io/files/61nocsj5/production/d577143924727fe82d854caa15d2631c8e01f376.mp4",
+                      "width": 1280
+                    }
+                  }
+                ],
+                "originalFilename": "Modular_Form-Factor.mp4",
+                "path": "files/61nocsj5/production/dc3b2d405561e868126a383d4f3c261c83e71da4.mp4",
+                "sha1hash": "dc3b2d405561e868126a383d4f3c261c83e71da4",
+                "size": 5896838,
+                "thumbnail": {
+                  "_type": "image",
+                  "asset": {
+                    "_createdAt": "2025-06-09T21:02:15Z",
+                    "_id": "image-91850f51fb62ed68e216bee2fbdda032710081d7-1920x1080-png",
+                    "_rev": "JbcYEUlxq1VrWXe8kX09st",
+                    "_type": "sanity.imageAsset",
+                    "_updatedAt": "2025-06-09T21:02:15Z",
+                    "assetId": "91850f51fb62ed68e216bee2fbdda032710081d7",
+                    "extension": "png",
+                    "metadata": {
+                      "_type": "sanity.imageMetadata",
+                      "blurHash": "M8ECqF0M~U01M{S7-nE2axMyIUE2of%2M{",
+                      "dimensions": {
+                        "_type": "sanity.imageDimensions",
+                        "aspectRatio": 1.7777777777777777,
+                        "height": 1080,
+                        "width": 1920
+                      },
+                      "hasAlpha": false,
+                      "isOpaque": true,
+                      "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAACY0lEQVR4nBXN207aAAAA0P7REhOTqTPzwSUGwq1AWym9UtrSltJ7S1tKKRQoFEFcjGRhmhnd1PiymbllP7eYnPcD1DCsWIVKEMK2eD9wx5NoMAy6rqkZitgWaIau43UQLB4fHZZyGcvSRnFoKoKIFDvlT0Aml8uXSiiBsS1OVmXD0k3HMG3dMFVFlUVZZLgmWMp/3NutFLJJMtp+vTpLJ74hGxwO7B8cgGBBbvOGqai6ohmqYemWbdiObpiaoneaPJvJnLzfeQeDhfU6/fHw7fp6sz5PJ3EIHH7Yx1DItZRB3xmEbhh6fq/rerbn2Z5vO64lSK1s5mRvdweFymk63m4vN5uLi/VikU6BMpiXWnTg6vGgm4z78yQax/3BwAtDrx96Qd81Le0Urp4cH9EYEkfuMh2mSTiJe6PIA1iW1DWh5+lR30nGwXIerRbxWTqaTgfhwO+6pqy0MaxeLBXqKKQr/LCnzobWPLZnIxvoyLyht92uFoXd+TRcLUarxThJon7oGqYqtgWKoeFarViuFEEQQqpNBg096ct5cHsVA7reNo2O42hB4AyHfhR5vm+rusILHMXQBEUSFIkROHSK5IqFTC5bOy1FnvR0k/x9/gyomiwrkiSL7Y4oyYIg8XyLY/km02wQNIniWJ3ACYrACRStVVgaGfni3Wb4+rj693wBkA0aIwmUwN/gGEbiZINieaYlsE2ugRH1KgzBMMhQiGcwl6n1fDN5fVj+eVz+/r4AQBgGIbgMIxUYriAIgtYIimhyDe4tp2soks9n4UrW6uCXc/1pO3y5n73cz3/dzX7eJv8BABogjI074zUAAAAASUVORK5CYII=",
+                      "palette": {
+                        "_type": "sanity.imagePalette",
+                        "darkMuted": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#473729",
+                          "foreground": "#fff",
+                          "population": 0.43,
+                          "title": "#fff"
+                        },
+                        "darkVibrant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#5c3c27",
+                          "foreground": "#fff",
+                          "population": 0,
+                          "title": "#fff"
+                        },
+                        "dominant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#473729",
+                          "foreground": "#fff",
+                          "population": 0.43,
+                          "title": "#fff"
+                        },
+                        "lightMuted": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#ccbba5",
+                          "foreground": "#000",
+                          "population": 0.3,
+                          "title": "#fff"
+                        },
+                        "lightVibrant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#d7b7a2",
+                          "foreground": "#000",
+                          "population": 0,
+                          "title": "#fff"
+                        },
+                        "muted": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#ac846c",
+                          "foreground": "#fff",
+                          "population": 0,
+                          "title": "#fff"
+                        },
+                        "vibrant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#8c5c3c",
+                          "foreground": "#fff",
+                          "population": 0.01,
+                          "title": "#fff"
+                        }
+                      }
+                    },
+                    "mimeType": "image/png",
+                    "originalFilename": "3dfceb7a-1c01-4a40-bc15-29c27b5655b8.png",
+                    "path": "images/61nocsj5/production/91850f51fb62ed68e216bee2fbdda032710081d7-1920x1080.png",
+                    "sha1hash": "91850f51fb62ed68e216bee2fbdda032710081d7",
+                    "size": 1795437,
+                    "uploadId": "8mZyg1so9flIlYLuo67aITHQb8crULnl",
+                    "url": "https://cdn.sanity.io/images/61nocsj5/production/91850f51fb62ed68e216bee2fbdda032710081d7-1920x1080.png"
+                  }
+                },
+                "uploadId": "xMLah2Aa4RxshXTcDOSkfh6j5VIddmgz",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/dc3b2d405561e868126a383d4f3c261c83e71da4.mp4",
+                "width": 1920
+              }
+            }
+          ],
+          "title": "Modular Form Factor "
+        },
+        {
+          "_key": "bbc73555d948",
+          "_type": "productQuality",
+          "description": "Pulsar can network multiple EW systems across distributed operations to deliver coordinated effects, optimize coverage for the environment, and geolocate signals of interest. ​\n\n\n",
+          "media": [
+            {
+              "_key": "5e50b5523a11",
+              "_type": "videoWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-18T23:11:20Z",
+                "_id": "file-fa927a88f556451f772c732f50e845d98fcede41-mov",
+                "_rev": "yx52YrA6ZA3MQK7W7YJpOE",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2025-06-18T23:12:10Z",
+                "assetId": "fa927a88f556451f772c732f50e845d98fcede41",
+                "duration": 4.5045,
+                "extension": "mov",
+                "height": 2160,
+                "mimeType": "video/quicktime",
+                "optimized": [
+                  {
+                    "_key": "28ad37cd9c00",
+                    "_type": "videoWithMeta",
+                    "asset": {
+                      "_createdAt": "2025-06-18T23:12:05Z",
+                      "_id": "file-e299b4a49965127c0b747b08b43e0b2a79c6b4e0-mp4",
+                      "_rev": "NHQt83J1WoMv22VJca4N0m",
+                      "_type": "sanity.fileAsset",
+                      "_updatedAt": "2025-07-11T22:31:11Z",
+                      "assetId": "e299b4a49965127c0b747b08b43e0b2a79c6b4e0",
+                      "duration": 4.5045,
+                      "extension": "mp4",
+                      "height": 1080,
+                      "mimeType": "video/mp4",
+                      "opt": {
+                        "media": {
+                          "tags": [
+                            {
+                              "_key": "NHQt83J1WoMv22VJca4Omc",
+                              "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                              "_type": "reference",
+                              "_weak": true
+                            }
+                          ]
+                        }
+                      },
+                      "originalFilename": "Scene_03_b_autooptimized_1920x1080.mp4",
+                      "path": "files/61nocsj5/production/e299b4a49965127c0b747b08b43e0b2a79c6b4e0.mp4",
+                      "sha1hash": "e299b4a49965127c0b747b08b43e0b2a79c6b4e0",
+                      "size": 1202294,
+                      "thumbnail": {
+                        "_type": "image",
+                        "asset": {
+                          "_ref": "image-81c3b9f97862e58c06000e8d95b0811223bd2be2-3840x2160-png",
+                          "_type": "reference"
+                        }
+                      },
+                      "uploadId": "hP9pxzdWD67dTVgV5GIPa7hggDTefPGS",
+                      "url": "https://cdn.sanity.io/files/61nocsj5/production/e299b4a49965127c0b747b08b43e0b2a79c6b4e0.mp4",
+                      "width": 1920
+                    }
+                  },
+                  {
+                    "_key": "876d6b84ef92",
+                    "_type": "videoWithMeta",
+                    "asset": {
+                      "_createdAt": "2025-06-18T23:12:08Z",
+                      "_id": "file-9a7da588192c24a3a313897ef1aaf295d8ae5fe7-mp4",
+                      "_rev": "NHQt83J1WoMv22VJca4N0m",
+                      "_type": "sanity.fileAsset",
+                      "_updatedAt": "2025-07-11T22:31:11Z",
+                      "assetId": "9a7da588192c24a3a313897ef1aaf295d8ae5fe7",
+                      "duration": 4.5045,
+                      "extension": "mp4",
+                      "height": 720,
+                      "mimeType": "video/mp4",
+                      "opt": {
+                        "media": {
+                          "tags": [
+                            {
+                              "_key": "NHQt83J1WoMv22VJca4RV2",
+                              "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                              "_type": "reference",
+                              "_weak": true
+                            }
+                          ]
+                        }
+                      },
+                      "originalFilename": "Scene_03_b_autooptimized_1280x720.mp4",
+                      "path": "files/61nocsj5/production/9a7da588192c24a3a313897ef1aaf295d8ae5fe7.mp4",
+                      "sha1hash": "9a7da588192c24a3a313897ef1aaf295d8ae5fe7",
+                      "size": 568681,
+                      "thumbnail": {
+                        "_type": "image",
+                        "asset": {
+                          "_ref": "image-81c3b9f97862e58c06000e8d95b0811223bd2be2-3840x2160-png",
+                          "_type": "reference"
+                        }
+                      },
+                      "uploadId": "GFVm1y3ScbIIcxLFgqqL6sgTnIE0iOow",
+                      "url": "https://cdn.sanity.io/files/61nocsj5/production/9a7da588192c24a3a313897ef1aaf295d8ae5fe7.mp4",
+                      "width": 1280
+                    }
+                  }
+                ],
+                "originalFilename": "Scene_03_b.mov",
+                "path": "files/61nocsj5/production/fa927a88f556451f772c732f50e845d98fcede41.mov",
+                "processingCompleted": "2025-06-18T23:12:10.717Z",
+                "processingStarted": "2025-06-18T23:11:23.916Z",
+                "processingStatus": "completed",
+                "sha1hash": "fa927a88f556451f772c732f50e845d98fcede41",
+                "size": 247242772,
+                "thumbnail": {
+                  "_type": "image",
+                  "asset": {
+                    "_createdAt": "2025-06-18T23:11:47Z",
+                    "_id": "image-81c3b9f97862e58c06000e8d95b0811223bd2be2-3840x2160-png",
+                    "_rev": "Rmu8w9WmfRS5MFvcUZwolY",
+                    "_type": "sanity.imageAsset",
+                    "_updatedAt": "2025-06-18T23:11:47Z",
+                    "assetId": "81c3b9f97862e58c06000e8d95b0811223bd2be2",
+                    "extension": "png",
+                    "metadata": {
+                      "_type": "sanity.imageMetadata",
+                      "blurHash": "MjEyi6%MRij[ax~qxuWAj[ayt7oLj[a}j[",
+                      "dimensions": {
+                        "_type": "sanity.imageDimensions",
+                        "aspectRatio": 1.7777777777777777,
+                        "height": 2160,
+                        "width": 3840
+                      },
+                      "hasAlpha": false,
+                      "isOpaque": true,
+                      "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAPoAAAD6AG1e1JrAAACpElEQVR4nCXP+08ScQAA8Pu1mpOHwB2Puy8HeCCEonlSOLQtS8LHdE6tpVb+UDlFzWWULxLTlbhJOi0EUUR8pGkqCsrrODgw5X9qqz/g88MHomJnVDyUTIRp6oJORuhklKKi0dhF6Dx8FDzdOzwO7P5a9e8suX2OxZVJx8LIZ8d72/TQqK3fOgIloqdUPJxKRphUPMNQDEOl0hRFJ2KJ+Hk0chYOHwWDe4eHgZ1dj29j4cfKrHNh6uvsmN1uHR+HqHg4TUcus9T1VTqXy+Ry2avrzOUfJnuZTjN0kk7E4pHzi9DJ6fH+wZ5/y+9aXZlfdM7MztimbFA0EkzEQzQdZRgqm6Uz2RSTodNMkk5RSTqRoGL/Cmcnwd/7Bz/9Ad939/Kcc84+/enjuBVyu7+7PS6P1+P1rW8ENv3b2xtb22v+Tfe6z7W27vJ6l93ub8tLDue8/cuMdWKsd2iou+fN0+edzW0t0ICl19Jv6Xs7ODA8/G5k7IPNbp2YHLCOvh4cftk32NVj6XjV0/aiu/HJs0fNLVUmM1n9QGcwakmS0Gqh+rpac53J1FBnbm5qam9v7+ps6+yob22taWiqNjdWmeqNtY8NNQ/LjdVaUk8UFwOlChQqgAKXSFGI1OvKKkpLyDJdRQVZaTDcN941VhaTpEp3R11Glur1pEFP3ivXlZeoNASQYWJMiAIYxwUKOR9SagilRkmoVYXqIkKjVhQVYQoCweQIKsPkCqVaqb5NEEoZkKJCEQIjPAThSsRcgHIAyoJwOZDKAIYDFAdiqRRBAV+ECUSYCAMABwDHxBIRTyBgcwrYHA6Px4FhNgKz+Lw8LvcWBAAilsB8mM+DBXwhIhAKYZFIjEkAjgIcFUmEBXw+i8Nls/9LDgKzCrh5rPyb+fk3/gLF3wpfs8r+AgAAAABJRU5ErkJggg==",
+                      "palette": {
+                        "_type": "sanity.imagePalette",
+                        "darkMuted": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#2d373e",
+                          "foreground": "#fff",
+                          "population": 3.47,
+                          "title": "#fff"
+                        },
+                        "darkVibrant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#261e04",
+                          "foreground": "#fff",
+                          "population": 0.01,
+                          "title": "#fff"
+                        },
+                        "dominant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#c4c4bb",
+                          "foreground": "#000",
+                          "population": 4.76,
+                          "title": "#fff"
+                        },
+                        "lightMuted": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#c4c4bb",
+                          "foreground": "#000",
+                          "population": 4.76,
+                          "title": "#fff"
+                        },
+                        "lightVibrant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#f2d987",
+                          "foreground": "#000",
+                          "population": 0,
+                          "title": "#000"
+                        },
+                        "muted": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#788086",
+                          "foreground": "#fff",
+                          "population": 4.14,
+                          "title": "#fff"
+                        },
+                        "vibrant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#e6b618",
+                          "foreground": "#000",
+                          "population": 0,
+                          "title": "#fff"
+                        }
+                      }
+                    },
+                    "mimeType": "image/png",
+                    "originalFilename": "5aeb4d1a-9184-46e5-a200-fbb80d9a3f39.png",
+                    "path": "images/61nocsj5/production/81c3b9f97862e58c06000e8d95b0811223bd2be2-3840x2160.png",
+                    "sha1hash": "81c3b9f97862e58c06000e8d95b0811223bd2be2",
+                    "size": 35320905,
+                    "uploadId": "9NcIb7shxMY2Fm9EF3SOsfYWizDGBacJ",
+                    "url": "https://cdn.sanity.io/images/61nocsj5/production/81c3b9f97862e58c06000e8d95b0811223bd2be2-3840x2160.png"
+                  }
+                },
+                "uploadId": "1nnILsnHti1AYrAJd0bWrM47ZeNY0Iri",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/fa927a88f556451f772c732f50e845d98fcede41.mov",
+                "width": 3840
+              }
+            }
+          ],
+          "title": "Networked EW for Distributed Operations"
+        },
+        {
+          "_key": "e1ab2ab674c4",
+          "_type": "productQuality",
+          "description": "Pulsar supports a wide range of deployment capabilities, to include Electronic Countermeasures (ECM), Counter Unmanned Systems (CUxS), Direction Finding, Geolocation, and other advanced EW capabilities.​\n\n",
+          "media": [
+            {
+              "_key": "9dfca5dd374c",
+              "_type": "videoWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-18T22:43:13Z",
+                "_id": "file-9d13fde504878e448057635f8eb14126c989f5b7-mp4",
+                "_rev": "x8r7rwnZNJLuzU8uzlevSB",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2025-06-18T22:44:09Z",
+                "assetId": "9d13fde504878e448057635f8eb14126c989f5b7",
+                "duration": 9.050708,
+                "extension": "mp4",
+                "height": 2160,
+                "mimeType": "video/mp4",
+                "optimized": [
+                  {
+                    "_key": "4bec7956775f",
+                    "_type": "videoWithMeta",
+                    "asset": {
+                      "_createdAt": "2025-06-18T22:44:03Z",
+                      "_id": "file-a67c73492f8d9efc418c8415a2dd061545e4ad4d-mp4",
+                      "_rev": "NHQt83J1WoMv22VJca4N0m",
+                      "_type": "sanity.fileAsset",
+                      "_updatedAt": "2025-07-11T22:31:11Z",
+                      "assetId": "a67c73492f8d9efc418c8415a2dd061545e4ad4d",
+                      "duration": 9.050708,
+                      "extension": "mp4",
+                      "height": 1080,
+                      "mimeType": "video/mp4",
+                      "opt": {
+                        "media": {
+                          "tags": [
+                            {
+                              "_key": "NHQt83J1WoMv22VJca4c4P",
+                              "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                              "_type": "reference",
+                              "_weak": true
+                            }
+                          ]
+                        }
+                      },
+                      "originalFilename": "Scene_02_v01_autooptimized_1920x1080.mp4",
+                      "path": "files/61nocsj5/production/a67c73492f8d9efc418c8415a2dd061545e4ad4d.mp4",
+                      "sha1hash": "a67c73492f8d9efc418c8415a2dd061545e4ad4d",
+                      "size": 6819678,
+                      "thumbnail": {
+                        "_type": "image",
+                        "asset": {
+                          "_ref": "image-349bcb99619a89a1eb6dbed718344f39b819382b-3840x2160-png",
+                          "_type": "reference"
+                        }
+                      },
+                      "uploadId": "g1T1ADTzWHpzP9nNZWwOKcufDxMlMNp7",
+                      "url": "https://cdn.sanity.io/files/61nocsj5/production/a67c73492f8d9efc418c8415a2dd061545e4ad4d.mp4",
+                      "width": 1920
+                    }
+                  },
+                  {
+                    "_key": "b1ca42c036a6",
+                    "_type": "videoWithMeta",
+                    "asset": {
+                      "_createdAt": "2025-06-18T22:44:07Z",
+                      "_id": "file-22888da93299482300b78fdc335152cbdc06b29e-mp4",
+                      "_rev": "NHQt83J1WoMv22VJca4N0m",
+                      "_type": "sanity.fileAsset",
+                      "_updatedAt": "2025-07-11T22:31:11Z",
+                      "assetId": "22888da93299482300b78fdc335152cbdc06b29e",
+                      "duration": 9.050708,
+                      "extension": "mp4",
+                      "height": 720,
+                      "mimeType": "video/mp4",
+                      "opt": {
+                        "media": {
+                          "tags": [
+                            {
+                              "_key": "NHQt83J1WoMv22VJca4Zlc",
+                              "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                              "_type": "reference",
+                              "_weak": true
+                            }
+                          ]
+                        }
+                      },
+                      "originalFilename": "Scene_02_v01_autooptimized_1280x720.mp4",
+                      "path": "files/61nocsj5/production/22888da93299482300b78fdc335152cbdc06b29e.mp4",
+                      "sha1hash": "22888da93299482300b78fdc335152cbdc06b29e",
+                      "size": 3403294,
+                      "thumbnail": {
+                        "_type": "image",
+                        "asset": {
+                          "_ref": "image-349bcb99619a89a1eb6dbed718344f39b819382b-3840x2160-png",
+                          "_type": "reference"
+                        }
+                      },
+                      "uploadId": "EtS7fE2s6xv3on3HzkymgnK8Wy29ESZJ",
+                      "url": "https://cdn.sanity.io/files/61nocsj5/production/22888da93299482300b78fdc335152cbdc06b29e.mp4",
+                      "width": 1280
+                    }
+                  }
+                ],
+                "originalFilename": "Scene_02_v01.mp4",
+                "path": "files/61nocsj5/production/9d13fde504878e448057635f8eb14126c989f5b7.mp4",
+                "processingCompleted": "2025-06-18T22:44:09.176Z",
+                "processingStarted": "2025-06-18T22:43:16.381Z",
+                "processingStatus": "completed",
+                "sha1hash": "9d13fde504878e448057635f8eb14126c989f5b7",
+                "size": 59731664,
+                "thumbnail": {
+                  "_type": "image",
+                  "asset": {
+                    "_createdAt": "2025-06-18T22:43:28Z",
+                    "_id": "image-349bcb99619a89a1eb6dbed718344f39b819382b-3840x2160-png",
+                    "_rev": "x8r7rwnZNJLuzU8uzlelqR",
+                    "_type": "sanity.imageAsset",
+                    "_updatedAt": "2025-06-18T22:43:28Z",
+                    "assetId": "349bcb99619a89a1eb6dbed718344f39b819382b",
+                    "extension": "png",
+                    "metadata": {
+                      "_type": "sanity.imageMetadata",
+                      "blurHash": "MoGI$9NHoft7of?dRkofofj[tSf6WBWBay",
+                      "dimensions": {
+                        "_type": "sanity.imageDimensions",
+                        "aspectRatio": 1.7777777777777777,
+                        "height": 2160,
+                        "width": 3840
+                      },
+                      "hasAlpha": false,
+                      "isOpaque": true,
+                      "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAPoAAAD6AG1e1JrAAACnUlEQVR4nBXL+z8aAQAA8Ptj/GBjfTBE5U3JOya7i0+o64pc1911VznPpsnmsTGPMskww7zC1Lnuegip5uMv2mff37/Asvfmmy+0thVe32K926wvEPbthPz77O4Rf3AaPTqPHQfjp1eJiz93wVDyKvxwwz6EuEdWeOKiaWBrl/PvR7Z/Rvx7tzsHXODXrXf7wr93fXgunF0n/gf2/oZ7CPOPrJDiYik+nhYS6WgyG09mgeOL+MnV3eGZsOo7/LT0fXEl4J5bc80uf10N7B8FQ5G7aDITv8/cPWaTqex96u/j03Mq/ZzKvKQzL8BlKHbFJk4uOc/8av+gCerVd4MDLW3d76H+6RnP77NgmIuEOe6W5yM8HxF4XhCiUSEWE2LRCPBjN+DfCWz6tz1zn2EDolK9a1Aoa2trVR2tBGFeXHB9WXItzE+uLH/YWJv1bsx51z2bGx6/z7Pl/Qi4Z0xTU0OTkyMTY2YK12v7upqb6nrUjWZTl50AR6keO6mi8HaG7ppmQNe4ZoqBXGOQe0LjnoAAlFSM4I0WoomgWlFLU2dneXWNCAQraVvrmLPNSSsdtMJBKRhaOU43MzalA1c4SQVja2KoFgBCitshUYdGNDBc1m8St6jy6pW5PVApbqu3M3LKWU+PNjhG5U5nI03JSaIWx6pxrIa01tmsckCty2/ozGnoyNHARTqzWAuXaOFSeFiKUVWYXYbSUpSWYY4K3FGFUlITITZiYgQtM6KSIVQG6CzFvUhBn7EQsZaZbVKzTYZSlZi90mKvGCLFBmuJHivSYYV6a9EgVqBFRX3DItCQD8L5GuQNYLJJjKQYIUthokSHv9UTJQhZPkxJzLQEsZbqRop0aKF2RASZ8tSGV2pDLmTK7zXmQfBr0JD7D+TPRcYDlGwJAAAAAElFTkSuQmCC",
+                      "palette": {
+                        "_type": "sanity.imagePalette",
+                        "darkMuted": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#58652c",
+                          "foreground": "#fff",
+                          "population": 7.16,
+                          "title": "#fff"
+                        },
+                        "darkVibrant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#465418",
+                          "foreground": "#fff",
+                          "population": 3.21,
+                          "title": "#fff"
+                        },
+                        "dominant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#58652c",
+                          "foreground": "#fff",
+                          "population": 7.16,
+                          "title": "#fff"
+                        },
+                        "lightMuted": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#b4b9c6",
+                          "foreground": "#000",
+                          "population": 5.54,
+                          "title": "#fff"
+                        },
+                        "lightVibrant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#d3d6a2",
+                          "foreground": "#000",
+                          "population": 0,
+                          "title": "#000"
+                        },
+                        "muted": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#969066",
+                          "foreground": "#fff",
+                          "population": 1.77,
+                          "title": "#fff"
+                        },
+                        "vibrant": {
+                          "_type": "sanity.imagePaletteSwatch",
+                          "background": "#84883c",
+                          "foreground": "#fff",
+                          "population": 0.01,
+                          "title": "#fff"
+                        }
+                      }
+                    },
+                    "mimeType": "image/png",
+                    "originalFilename": "59e49439-c8b8-45c9-9d2e-0c2d45b0d4ea.png",
+                    "path": "images/61nocsj5/production/349bcb99619a89a1eb6dbed718344f39b819382b-3840x2160.png",
+                    "sha1hash": "349bcb99619a89a1eb6dbed718344f39b819382b",
+                    "size": 10528667,
+                    "uploadId": "CobriCCYQYwTxsveRZHXYDNuIzGIIAJK",
+                    "url": "https://cdn.sanity.io/images/61nocsj5/production/349bcb99619a89a1eb6dbed718344f39b819382b-3840x2160.png"
+                  }
+                },
+                "uploadId": "6K5CLlIbqXo3bvrl9FVbWr49GPaqT3QY",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/9d13fde504878e448057635f8eb14126c989f5b7.mp4",
+                "width": 3840
+              }
+            }
+          ],
+          "title": "Multi-Mission Platform "
+        }
+      ],
+      "title": "Build Qualities"
+    },
+    {
+      "_key": "8a0df693b404",
+      "_type": "productExploreSlice",
+      "coverMedia": {
+        "type": "video",
+        "video": {
+          "_type": "videoWithMeta",
+          "asset": {
+            "_createdAt": "2025-06-16T05:05:49Z",
+            "_id": "file-3509238418e3c49ee1968df02f6d83770d7955b6-mp4",
+            "_rev": "Tzj6HTgy8pdpTpwT78DvE3",
+            "_system": {
+              "base": {
+                "id": "file-3509238418e3c49ee1968df02f6d83770d7955b6-mp4",
+                "rev": "bsB0tHttztwozxisiQAjRG"
+              }
+            },
+            "_type": "sanity.fileAsset",
+            "_updatedAt": "2025-07-03T14:37:57Z",
+            "assetId": "3509238418e3c49ee1968df02f6d83770d7955b6",
+            "duration": 114.906458,
+            "extension": "mp4",
+            "height": 2160,
+            "mimeType": "video/mp4",
+            "optimized": [
+              {
+                "_key": "de51c8c65dd8",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-06-25T18:10:40Z",
+                  "_id": "file-5d7118c70685806ba257b2c901b7e645b4ea76a5-mp4",
+                  "_rev": "NHQt83J1WoMv22VJca4N0m",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-07-11T22:31:11Z",
+                  "assetId": "5d7118c70685806ba257b2c901b7e645b4ea76a5",
+                  "duration": 114.906458,
+                  "extension": "mp4",
+                  "height": 1080,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "NHQt83J1WoMv22VJca4OJK",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Pulsar-L_GTM_UHD_YouTube_DLVD_04282025_autooptimized_1920x1080.mp4",
+                  "path": "files/61nocsj5/production/5d7118c70685806ba257b2c901b7e645b4ea76a5.mp4",
+                  "sha1hash": "5d7118c70685806ba257b2c901b7e645b4ea76a5",
+                  "size": 41320884,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9-3840x2160-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "Z63uSRUlM8Tjfv5Bde444jRUCNGXWdcU",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/5d7118c70685806ba257b2c901b7e645b4ea76a5.mp4",
+                  "width": 1920
+                }
+              },
+              {
+                "_key": "f250357a854a",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-06-25T18:10:43Z",
+                  "_id": "file-8d07e527109967c3f29dbd030e70840ae10540f1-mp4",
+                  "_rev": "NHQt83J1WoMv22VJca4N0m",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-07-11T22:31:11Z",
+                  "assetId": "8d07e527109967c3f29dbd030e70840ae10540f1",
+                  "duration": 114.906458,
+                  "extension": "mp4",
+                  "height": 720,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "NHQt83J1WoMv22VJca4VA2",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Pulsar-L_GTM_UHD_YouTube_DLVD_04282025_autooptimized_1280x720.mp4",
+                  "path": "files/61nocsj5/production/8d07e527109967c3f29dbd030e70840ae10540f1.mp4",
+                  "sha1hash": "8d07e527109967c3f29dbd030e70840ae10540f1",
+                  "size": 20947344,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9-3840x2160-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "lQZQNS9eDHOlkjqn9ig4zFnMtDe97qxL",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/8d07e527109967c3f29dbd030e70840ae10540f1.mp4",
+                  "width": 1280
+                }
+              }
+            ],
+            "originalFilename": "2025_Pulsar-L_GTM_UHD_YouTube_DLVD_04282025.mp4",
+            "path": "files/61nocsj5/production/3509238418e3c49ee1968df02f6d83770d7955b6.mp4",
+            "processingCompleted": "2025-07-03T14:37:57.748Z",
+            "processingStarted": "2025-07-03T14:32:55.153Z",
+            "processingStatus": "completed",
+            "sha1hash": "3509238418e3c49ee1968df02f6d83770d7955b6",
+            "size": 275334748,
+            "thumbnail": {
+              "_type": "image",
+              "asset": {
+                "_createdAt": "2025-06-16T05:06:11Z",
+                "_id": "image-6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9-3840x2160-png",
+                "_rev": "D4r3X4EzJ2A1fTpCRnrLVQ",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-07-03T14:33:16Z",
+                "assetId": "6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "blurHash": "M009jvfQfQfQfQfQfQfQfQfQfQfQfQfQfQ",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.7777777777777777,
+                    "height": 2160,
+                    "width": 3840
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAAAD0lEQVR4nGNgGAWjYNACAAKfAAGR8O5+AAAAAElFTkSuQmCC",
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#040404",
+                      "foreground": "#fff",
+                      "population": 100.26,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#424242",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#040404",
+                      "foreground": "#fff",
+                      "population": 100.26,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c4c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#bcbcbc",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c4c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7f7f7f",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "902db0c5-769d-4fea-9a12-7a9b74b565bc.png",
+                "path": "images/61nocsj5/production/6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9-3840x2160.png",
+                "sha1hash": "6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9",
+                "size": 24397,
+                "uploadId": "SjNtg29baXjFtDlB4xeibn0wL0HM6ThT",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9-3840x2160.png"
+              }
+            },
+            "uploadId": "loUUbftLHliJedIUHgHnfm9n83HCoCD9",
+            "url": "https://cdn.sanity.io/files/61nocsj5/production/3509238418e3c49ee1968df02f6d83770d7955b6.mp4",
+            "width": 3840
+          }
+        }
+      },
+      "modalMedia": {
+        "type": "video",
+        "video": {
+          "_type": "videoWithMeta",
+          "asset": {
+            "_createdAt": "2025-06-16T05:05:49Z",
+            "_id": "file-3509238418e3c49ee1968df02f6d83770d7955b6-mp4",
+            "_rev": "Tzj6HTgy8pdpTpwT78DvE3",
+            "_system": {
+              "base": {
+                "id": "file-3509238418e3c49ee1968df02f6d83770d7955b6-mp4",
+                "rev": "bsB0tHttztwozxisiQAjRG"
+              }
+            },
+            "_type": "sanity.fileAsset",
+            "_updatedAt": "2025-07-03T14:37:57Z",
+            "assetId": "3509238418e3c49ee1968df02f6d83770d7955b6",
+            "duration": 114.906458,
+            "extension": "mp4",
+            "height": 2160,
+            "mimeType": "video/mp4",
+            "optimized": [
+              {
+                "_key": "de51c8c65dd8",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-06-25T18:10:40Z",
+                  "_id": "file-5d7118c70685806ba257b2c901b7e645b4ea76a5-mp4",
+                  "_rev": "NHQt83J1WoMv22VJca4N0m",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-07-11T22:31:11Z",
+                  "assetId": "5d7118c70685806ba257b2c901b7e645b4ea76a5",
+                  "duration": 114.906458,
+                  "extension": "mp4",
+                  "height": 1080,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "NHQt83J1WoMv22VJca4OJK",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Pulsar-L_GTM_UHD_YouTube_DLVD_04282025_autooptimized_1920x1080.mp4",
+                  "path": "files/61nocsj5/production/5d7118c70685806ba257b2c901b7e645b4ea76a5.mp4",
+                  "sha1hash": "5d7118c70685806ba257b2c901b7e645b4ea76a5",
+                  "size": 41320884,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9-3840x2160-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "Z63uSRUlM8Tjfv5Bde444jRUCNGXWdcU",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/5d7118c70685806ba257b2c901b7e645b4ea76a5.mp4",
+                  "width": 1920
+                }
+              },
+              {
+                "_key": "f250357a854a",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-06-25T18:10:43Z",
+                  "_id": "file-8d07e527109967c3f29dbd030e70840ae10540f1-mp4",
+                  "_rev": "NHQt83J1WoMv22VJca4N0m",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-07-11T22:31:11Z",
+                  "assetId": "8d07e527109967c3f29dbd030e70840ae10540f1",
+                  "duration": 114.906458,
+                  "extension": "mp4",
+                  "height": 720,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "NHQt83J1WoMv22VJca4VA2",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Pulsar-L_GTM_UHD_YouTube_DLVD_04282025_autooptimized_1280x720.mp4",
+                  "path": "files/61nocsj5/production/8d07e527109967c3f29dbd030e70840ae10540f1.mp4",
+                  "sha1hash": "8d07e527109967c3f29dbd030e70840ae10540f1",
+                  "size": 20947344,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9-3840x2160-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "lQZQNS9eDHOlkjqn9ig4zFnMtDe97qxL",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/8d07e527109967c3f29dbd030e70840ae10540f1.mp4",
+                  "width": 1280
+                }
+              }
+            ],
+            "originalFilename": "2025_Pulsar-L_GTM_UHD_YouTube_DLVD_04282025.mp4",
+            "path": "files/61nocsj5/production/3509238418e3c49ee1968df02f6d83770d7955b6.mp4",
+            "processingCompleted": "2025-07-03T14:37:57.748Z",
+            "processingStarted": "2025-07-03T14:32:55.153Z",
+            "processingStatus": "completed",
+            "sha1hash": "3509238418e3c49ee1968df02f6d83770d7955b6",
+            "size": 275334748,
+            "thumbnail": {
+              "_type": "image",
+              "asset": {
+                "_createdAt": "2025-06-16T05:06:11Z",
+                "_id": "image-6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9-3840x2160-png",
+                "_rev": "D4r3X4EzJ2A1fTpCRnrLVQ",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-07-03T14:33:16Z",
+                "assetId": "6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "blurHash": "M009jvfQfQfQfQfQfQfQfQfQfQfQfQfQfQ",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.7777777777777777,
+                    "height": 2160,
+                    "width": 3840
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAAAD0lEQVR4nGNgGAWjYNACAAKfAAGR8O5+AAAAAElFTkSuQmCC",
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#040404",
+                      "foreground": "#fff",
+                      "population": 100.26,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#424242",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#040404",
+                      "foreground": "#fff",
+                      "population": 100.26,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c4c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#bcbcbc",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c4c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7f7f7f",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "902db0c5-769d-4fea-9a12-7a9b74b565bc.png",
+                "path": "images/61nocsj5/production/6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9-3840x2160.png",
+                "sha1hash": "6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9",
+                "size": 24397,
+                "uploadId": "SjNtg29baXjFtDlB4xeibn0wL0HM6ThT",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/6b4d3ac6b4b14645b55a8134c291dea9ebc59ca9-3840x2160.png"
+              }
+            },
+            "uploadId": "loUUbftLHliJedIUHgHnfm9n83HCoCD9",
+            "url": "https://cdn.sanity.io/files/61nocsj5/production/3509238418e3c49ee1968df02f6d83770d7955b6.mp4",
+            "width": 3840
+          }
+        }
+      },
+      "subtitle": "Pulsar",
+      "title": "First Line of Enterprise"
+    },
+    {
+      "_key": "d004633397e8",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "lg"
+    },
+    {
+      "_key": "9b0cb01e6a30",
+      "_type": "twoColumnRichText",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "column1": [
+        {
+          "_key": "ad18bae9c8ac",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9e56baf29fa4",
+              "_type": "span",
+              "marks": [],
+              "text": "Disclaimer"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "column2": [
+        {
+          "_key": "4ea95d44ca7d",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b1fc6d103b31",
+              "_type": "span",
+              "marks": [],
+              "text": "(1) Pulsar is not approved by the FCC for sale or operation in the United States; (2) Pulsar may only be purchased by the U.S. federal government to support operations authorized under U.S. law; (3) Pulsar may be eligible for purchase by foreign national governments, subject to applicable domestic spectrum regulations and U.S. export law.​"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "columnRatio": "ratio-5-7"
+    },
+    {
+      "_key": "715dfb59c76a",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "xxl"
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "pulsar"
+  },
+  "title": "Pulsar Streaming",
+  "path": "pulsar"
+}

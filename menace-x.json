@@ -1,0 +1,1227 @@
+{
+  "_createdAt": "2025-04-15T20:46:26Z",
+  "_id": "185ea94b-5dfd-4ef1-b4c8-7dcc23cbe7ba",
+  "_rev": "fTezWspAXlOlFHm9dlvbn3",
+  "_system": {
+    "base": {
+      "id": "185ea94b-5dfd-4ef1-b4c8-7dcc23cbe7ba",
+      "rev": "dKXh8GgHayCRnpNDz4iGPa"
+    }
+  },
+  "_type": "page",
+  "_updatedAt": "2025-11-21T21:06:16Z",
+  "category": "product",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "e34af90fa03b",
+      "_type": "productHeaderSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "column1": [
+        {
+          "_key": "453388685abc",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "106829342da5",
+              "_type": "span",
+              "marks": [],
+              "text": "Command, Control, Communications, Compute"
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "5f12014a5011",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1dcc9e174f90",
+              "_type": "span",
+              "marks": [],
+              "text": ""
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "3c3346514463",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "cb2af983929f",
+              "_type": "span",
+              "marks": [],
+              "text": "[C4]"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "column2": [
+        {
+          "_key": "c40f16a96c30",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ad7e86638320",
+              "_type": "span",
+              "marks": [],
+              "text": "Menace-X packages the integrated C4 capabilities of Menace into an on-the-move, expeditionary form factor."
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        }
+      ],
+      "media": [
+        {
+          "_key": "6d1df320eb34",
+          "_type": "videoWithMeta",
+          "asset": {
+            "_createdAt": "2025-11-10T00:30:47Z",
+            "_id": "file-3a77f2193ab2f6e2027b6879f08074e12e5d7581-mp4",
+            "_rev": "SyghR93v6PZ4YAZrrwug3F",
+            "_type": "sanity.fileAsset",
+            "_updatedAt": "2025-11-10T00:31:55Z",
+            "assetId": "3a77f2193ab2f6e2027b6879f08074e12e5d7581",
+            "duration": 20.02,
+            "extension": "mp4",
+            "height": 1080,
+            "mimeType": "video/mp4",
+            "optimized": [
+              {
+                "_key": "7c3f8cbb4d65",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-11-10T00:31:47Z",
+                  "_id": "file-e66ef3d9da22abaf6c9263c772edd8bc57021eac-mp4",
+                  "_rev": "xegIpuks1wSCscM9vERKbP",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-12-11T00:12:41Z",
+                  "assetId": "e66ef3d9da22abaf6c9263c772edd8bc57021eac",
+                  "duration": 20.02,
+                  "extension": "mp4",
+                  "height": 1080,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "xegIpuks1wSCscM9vERNqI",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Menace-X_Masthead_V2_autooptimized_1920x1080.mp4",
+                  "path": "files/61nocsj5/production/e66ef3d9da22abaf6c9263c772edd8bc57021eac.mp4",
+                  "sha1hash": "e66ef3d9da22abaf6c9263c772edd8bc57021eac",
+                  "size": 11476729,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-cfed3e029417c908307e7005b3abd3b62cfb02f2-1920x1080-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "OlravV7InpZoXwwx3Q3KbsiZyMStj7v7",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/e66ef3d9da22abaf6c9263c772edd8bc57021eac.mp4",
+                  "width": 1920
+                }
+              },
+              {
+                "_key": "6e1c55bbc135",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-11-10T00:31:51Z",
+                  "_id": "file-7ed6fe7c7df8596dad42a49f2ccd9ef06cca054b-mp4",
+                  "_rev": "xegIpuks1wSCscM9vERKbP",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-12-11T00:12:41Z",
+                  "assetId": "7ed6fe7c7df8596dad42a49f2ccd9ef06cca054b",
+                  "duration": 20.02,
+                  "extension": "mp4",
+                  "height": 720,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "xegIpuks1wSCscM9vERSBP",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Menace-X_Masthead_V2_autooptimized_1280x720.mp4",
+                  "path": "files/61nocsj5/production/7ed6fe7c7df8596dad42a49f2ccd9ef06cca054b.mp4",
+                  "sha1hash": "7ed6fe7c7df8596dad42a49f2ccd9ef06cca054b",
+                  "size": 5489906,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-cfed3e029417c908307e7005b3abd3b62cfb02f2-1920x1080-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "qTfh308h96YiRTMpnvJRaE0uxeJYIhvJ",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/7ed6fe7c7df8596dad42a49f2ccd9ef06cca054b.mp4",
+                  "width": 1280
+                }
+              }
+            ],
+            "originalFilename": "2025_Menace-X_Masthead_V2.mp4",
+            "path": "files/61nocsj5/production/3a77f2193ab2f6e2027b6879f08074e12e5d7581.mp4",
+            "processingCompleted": "2025-11-10T00:31:54.820Z",
+            "processingStarted": "2025-11-10T00:30:48.337Z",
+            "processingStatus": "completed",
+            "sha1hash": "3a77f2193ab2f6e2027b6879f08074e12e5d7581",
+            "size": 25184003,
+            "thumbnail": {
+              "_type": "image",
+              "asset": {
+                "_createdAt": "2025-06-12T17:07:01Z",
+                "_id": "image-cfed3e029417c908307e7005b3abd3b62cfb02f2-1920x1080-png",
+                "_rev": "jomhJOn3IKWDRsbW3MS9go",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-11-10T00:30:57Z",
+                "assetId": "cfed3e029417c908307e7005b3abd3b62cfb02f2",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "blurHash": "M29%qwog~QocE3EB0iafV[NHxU0h4=Irt7",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.7777777777777777,
+                    "height": 1080,
+                    "width": 1920
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAACO0lEQVR4nB3M2XKaUAAAUD6iM5n0Ia1Gg4rIcuFyWS6bQjRukX0H44KJ6eJLv7/TzpznQ/SZMcnRQzChRJYS2ZHIUJBjZJ5XBU4BLOJ4mZN1QdY4AGmksM5UeF3CcAPjV4nojEd9hh4AZgQmA278xFC0yGqWNHPVmas4rrR8kYMdjj2c+FoR4bfMaEvjvTaue5N4okeMyCIsYFM0DGBa4nKB49DJEzcJp3FgpaHZpPbHm3Nrn28X59bObu3s19n+ebKIZ1fyN7hOp+fauTTOpZm3zarOl1Ew26xNx9VUXdJNMfJwW9vvB/t6/KfdG6caE21tf/5f/3zOf18Wh2rh7WampfCQp1imO6LuH8mHJ1LVeG+rZDEuUpxGWuCjwJOIz6N1PZg/Ttb1aMWhgS1lyLLfyeHXbv++07vr9L586951ehRHG7boziXbFTWLRzqLdIY41/hUa22Dq0S1LWFA0w898nFAPlFknyIfx2RnRHapIQUmEuaxBWSDE7WJhBnV5IgmU/a52mRq6qOFw8uIBgKlKLRuMLrJayanmpxuA2MKbEd4WYirpTBfcKuVEHqIqGK0T5V9qjapkofwdQW2KxDtpCLS6tTIYjUK5MCXt1tpt5UyXy5ClPhiEsA8kogmhYccHUv5UKIyhbEPy1g+l/hSmYdcDz1psxG2Wxh4KA1QFStNKlcJTHyw23BEkXBVDpoSNKVQZWKVoGOhftT6KcfeBmrmRDWZ9RoWsZKFMPTEIoJVIiQ+t1szfwFWM7CwO/6RWgAAAABJRU5ErkJggg==",
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#545035",
+                      "foreground": "#fff",
+                      "population": 5.55,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#564e23",
+                      "foreground": "#fff",
+                      "population": 0.28,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7e724f",
+                      "foreground": "#fff",
+                      "population": 8.34,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#aba79a",
+                      "foreground": "#000",
+                      "population": 0.25,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#d7cba1",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7e724f",
+                      "foreground": "#fff",
+                      "population": 8.34,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7c6c34",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "72bd9f1c-ad76-4cc4-a4dd-d9afe71e6c47.png",
+                "path": "images/61nocsj5/production/cfed3e029417c908307e7005b3abd3b62cfb02f2-1920x1080.png",
+                "sha1hash": "cfed3e029417c908307e7005b3abd3b62cfb02f2",
+                "size": 2107131,
+                "uploadId": "o3QL3Hc8kQlOgL8LfgLe5Pwf5Sh2IDwp",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/cfed3e029417c908307e7005b3abd3b62cfb02f2-1920x1080.png"
+              }
+            },
+            "uploadId": "glDdRskaVnT1Xd7I27ULi2lqbhgFSuAz",
+            "url": "https://cdn.sanity.io/files/61nocsj5/production/3a77f2193ab2f6e2027b6879f08074e12e5d7581.mp4",
+            "width": 1920
+          }
+        }
+      ],
+      "title": "Menace-X"
+    },
+    {
+      "_key": "6896338592f65175d32386fe77a7d4d6",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "xl"
+    },
+    {
+      "_key": "61a5e85b5dbd",
+      "_type": "productVariationsSlice",
+      "products": [
+        {
+          "_key": "e4b2c296e18e",
+          "_type": "product",
+          "characteristics": [
+            {
+              "_key": "4090d2fadf33",
+              "_type": "characteristic",
+              "label": "Transport",
+              "value": "Transportable via MV-22, C-130, CH-47, or CH-53"
+            },
+            {
+              "_key": "14742fb1f8c6",
+              "_type": "characteristic",
+              "label": "Set-Up",
+              "value": "Operational in 10 minutes"
+            },
+            {
+              "_key": "36851ebe4981",
+              "_type": "characteristic",
+              "label": "Power",
+              "value": "Onboard Uninterrupted Power Source (UPS)"
+            },
+            {
+              "_key": "f75a1d0781c4",
+              "_type": "characteristic",
+              "label": "Compute",
+              "value": "Ruggedized compute space"
+            }
+          ],
+          "productDescription": "Extra Large Autonomous Underwater Vehicle (XL-AUV)",
+          "productImage": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-06-06T22:59:03Z",
+              "_id": "image-d048a104e812217085687b6be384d43d409d096a-4000x2660-png",
+              "_rev": "x5j1lgwfh6MCJbEHQZWjvP",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-06-06T22:59:03Z",
+              "assetId": "d048a104e812217085687b6be384d43d409d096a",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.5037593984962405,
+                  "height": 2660,
+                  "width": 4000
+                },
+                "hasAlpha": true,
+                "isOpaque": false,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#434343",
+                    "foreground": "#fff",
+                    "population": 5.05,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#0c0c04",
+                    "foreground": "#fff",
+                    "population": 0.05,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#434343",
+                    "foreground": "#fff",
+                    "population": 5.05,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#727226",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#dddd9b",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#000"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#838383",
+                    "foreground": "#fff",
+                    "population": 1.18,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bfbf3f",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "2025_06_06ConnectedWarfare, MENACE X.1132.png",
+              "path": "images/61nocsj5/production/d048a104e812217085687b6be384d43d409d096a-4000x2660.png",
+              "sha1hash": "d048a104e812217085687b6be384d43d409d096a",
+              "size": 7066713,
+              "uploadId": "to9qJoCqwQeoemoNVDZDIMnXHszyNiBM",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/d048a104e812217085687b6be384d43d409d096a-4000x2660.png"
+            },
+            "crop": {
+              "_type": "sanity.imageCrop",
+              "bottom": 0.007840424018521882,
+              "left": 0.16310864825581398,
+              "right": 0.14218391436628577,
+              "top": 0.07832060899568921
+            },
+            "hotspot": {
+              "_type": "sanity.imageHotspot",
+              "height": 0.9138389669857889,
+              "width": 0.6947074373779003,
+              "x": 0.5104623669447641,
+              "y": 0.5352400924885836
+            }
+          },
+          "productTitle": "General System Desc."
+        }
+      ]
+    },
+    {
+      "_key": "91526677bb5f",
+      "_type": "product3dSlice",
+      "content": [
+        {
+          "_key": "6d427b14e58e",
+          "description": "Allows direct connection with air/space, land, and maritime assets to sense and effect; connect to other nodes that are reachable to create a digital deployment command mesh. ",
+          "title": "Integrated Comms Pathways"
+        },
+        {
+          "_key": "97b7cb8eb9c4",
+          "description": "Menace-X extends Lattice Mesh to the edge to enable distributed operations.",
+          "title": "Lattice"
+        },
+        {
+          "_key": "4d80bfe152da",
+          "description": "Automated comms management, complete systems observability, resilient mesh networking, one-click EMCON mode. ",
+          "title": "Menace Management Interface"
+        }
+      ],
+      "sceneName": "MenaceXScene"
+    },
+    {
+      "_key": "02e26f804b51",
+      "_type": "productQualitiesSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "cardColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "qualities": [
+        {
+          "_key": "6d8ef788fd5e",
+          "_type": "productQuality",
+          "description": "Menace is purpose-built for roll-on/roll-off transport and ruggedized -40°C to 50°C operations across the edge. Less equipment, personnel, and specialization reduces deployment logistics and increases deployment survivability.",
+          "media": [
+            {
+              "_key": "15047b95db0c",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-17T18:51:21Z",
+                "_id": "image-c8d6417c6beb398cf9f0b00b0896478c7f54e785-3000x2251-jpg",
+                "_rev": "Rmu8w9WmfRS5MFvcUPLLHa",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-17T18:51:21Z",
+                "assetId": "c8d6417c6beb398cf9f0b00b0896478c7f54e785",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.332741003998223,
+                    "height": 2251,
+                    "width": 3000
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#544524",
+                      "foreground": "#fff",
+                      "population": 5.13,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7c7017",
+                      "foreground": "#fff",
+                      "population": 2.09,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#544524",
+                      "foreground": "#fff",
+                      "population": 5.13,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c9ad9a",
+                      "foreground": "#000",
+                      "population": 4.88,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#f9dfcf",
+                      "foreground": "#000",
+                      "population": 1.57,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#a47c61",
+                      "foreground": "#fff",
+                      "population": 0.03,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#a8983e",
+                      "foreground": "#fff",
+                      "population": 0.31,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "BQ-Menace-X-June-1.jpg",
+                "path": "images/61nocsj5/production/c8d6417c6beb398cf9f0b00b0896478c7f54e785-3000x2251.jpg",
+                "sha1hash": "c8d6417c6beb398cf9f0b00b0896478c7f54e785",
+                "size": 2822834,
+                "uploadId": "Jn5ghXnJ4kv699ZaYzUX3yrqiazShMn3",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/c8d6417c6beb398cf9f0b00b0896478c7f54e785-3000x2251.jpg"
+              }
+            }
+          ],
+          "title": "Rugged Mobility"
+        },
+        {
+          "_key": "44b1b5c91346",
+          "_type": "productQuality",
+          "description": "Menace is designed to be turnkey and simple to operate. Any operator can set up any Menace at the edge in 10 minutes and connect to advanced C4 in minimal steps — no specialized training required.",
+          "media": [
+            {
+              "_key": "0e4c8a7b3257",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-09T17:10:57Z",
+                "_id": "image-4afe98be373e72f3c0aaa1f3485a6b5cf42bccb0-2000x1501-jpg",
+                "_rev": "T0U3Nwz4AsE7r2IN3zuY0c",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-09T17:10:57Z",
+                "assetId": "4afe98be373e72f3c0aaa1f3485a6b5cf42bccb0",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.3324450366422385,
+                    "height": 1501,
+                    "width": 2000
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#50402c",
+                      "foreground": "#fff",
+                      "population": 10.65,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#702606",
+                      "foreground": "#fff",
+                      "population": 0.01,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#50402c",
+                      "foreground": "#fff",
+                      "population": 10.65,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#b3c3d1",
+                      "foreground": "#000",
+                      "population": 0.37,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#d6e0f6",
+                      "foreground": "#000",
+                      "population": 0.11,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#9a7f57",
+                      "foreground": "#fff",
+                      "population": 1.96,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#ba824e",
+                      "foreground": "#fff",
+                      "population": 0.5,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "Product-Menace-X-Explore-Mini-1.jpg",
+                "path": "images/61nocsj5/production/4afe98be373e72f3c0aaa1f3485a6b5cf42bccb0-2000x1501.jpg",
+                "sha1hash": "4afe98be373e72f3c0aaa1f3485a6b5cf42bccb0",
+                "size": 1041244,
+                "uploadId": "PcFm9SYvLmDe1Ljj84xVuJmKG0q5GpHv",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/4afe98be373e72f3c0aaa1f3485a6b5cf42bccb0-2000x1501.jpg"
+              }
+            }
+          ],
+          "title": "Push-to-Start Simplicity"
+        },
+        {
+          "_key": "2fc8982ebbe0",
+          "_type": "productQuality",
+          "description": "Operators can execute complex C4 workflows in DDIL environments with built-in comms pathways and mesh networking, auto PACE and EMCON management, and third-party hardware and software integrations — all through a single interface.",
+          "media": [
+            {
+              "_key": "2778cc1b3660",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-17T18:52:00Z",
+                "_id": "image-2251bf370c4f01bd797fc03758f6f143d4d162d3-3000x2251-jpg",
+                "_rev": "x8r7rwnZNJLuzU8uzhdZdr",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-17T18:52:00Z",
+                "assetId": "2251bf370c4f01bd797fc03758f6f143d4d162d3",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.332741003998223,
+                    "height": 2251,
+                    "width": 3000
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#424038",
+                      "foreground": "#fff",
+                      "population": 6.16,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#04040c",
+                      "foreground": "#fff",
+                      "population": 0.88,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#424038",
+                      "foreground": "#fff",
+                      "population": 6.16,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#acb3cb",
+                      "foreground": "#000",
+                      "population": 1.67,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#cdd1ed",
+                      "foreground": "#000",
+                      "population": 0.07,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#a16961",
+                      "foreground": "#fff",
+                      "population": 0.01,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#a24d58",
+                      "foreground": "#fff",
+                      "population": 0.02,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "BQ-Menace-X-June-2.jpg",
+                "path": "images/61nocsj5/production/2251bf370c4f01bd797fc03758f6f143d4d162d3-3000x2251.jpg",
+                "sha1hash": "2251bf370c4f01bd797fc03758f6f143d4d162d3",
+                "size": 3663009,
+                "uploadId": "7IGlkF7uqXpHW4MKSTv9Cd1XNTLeaA7E",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/2251bf370c4f01bd797fc03758f6f143d4d162d3-3000x2251.jpg"
+              }
+            }
+          ],
+          "title": "Mission Connectivity"
+        }
+      ],
+      "title": "Build Qualities"
+    },
+    {
+      "_key": "3b72c3d0044a",
+      "_type": "productExploreSlice",
+      "coverMedia": {
+        "type": "video",
+        "video": {
+          "_type": "videoWithMeta",
+          "asset": {
+            "_createdAt": "2025-06-19T00:30:28Z",
+            "_id": "file-bb4ade6f55291909e509c04119d05af69a2a8ff4-mp4",
+            "_rev": "D4r3X4EzJ2A1fTpCRnlQ4G",
+            "_system": {
+              "base": {
+                "id": "file-bb4ade6f55291909e509c04119d05af69a2a8ff4-mp4",
+                "rev": "EHnqgPllCFcUcP6S01b2Ci"
+              }
+            },
+            "_type": "sanity.fileAsset",
+            "_updatedAt": "2025-07-03T14:24:02Z",
+            "assetId": "bb4ade6f55291909e509c04119d05af69a2a8ff4",
+            "duration": 135.218417,
+            "extension": "mp4",
+            "height": 2160,
+            "mimeType": "video/mp4",
+            "optimized": [
+              {
+                "_key": "d66b24bd47b4",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-06-25T18:29:53Z",
+                  "_id": "file-4cba17a25079abb394032361a34ecd422e1c00ff-mp4",
+                  "_rev": "NHQt83J1WoMv22VJca4N0m",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-07-11T22:31:11Z",
+                  "assetId": "4cba17a25079abb394032361a34ecd422e1c00ff",
+                  "duration": 135.218417,
+                  "extension": "mp4",
+                  "height": 1080,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "NHQt83J1WoMv22VJca4Q8p",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Menace-FoS_UHD_H264_YouTube_DLVD_05042025_autooptimized_1920x1080.mp4",
+                  "path": "files/61nocsj5/production/4cba17a25079abb394032361a34ecd422e1c00ff.mp4",
+                  "sha1hash": "4cba17a25079abb394032361a34ecd422e1c00ff",
+                  "size": 46696444,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-87e047588f38a4061b1ae6d1cac85dca8157a73a-3840x2160-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "711eWxn0H1VvAaY0XFXTtHeTLE9nSUFg",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/4cba17a25079abb394032361a34ecd422e1c00ff.mp4",
+                  "width": 1920
+                }
+              },
+              {
+                "_key": "c6e17c20bb10",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-06-25T18:29:58Z",
+                  "_id": "file-ab3f29c1824f106b349ca4494af8c145deb1a56c-mp4",
+                  "_rev": "NHQt83J1WoMv22VJca4N0m",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-07-11T22:31:11Z",
+                  "assetId": "ab3f29c1824f106b349ca4494af8c145deb1a56c",
+                  "duration": 135.218417,
+                  "extension": "mp4",
+                  "height": 720,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "NHQt83J1WoMv22VJca4Xw7",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Menace-FoS_UHD_H264_YouTube_DLVD_05042025_autooptimized_1280x720.mp4",
+                  "path": "files/61nocsj5/production/ab3f29c1824f106b349ca4494af8c145deb1a56c.mp4",
+                  "sha1hash": "ab3f29c1824f106b349ca4494af8c145deb1a56c",
+                  "size": 25201881,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-87e047588f38a4061b1ae6d1cac85dca8157a73a-3840x2160-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "4rG02zt5yYseuS4N7vG1z4ySWdeNraHE",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/ab3f29c1824f106b349ca4494af8c145deb1a56c.mp4",
+                  "width": 1280
+                }
+              }
+            ],
+            "originalFilename": "2025_Menace-FoS_UHD_H264_YouTube_DLVD_05042025.mp4",
+            "path": "files/61nocsj5/production/bb4ade6f55291909e509c04119d05af69a2a8ff4.mp4",
+            "processingCompleted": "2025-07-03T14:24:01.958Z",
+            "processingStarted": "2025-07-03T14:18:33.561Z",
+            "processingStatus": "completed",
+            "sha1hash": "bb4ade6f55291909e509c04119d05af69a2a8ff4",
+            "size": 330993252,
+            "thumbnail": {
+              "_type": "image",
+              "asset": {
+                "_createdAt": "2025-06-19T00:30:54Z",
+                "_id": "image-87e047588f38a4061b1ae6d1cac85dca8157a73a-3840x2160-png",
+                "_rev": "D4r3X4EzJ2A1fTpCRnhfwG",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-07-03T14:18:53Z",
+                "assetId": "87e047588f38a4061b1ae6d1cac85dca8157a73a",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "blurHash": "M568Qwoy8{ayj[_MafD*kBofs:WCRjayof",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.7777777777777777,
+                    "height": 2160,
+                    "width": 3840
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAACM0lEQVR4nB3OaVPaQACA4fyAthy5997NJtkkCxi5D1HBA1EsCFqgUPGYsZ3+/+8d+/WdeWZeg3IUKpboMK2otJJUcz04786W0+VmvtouNrvldr963NxPF5enV/3+qNscNGMdU0F4SA2IAMQQEsgly2ppZ9Cazic/X9eHj/3hY/f8vl3/Wj1sZrPV5Ox62Bm08mYtVAEmAEDXKBYLhWLBdq1Yh4NR72Y+edw97N83L7/3b38Pr3+ed2/rzWH1uF/cLq5PRv28WYuTEFPoepbh+a4PPRHxxqA+vh1PH6bzp/vF091q+319eNq+rH/sV8v17HYxubwbDy9O6r260jEiwHZMQ2VhWol1PWsMGu3TTnvY6Z/1huP++Ob8+v7q6u5iNDkbjnqtbr16XMlyneU6TCRAnmkWDRmxOBVKy7SmVFXFWqVHOm/nndN2+6R11KoetWuN7vHnbRpxyXksWMgB9k2zYCACKANMIBFSHrFACamCREe6liQ6DBSXaZBUlc4zlUVCUiow5thHvmkVDSowYZByQAWiAgcRi5MgSWUUcyEJ4RDz/z3mMmKBpExgSIAPPds2DRYQQgHjUASYMiQkSXSYZKEICGEQYA8RgAiAxAfQxcTHFALouZ5tWSXDA47nmgi5lAJMAOUoCJmMuYgYlxRThAgA2PeA47im51k+cLxPWS6XC0ah8KVc+mpbReDbhCMeMi5JEDFViZSOKcefzLdt17TtkuOUbads2yXTLJZK3/4BZktxfOohLjAAAAAASUVORK5CYII=",
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#40473f",
+                      "foreground": "#fff",
+                      "population": 6.86,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#1c240c",
+                      "foreground": "#fff",
+                      "population": 0.01,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#40473f",
+                      "foreground": "#fff",
+                      "population": 6.86,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#597226",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c7dd9b",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#748476",
+                      "foreground": "#fff",
+                      "population": 0.03,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#94bf3f",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "0c274168-bd0f-430c-94e5-6ebe73da5f63.png",
+                "path": "images/61nocsj5/production/87e047588f38a4061b1ae6d1cac85dca8157a73a-3840x2160.png",
+                "sha1hash": "87e047588f38a4061b1ae6d1cac85dca8157a73a",
+                "size": 2595832,
+                "uploadId": "1b2ygLHDWb9YjmutwgsE2AMSnh96YGX7",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/87e047588f38a4061b1ae6d1cac85dca8157a73a-3840x2160.png"
+              }
+            },
+            "uploadId": "5Uoty34uknnXVpSVmf1ivR3IPJC7kJdM",
+            "url": "https://cdn.sanity.io/files/61nocsj5/production/bb4ade6f55291909e509c04119d05af69a2a8ff4.mp4",
+            "width": 3840
+          }
+        }
+      },
+      "modalMedia": {
+        "type": "video",
+        "video": {
+          "_type": "videoWithMeta",
+          "asset": {
+            "_createdAt": "2025-06-19T00:30:28Z",
+            "_id": "file-bb4ade6f55291909e509c04119d05af69a2a8ff4-mp4",
+            "_rev": "D4r3X4EzJ2A1fTpCRnlQ4G",
+            "_system": {
+              "base": {
+                "id": "file-bb4ade6f55291909e509c04119d05af69a2a8ff4-mp4",
+                "rev": "EHnqgPllCFcUcP6S01b2Ci"
+              }
+            },
+            "_type": "sanity.fileAsset",
+            "_updatedAt": "2025-07-03T14:24:02Z",
+            "assetId": "bb4ade6f55291909e509c04119d05af69a2a8ff4",
+            "duration": 135.218417,
+            "extension": "mp4",
+            "height": 2160,
+            "mimeType": "video/mp4",
+            "optimized": [
+              {
+                "_key": "d66b24bd47b4",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-06-25T18:29:53Z",
+                  "_id": "file-4cba17a25079abb394032361a34ecd422e1c00ff-mp4",
+                  "_rev": "NHQt83J1WoMv22VJca4N0m",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-07-11T22:31:11Z",
+                  "assetId": "4cba17a25079abb394032361a34ecd422e1c00ff",
+                  "duration": 135.218417,
+                  "extension": "mp4",
+                  "height": 1080,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "NHQt83J1WoMv22VJca4Q8p",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Menace-FoS_UHD_H264_YouTube_DLVD_05042025_autooptimized_1920x1080.mp4",
+                  "path": "files/61nocsj5/production/4cba17a25079abb394032361a34ecd422e1c00ff.mp4",
+                  "sha1hash": "4cba17a25079abb394032361a34ecd422e1c00ff",
+                  "size": 46696444,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-87e047588f38a4061b1ae6d1cac85dca8157a73a-3840x2160-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "711eWxn0H1VvAaY0XFXTtHeTLE9nSUFg",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/4cba17a25079abb394032361a34ecd422e1c00ff.mp4",
+                  "width": 1920
+                }
+              },
+              {
+                "_key": "c6e17c20bb10",
+                "_type": "videoWithMeta",
+                "asset": {
+                  "_createdAt": "2025-06-25T18:29:58Z",
+                  "_id": "file-ab3f29c1824f106b349ca4494af8c145deb1a56c-mp4",
+                  "_rev": "NHQt83J1WoMv22VJca4N0m",
+                  "_type": "sanity.fileAsset",
+                  "_updatedAt": "2025-07-11T22:31:11Z",
+                  "assetId": "ab3f29c1824f106b349ca4494af8c145deb1a56c",
+                  "duration": 135.218417,
+                  "extension": "mp4",
+                  "height": 720,
+                  "mimeType": "video/mp4",
+                  "opt": {
+                    "media": {
+                      "tags": [
+                        {
+                          "_key": "NHQt83J1WoMv22VJca4Xw7",
+                          "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                          "_type": "reference",
+                          "_weak": true
+                        }
+                      ]
+                    }
+                  },
+                  "originalFilename": "2025_Menace-FoS_UHD_H264_YouTube_DLVD_05042025_autooptimized_1280x720.mp4",
+                  "path": "files/61nocsj5/production/ab3f29c1824f106b349ca4494af8c145deb1a56c.mp4",
+                  "sha1hash": "ab3f29c1824f106b349ca4494af8c145deb1a56c",
+                  "size": 25201881,
+                  "thumbnail": {
+                    "_type": "image",
+                    "asset": {
+                      "_ref": "image-87e047588f38a4061b1ae6d1cac85dca8157a73a-3840x2160-png",
+                      "_type": "reference"
+                    }
+                  },
+                  "uploadId": "4rG02zt5yYseuS4N7vG1z4ySWdeNraHE",
+                  "url": "https://cdn.sanity.io/files/61nocsj5/production/ab3f29c1824f106b349ca4494af8c145deb1a56c.mp4",
+                  "width": 1280
+                }
+              }
+            ],
+            "originalFilename": "2025_Menace-FoS_UHD_H264_YouTube_DLVD_05042025.mp4",
+            "path": "files/61nocsj5/production/bb4ade6f55291909e509c04119d05af69a2a8ff4.mp4",
+            "processingCompleted": "2025-07-03T14:24:01.958Z",
+            "processingStarted": "2025-07-03T14:18:33.561Z",
+            "processingStatus": "completed",
+            "sha1hash": "bb4ade6f55291909e509c04119d05af69a2a8ff4",
+            "size": 330993252,
+            "thumbnail": {
+              "_type": "image",
+              "asset": {
+                "_createdAt": "2025-06-19T00:30:54Z",
+                "_id": "image-87e047588f38a4061b1ae6d1cac85dca8157a73a-3840x2160-png",
+                "_rev": "D4r3X4EzJ2A1fTpCRnhfwG",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-07-03T14:18:53Z",
+                "assetId": "87e047588f38a4061b1ae6d1cac85dca8157a73a",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "blurHash": "M568Qwoy8{ayj[_MafD*kBofs:WCRjayof",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.7777777777777777,
+                    "height": 2160,
+                    "width": 3840
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAACM0lEQVR4nB3OaVPaQACA4fyAthy5997NJtkkCxi5D1HBA1EsCFqgUPGYsZ3+/+8d+/WdeWZeg3IUKpboMK2otJJUcz04786W0+VmvtouNrvldr963NxPF5enV/3+qNscNGMdU0F4SA2IAMQQEsgly2ppZ9Cazic/X9eHj/3hY/f8vl3/Wj1sZrPV5Ox62Bm08mYtVAEmAEDXKBYLhWLBdq1Yh4NR72Y+edw97N83L7/3b38Pr3+ed2/rzWH1uF/cLq5PRv28WYuTEFPoepbh+a4PPRHxxqA+vh1PH6bzp/vF091q+319eNq+rH/sV8v17HYxubwbDy9O6r260jEiwHZMQ2VhWol1PWsMGu3TTnvY6Z/1huP++Ob8+v7q6u5iNDkbjnqtbr16XMlyneU6TCRAnmkWDRmxOBVKy7SmVFXFWqVHOm/nndN2+6R11KoetWuN7vHnbRpxyXksWMgB9k2zYCACKANMIBFSHrFACamCREe6liQ6DBSXaZBUlc4zlUVCUiow5thHvmkVDSowYZByQAWiAgcRi5MgSWUUcyEJ4RDz/z3mMmKBpExgSIAPPds2DRYQQgHjUASYMiQkSXSYZKEICGEQYA8RgAiAxAfQxcTHFALouZ5tWSXDA47nmgi5lAJMAOUoCJmMuYgYlxRThAgA2PeA47im51k+cLxPWS6XC0ah8KVc+mpbReDbhCMeMi5JEDFViZSOKcefzLdt17TtkuOUbads2yXTLJZK3/4BZktxfOohLjAAAAAASUVORK5CYII=",
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#40473f",
+                      "foreground": "#fff",
+                      "population": 6.86,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#1c240c",
+                      "foreground": "#fff",
+                      "population": 0.01,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#40473f",
+                      "foreground": "#fff",
+                      "population": 6.86,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#597226",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c7dd9b",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#748476",
+                      "foreground": "#fff",
+                      "population": 0.03,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#94bf3f",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "0c274168-bd0f-430c-94e5-6ebe73da5f63.png",
+                "path": "images/61nocsj5/production/87e047588f38a4061b1ae6d1cac85dca8157a73a-3840x2160.png",
+                "sha1hash": "87e047588f38a4061b1ae6d1cac85dca8157a73a",
+                "size": 2595832,
+                "uploadId": "1b2ygLHDWb9YjmutwgsE2AMSnh96YGX7",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/87e047588f38a4061b1ae6d1cac85dca8157a73a-3840x2160.png"
+              }
+            },
+            "uploadId": "5Uoty34uknnXVpSVmf1ivR3IPJC7kJdM",
+            "url": "https://cdn.sanity.io/files/61nocsj5/production/bb4ade6f55291909e509c04119d05af69a2a8ff4.mp4",
+            "width": 3840
+          }
+        }
+      },
+      "title": "Own the Edge"
+    },
+    {
+      "_key": "9e688793891f",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "xxl"
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "menace-x"
+  },
+  "title": "Menace XDR",
+  "path": "menace-x"
+}

@@ -1,0 +1,119 @@
+{
+  "_createdAt": "2026-01-27T00:00:00Z",
+  "_id": "pam-sentry-001",
+  "_rev": "PAM-SEN001",
+  "_type": "page",
+  "_updatedAt": "2026-01-27T00:00:00Z",
+  "category": "product",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "header-slice",
+      "_type": "productHeaderSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "column1": [
+        {
+          "_key": "col1-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span1",
+              "_type": "span",
+              "marks": [],
+              "text": "Security & Compliance Automation"
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "col1-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span2",
+              "_type": "span",
+              "marks": [],
+              "text": "[SCA]"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "column2": [
+        {
+          "_key": "col2-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span3",
+              "_type": "span",
+              "marks": [],
+              "text": "Sentry Guard automates security monitoring and compliance controls across your infrastructure and applications."
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "col2-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span4",
+              "_type": "span",
+              "marks": [],
+              "text": "With continuous compliance monitoring, policy enforcement, and automated evidence collection, Sentry simplifies security and regulatory compliance."
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        }
+      ],
+      "title": "Sentry Guard"
+    },
+    {
+      "_key": "qualities-slice",
+      "_type": "productQualitiesSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "cardColor": {
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "qualities": [
+        {
+          "_key": "qual-1",
+          "_type": "productQuality",
+          "description": "Built-in compliance frameworks for GDPR, HIPAA, SOX, PCI-DSS, and SOC 2. Automated control checks and evidence collection for audit readiness.",
+          "title": "Compliance Automation"
+        },
+        {
+          "_key": "qual-2",
+          "_type": "productQuality",
+          "description": "Define security policies as code and enforce them across all environments. Prevent misconfigurations before they reach production.",
+          "title": "Policy as Code"
+        },
+        {
+          "_key": "qual-3",
+          "_type": "productQuality",
+          "description": "Real-time threat detection and incident response. Integrated with SIEM platforms and security tools for comprehensive threat management.",
+          "title": "Threat Detection"
+        }
+      ],
+      "title": "Security Features"
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "sentry-tower"
+  },
+  "title": "Sentry Guard",
+  "path": "sentry-tower"
+}

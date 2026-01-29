@@ -1,0 +1,3607 @@
+{
+  "_createdAt": "2025-03-18T06:14:17Z",
+  "_id": "e89bef56-785e-4374-a5ed-02677442fcd5",
+  "_rev": "pt49lkRbh5FaG5YiQGBcxS",
+  "_system": {
+    "base": {
+      "id": "e89bef56-785e-4374-a5ed-02677442fcd5",
+      "rev": "2Tmb7ZgWJ2LGZDfjLHWBSN"
+    }
+  },
+  "_type": "page",
+  "_updatedAt": "2026-01-15T05:02:28Z",
+  "category": "",
+  "meta": {
+    "_type": "meta",
+    "description": "PAM brings FAANG-level software infrastructure and AI automation to enterprise organizations. Transform your operations with intelligent automation, cloud infrastructure, and advanced analytics. ",
+    "title": "Transforming U.S. Defense Capabilities with Advanced Technology"
+  },
+  "parent": null,
+  "slices": [
+    {
+      "_key": "9c45887c2b61",
+      "_type": "navColorSlice",
+      "navColorMode": "solid-black"
+    },
+    {
+      "_key": "a688e3231e4a",
+      "_type": "homeHero",
+      "heroMedia": [
+        {
+          "_key": "64fbe72f393b",
+          "breakpoint": 0,
+          "video": {
+            "_type": "videoWithMeta",
+            "asset": {
+              "_createdAt": "2025-11-21T20:42:57Z",
+              "_id": "file-df3ecf45617cc98348221cb192cd7b43b7bacf17-mp4",
+              "_rev": "lrM6sPH5UdqRTZ8gBlsYwJ",
+              "_type": "sanity.fileAsset",
+              "_updatedAt": "2025-11-21T20:44:36Z",
+              "assetId": "df3ecf45617cc98348221cb192cd7b43b7bacf17",
+              "duration": 30.78075,
+              "extension": "mp4",
+              "height": 1080,
+              "mimeType": "video/mp4",
+              "optimized": [
+                {
+                  "_key": "056c4e3efd78",
+                  "_type": "videoWithMeta",
+                  "asset": {
+                    "_createdAt": "2025-11-21T20:44:28Z",
+                    "_id": "file-c49241df7fc010216d92b6fae03f4c05882344be-mp4",
+                    "_rev": "xegIpuks1wSCscM9vERKbP",
+                    "_type": "sanity.fileAsset",
+                    "_updatedAt": "2025-12-11T00:12:41Z",
+                    "assetId": "c49241df7fc010216d92b6fae03f4c05882344be",
+                    "duration": 30.78075,
+                    "extension": "mp4",
+                    "height": 1080,
+                    "mimeType": "video/mp4",
+                    "opt": {
+                      "media": {
+                        "tags": [
+                          {
+                            "_key": "xegIpuks1wSCscM9vERNLy",
+                            "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                            "_type": "reference",
+                            "_weak": true
+                          }
+                        ]
+                      }
+                    },
+                    "originalFilename": "2025_Home-Page_Masthead_V3_autooptimized_1920x1080.mp4",
+                    "path": "files/61nocsj5/production/c49241df7fc010216d92b6fae03f4c05882344be.mp4",
+                    "sha1hash": "c49241df7fc010216d92b6fae03f4c05882344be",
+                    "size": 14602255,
+                    "thumbnail": {
+                      "_type": "image",
+                      "asset": {
+                        "_ref": "image-cb21015c90b01ff45e416a1cf8766ec64b1c6851-1920x1080-png",
+                        "_type": "reference"
+                      }
+                    },
+                    "uploadId": "rydzRtsNtTcfV8iuswEBvEjoed6uFZsy",
+                    "url": "https://cdn.sanity.io/files/61nocsj5/production/c49241df7fc010216d92b6fae03f4c05882344be.mp4",
+                    "width": 1920
+                  }
+                },
+                {
+                  "_key": "b54f6804469c",
+                  "_type": "videoWithMeta",
+                  "asset": {
+                    "_createdAt": "2025-11-21T20:44:32Z",
+                    "_id": "file-c1f8acc9de6590e828321b4e6bcd2f30ddc00297-mp4",
+                    "_rev": "xegIpuks1wSCscM9vERKbP",
+                    "_type": "sanity.fileAsset",
+                    "_updatedAt": "2025-12-11T00:12:41Z",
+                    "assetId": "c1f8acc9de6590e828321b4e6bcd2f30ddc00297",
+                    "duration": 30.78075,
+                    "extension": "mp4",
+                    "height": 720,
+                    "mimeType": "video/mp4",
+                    "opt": {
+                      "media": {
+                        "tags": [
+                          {
+                            "_key": "xegIpuks1wSCscM9vERLWG",
+                            "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                            "_type": "reference",
+                            "_weak": true
+                          }
+                        ]
+                      }
+                    },
+                    "originalFilename": "2025_Home-Page_Masthead_V3_autooptimized_1280x720.mp4",
+                    "path": "files/61nocsj5/production/c1f8acc9de6590e828321b4e6bcd2f30ddc00297.mp4",
+                    "sha1hash": "c1f8acc9de6590e828321b4e6bcd2f30ddc00297",
+                    "size": 6732450,
+                    "thumbnail": {
+                      "_type": "image",
+                      "asset": {
+                        "_ref": "image-cb21015c90b01ff45e416a1cf8766ec64b1c6851-1920x1080-png",
+                        "_type": "reference"
+                      }
+                    },
+                    "uploadId": "9zMnqeiv03IhB8hE0P6xNyGgccRl6kAA",
+                    "url": "https://cdn.sanity.io/files/61nocsj5/production/c1f8acc9de6590e828321b4e6bcd2f30ddc00297.mp4",
+                    "width": 1280
+                  }
+                }
+              ],
+              "originalFilename": "2025_Home-Page_Masthead_V3.mp4",
+              "path": "files/61nocsj5/production/df3ecf45617cc98348221cb192cd7b43b7bacf17.mp4",
+              "processingCompleted": "2025-11-21T20:44:36.827Z",
+              "processingStarted": "2025-11-21T20:43:00.595Z",
+              "processingStatus": "completed",
+              "sha1hash": "df3ecf45617cc98348221cb192cd7b43b7bacf17",
+              "size": 63322028,
+              "thumbnail": {
+                "_type": "image",
+                "asset": {
+                  "_createdAt": "2025-11-21T20:43:12Z",
+                  "_id": "image-cb21015c90b01ff45e416a1cf8766ec64b1c6851-1920x1080-png",
+                  "_rev": "ceGn0GVpIGs2jPKthLb80n",
+                  "_type": "sanity.imageAsset",
+                  "_updatedAt": "2025-11-21T20:43:12Z",
+                  "assetId": "cb21015c90b01ff45e416a1cf8766ec64b1c6851",
+                  "extension": "png",
+                  "metadata": {
+                    "_type": "sanity.imageMetadata",
+                    "blurHash": "MA6%p1}=-Tj@WV}=^N$$fQWV$%xZs.j@az",
+                    "dimensions": {
+                      "_type": "sanity.imageDimensions",
+                      "aspectRatio": 1.7777777777777777,
+                      "height": 1080,
+                      "width": 1920
+                    },
+                    "hasAlpha": false,
+                    "isOpaque": true,
+                    "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAPoAAAD6AG1e1JrAAABOUlEQVR4nMWPu0/CUBjF73cf7b0tXAtYLDSWFiS8tJpUcfQRUSCSJgaiDsbHQKIokcUYR4OLcXAn/q8GEictq7/p5Ds5Od9Bk9tgchd8DYKPS/9q1w23smHdrheTlsGlYFIwzgigCF5PK+Pz6uf12vtFrX/g3uznHlqFzqZVzMRcU1uxYoauYIC/80+d/LDpPoeFt7PSqO2N2t6w6bU20r4jK3YsZ2q6SiObx918f8/ubS8NGsuPR879odOtW+tOvJTRPVNIQTGOzKKXY7vlJ1ZtrVFLnASLO2UjnxYLgsYF1VVC5yQRQr1AFtOq5CSXUsoZnjVYXMUKQRgQAUQxipg7o2oxyaevcQZS4KROUhrWGVAMKgVOgcwp1xgQPBUAiGDEKWgMFAIYEMPAZiKS3xb8HKdi7uT/4xtbuiUg9EhSjwAAAABJRU5ErkJggg==",
+                    "palette": {
+                      "_type": "sanity.imagePalette",
+                      "darkMuted": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#58462d",
+                        "foreground": "#fff",
+                        "population": 0.17,
+                        "title": "#fff"
+                      },
+                      "darkVibrant": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#642c04",
+                        "foreground": "#fff",
+                        "population": 0.01,
+                        "title": "#fff"
+                      },
+                      "dominant": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#9a7d61",
+                        "foreground": "#fff",
+                        "population": 0.22,
+                        "title": "#fff"
+                      },
+                      "lightMuted": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#885110",
+                        "foreground": "#fff",
+                        "population": 0,
+                        "title": "#fff"
+                      },
+                      "lightVibrant": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#f0c088",
+                        "foreground": "#000",
+                        "population": 0,
+                        "title": "#000"
+                      },
+                      "muted": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#9a7d61",
+                        "foreground": "#fff",
+                        "population": 0.22,
+                        "title": "#fff"
+                      },
+                      "vibrant": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#a86414",
+                        "foreground": "#fff",
+                        "population": 0.01,
+                        "title": "#fff"
+                      }
+                    }
+                  },
+                  "mimeType": "image/png",
+                  "originalFilename": "e60a0afd-ec91-4928-9b30-1328c0417a51.png",
+                  "path": "images/61nocsj5/production/cb21015c90b01ff45e416a1cf8766ec64b1c6851-1920x1080.png",
+                  "sha1hash": "cb21015c90b01ff45e416a1cf8766ec64b1c6851",
+                  "size": 198285,
+                  "uploadId": "3hRE2Nc9kJaemQkzUxB1m9YiHxLqMbwC",
+                  "url": "https://cdn.sanity.io/images/61nocsj5/production/cb21015c90b01ff45e416a1cf8766ec64b1c6851-1920x1080.png"
+                }
+              },
+              "uploadId": "U9HY4E6WsoTROJARcsrPi4fIq1AKSEMF",
+              "url": "https://cdn.sanity.io/files/61nocsj5/production/df3ecf45617cc98348221cb192cd7b43b7bacf17.mp4",
+              "width": 1920
+            }
+          }
+        },
+        {
+          "_key": "7fe6b34482b1",
+          "breakpoint": 768,
+          "video": {
+            "_type": "videoWithMeta",
+            "asset": {
+              "_createdAt": "2025-11-21T20:57:06Z",
+              "_id": "file-bd2c4e89a086133499fbc4f47e284e1adb05c547-mp4",
+              "_rev": "ceGn0GVpIGs2jPKthLmj0D",
+              "_type": "sanity.fileAsset",
+              "_updatedAt": "2025-11-21T20:57:59Z",
+              "assetId": "bd2c4e89a086133499fbc4f47e284e1adb05c547",
+              "duration": 30.78075,
+              "extension": "mp4",
+              "height": 1920,
+              "mimeType": "video/mp4",
+              "optimized": [
+                {
+                  "_key": "1c270efe96ea",
+                  "_type": "videoWithMeta",
+                  "asset": {
+                    "_createdAt": "2025-11-21T20:57:51Z",
+                    "_id": "file-de3fa2a98c07d61fa84c4d6af460836a013981d9-mp4",
+                    "_rev": "xegIpuks1wSCscM9vERKbP",
+                    "_type": "sanity.fileAsset",
+                    "_updatedAt": "2025-12-11T00:12:41Z",
+                    "assetId": "de3fa2a98c07d61fa84c4d6af460836a013981d9",
+                    "duration": 30.78075,
+                    "extension": "mp4",
+                    "height": 1080,
+                    "mimeType": "video/mp4",
+                    "opt": {
+                      "media": {
+                        "tags": [
+                          {
+                            "_key": "xegIpuks1wSCscM9vERL9W",
+                            "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                            "_type": "reference",
+                            "_weak": true
+                          }
+                        ]
+                      }
+                    },
+                    "originalFilename": "2025_Home-Page_Masthead_V3_9x16_autooptimized_608x1080.mp4",
+                    "path": "files/61nocsj5/production/de3fa2a98c07d61fa84c4d6af460836a013981d9.mp4",
+                    "sha1hash": "de3fa2a98c07d61fa84c4d6af460836a013981d9",
+                    "size": 4495244,
+                    "thumbnail": {
+                      "_type": "image",
+                      "asset": {
+                        "_ref": "image-c90c5474680ff0729e0e157aba6b00b067bdc3b9-1080x1920-png",
+                        "_type": "reference"
+                      }
+                    },
+                    "uploadId": "lZguNSdMznyEGUNSvlaLjNhokGMeZlYz",
+                    "url": "https://cdn.sanity.io/files/61nocsj5/production/de3fa2a98c07d61fa84c4d6af460836a013981d9.mp4",
+                    "width": 608
+                  }
+                },
+                {
+                  "_key": "e65a73997e35",
+                  "_type": "videoWithMeta",
+                  "asset": {
+                    "_createdAt": "2025-11-21T20:57:55Z",
+                    "_id": "file-2fe2a8dc8624d8f7a810fa89a983b5069f9337d2-mp4",
+                    "_rev": "xegIpuks1wSCscM9vERKbP",
+                    "_type": "sanity.fileAsset",
+                    "_updatedAt": "2025-12-11T00:12:41Z",
+                    "assetId": "2fe2a8dc8624d8f7a810fa89a983b5069f9337d2",
+                    "duration": 30.78075,
+                    "extension": "mp4",
+                    "height": 720,
+                    "mimeType": "video/mp4",
+                    "opt": {
+                      "media": {
+                        "tags": [
+                          {
+                            "_key": "xegIpuks1wSCscM9vERMvR",
+                            "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                            "_type": "reference",
+                            "_weak": true
+                          }
+                        ]
+                      }
+                    },
+                    "originalFilename": "2025_Home-Page_Masthead_V3_9x16_autooptimized_406x720.mp4",
+                    "path": "files/61nocsj5/production/2fe2a8dc8624d8f7a810fa89a983b5069f9337d2.mp4",
+                    "sha1hash": "2fe2a8dc8624d8f7a810fa89a983b5069f9337d2",
+                    "size": 2259250,
+                    "thumbnail": {
+                      "_type": "image",
+                      "asset": {
+                        "_ref": "image-c90c5474680ff0729e0e157aba6b00b067bdc3b9-1080x1920-png",
+                        "_type": "reference"
+                      }
+                    },
+                    "uploadId": "fZMOUeOQ3pJQXeicsldUt32NKlIxo40J",
+                    "url": "https://cdn.sanity.io/files/61nocsj5/production/2fe2a8dc8624d8f7a810fa89a983b5069f9337d2.mp4",
+                    "width": 406
+                  }
+                }
+              ],
+              "originalFilename": "2025_Home-Page_Masthead_V3_9x16.mp4",
+              "path": "files/61nocsj5/production/bd2c4e89a086133499fbc4f47e284e1adb05c547.mp4",
+              "processingCompleted": "2025-11-21T20:57:59.035Z",
+              "processingStarted": "2025-11-21T20:57:09.213Z",
+              "processingStatus": "completed",
+              "sha1hash": "bd2c4e89a086133499fbc4f47e284e1adb05c547",
+              "size": 42302054,
+              "thumbnail": {
+                "_type": "image",
+                "asset": {
+                  "_createdAt": "2025-11-21T20:57:20Z",
+                  "_id": "image-c90c5474680ff0729e0e157aba6b00b067bdc3b9-1080x1920-png",
+                  "_rev": "ceGn0GVpIGs2jPKthLmW9R",
+                  "_type": "sanity.imageAsset",
+                  "_updatedAt": "2025-11-21T20:57:20Z",
+                  "assetId": "c90c5474680ff0729e0e157aba6b00b067bdc3b9",
+                  "extension": "png",
+                  "metadata": {
+                    "_type": "sanity.imageMetadata",
+                    "blurHash": "cPAlXms.WW}=s.az%0s.oKS4s.oKR+s.az",
+                    "dimensions": {
+                      "_type": "sanity.imageDimensions",
+                      "aspectRatio": 0.5625,
+                      "height": 1920,
+                      "width": 1080
+                    },
+                    "hasAlpha": false,
+                    "isOpaque": true,
+                    "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAkCAIAAAAGkY33AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAEk0lEQVR4nO2P+1NSaRjH33ODwxEOICAc4cDhJpxzOBxAgRC0DHVcC7soKSoIgnczyZydqc2aLGejWi3JW2rWbCu1/+TO0S7T7jaz/bI/9Z3vvPPO+z6f5/k+4Hgpdrx0prYUe39L8odbsT+XW09dW4q9nGq+N8gvX2YXUk0zPa5SlzN7zt4fo7sDVII1gNpSrCbBZ95/8odbH893i9G7aS7pN4qMRrBpvGaStUh2mpRmHdGgloODuZbD+Zaj6+G3N8K/L0b+WIwcl6PHN6O1m9HjcvThMB/36sz1CpuBcJqUCa++WzS2sfpmp9ZHk+DRML82wj/O+p6OCesF/4txsVoStyeDu9Ohw7nmZ2NCX5iy6gmnqe5iM3X/GrcxHqjk/KsZfiXNgidZXyXL/zrKrw1zqxl2dUjywwz7MMOtDfN3095UmKL1CsFKTnQy63nxzfXwcTlaK0dqi1Hwei50OBvanwnuTwd2p8SdCXGrJFaLwvOCsJEX1oa5gTNmn5W8GqF+6fdUsr696eC7G+FaOfJ+MQK2Sv6nOd/jEX5zXDiYDryZC76dl3x0ctmZ8OfPWWNN9aWkbXWIffAp1INB9n7aC0rnrRdCxg5e3x+lbvY61nP84UzgaFY8mg28nQ/sTvoLHbTIkJ2CIZOwDMXN6VhjX4upy284y+rAQJSKujROI8EYiHiT9ueU49Wk/3BKPJgSX8+I20Uhf44OMGRvsGEiaZ3pss522yaT1rF2S6a1ETxIu8s/McOtVAen6/TplnqZap7bKwmvJoSDSX81z+fPWhIe7UIPs5nnt4r8dtG3Pe6r5vn1UQ7sjHMvC+z6qOf+Ved0ks4mqOkkvTrg3ipwr0r8Zo7Nt5vbvdrlC/Z9qZ3k/ZKvkvEudDOgOuZ9mfdWc557V+yXQga3ifBSdZmYqTLk3i2wG6OeXFtjm0dT7rFtF7idcW6vyFVz7GwnLVpV4Pmoe2PUvXKZSQV1dL1chkJKOdLuUa9cYrZynmcZVzZuSrjVC12Was6zmfU8GXLd6bOngvoGUgZ+yzgqg/biWZPLiGMIBEFAKYfjbtXtFP1ixFUZdIzEjK0u8nrSvJ5x3Ukx1yINrS61w4CrcAQ8TltX+iwXA1qdEoUgAAFA4khbk2q5p/HJILM2YMtEDRGHqthmvH2B7gvorTq8To7IEAiBIbCSaszH9YKFUMhgCAIAADkKORvwi35tuct0r898LVzPNSoSLlUnp7YbcDkqpTspBGCyXd/CEKQCgeHTBwBBAMdgSo2d96rmOwz9Ia1Zi6kViJZAcfTjgI/q5pQmNfqZ/MwjMGB02EBInfKTRlLaCIakmV9qAAAOPUZ8Cvw3Xl+HdDQR3WydUYXCkLQOjkEoLH3BUncpIQT/gzyFSRxupvG4Q2FQIigMGeoQhw6lSISQWkByFAJfRfkaxjGI1qBOHaaUwwgMTCq0zYF3unG3HtPgsFZxkuFbOo2qwCDkpEyDwzGb/IpPEbXKaDVi16Lgv0uGADOJcEbMpkF0BEypkO+AIQhgCMBRSIYAFAYy5NuZ/50HX9b8TvSHfuh/1l/TuRisDKtTRgAAAABJRU5ErkJggg==",
+                    "palette": {
+                      "_type": "sanity.imagePalette",
+                      "darkMuted": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#5c4c35",
+                        "foreground": "#fff",
+                        "population": 0.07,
+                        "title": "#fff"
+                      },
+                      "darkVibrant": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#642c04",
+                        "foreground": "#fff",
+                        "population": 0.01,
+                        "title": "#fff"
+                      },
+                      "dominant": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#957859",
+                        "foreground": "#fff",
+                        "population": 0.34,
+                        "title": "#fff"
+                      },
+                      "lightMuted": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#885110",
+                        "foreground": "#fff",
+                        "population": 0,
+                        "title": "#fff"
+                      },
+                      "lightVibrant": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#f0c188",
+                        "foreground": "#000",
+                        "population": 0,
+                        "title": "#000"
+                      },
+                      "muted": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#957859",
+                        "foreground": "#fff",
+                        "population": 0.34,
+                        "title": "#fff"
+                      },
+                      "vibrant": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#a46214",
+                        "foreground": "#fff",
+                        "population": 0.01,
+                        "title": "#fff"
+                      }
+                    }
+                  },
+                  "mimeType": "image/png",
+                  "originalFilename": "dade491a-21f8-490a-9466-0272f4743296.png",
+                  "path": "images/61nocsj5/production/c90c5474680ff0729e0e157aba6b00b067bdc3b9-1080x1920.png",
+                  "sha1hash": "c90c5474680ff0729e0e157aba6b00b067bdc3b9",
+                  "size": 264466,
+                  "uploadId": "i8cHOO8qfQ2oX70czW3hFl9XF5kTDU44",
+                  "url": "https://cdn.sanity.io/images/61nocsj5/production/c90c5474680ff0729e0e157aba6b00b067bdc3b9-1080x1920.png"
+                }
+              },
+              "uploadId": "uhdmH5n8Y94RIK4sN9Cwgj2DnMLZ3mqG",
+              "url": "https://cdn.sanity.io/files/61nocsj5/production/bd2c4e89a086133499fbc4f47e284e1adb05c547.mp4",
+              "width": 1080
+            }
+          }
+        }
+      ]
+    },
+    {
+      "_key": "4738f3b86511",
+      "_type": "featuredProducts",
+      "cards": [
+        {
+          "_key": "e5a34e8b3fbf",
+          "_type": "featuredProduct",
+          "description": "First to See, First to Act",
+          "image": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-07-03T02:00:59Z",
+              "_id": "image-ef05ea9db7468f4bee528c991157537e8b8df57e-872x878-png",
+              "_rev": "D4r3X4EzJ2A1fTpCRiHGDA",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-07-03T02:00:59Z",
+              "assetId": "ef05ea9db7468f4bee528c991157537e8b8df57e",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 0.9931662870159453,
+                  "height": 878,
+                  "width": 872
+                },
+                "hasAlpha": true,
+                "isOpaque": false,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#040404",
+                    "foreground": "#fff",
+                    "population": 7.79,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#742b09",
+                    "foreground": "#fff",
+                    "population": 4.76,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#040404",
+                    "foreground": "#fff",
+                    "population": 7.79,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7c511c",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#d49446",
+                    "foreground": "#000",
+                    "population": 2.63,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#784c20",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#ca8137",
+                    "foreground": "#fff",
+                    "population": 7.25,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "Screenshot 2025-06-29 at 7.52.24 PM.png",
+              "path": "images/61nocsj5/production/ef05ea9db7468f4bee528c991157537e8b8df57e-872x878.png",
+              "sha1hash": "ef05ea9db7468f4bee528c991157537e8b8df57e",
+              "size": 257638,
+              "uploadId": "b9ddfEi4cMCV2lYBbdJT098Whv5HPBh1",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/ef05ea9db7468f4bee528c991157537e8b8df57e-872x878.png"
+            }
+          },
+          "layout": "",
+          "mediaType": "image",
+          "page": [
+            {
+              "_key": "1406de357b8c",
+              "_type": "internalLink",
+              "reference": {
+                "_id": "9077e6b2-41b7-454c-8945-6b7747e0bf6e",
+                "language": null,
+                "parent": null,
+                "slug": {
+                  "_type": "slug",
+                  "current": "ghost"
+                },
+                "title": "Ghost"
+              },
+              "targetBlank": false
+            }
+          ],
+          "title": "Ghost"
+        },
+        {
+          "_key": "360b2b2d9ea4",
+          "_type": "featuredProduct",
+          "description": "Bring Mass to the Fight",
+          "image": {
+            "_type": "imageWithMeta",
+            "alt": "test",
+            "asset": {
+              "_createdAt": "2025-07-03T01:59:09Z",
+              "_id": "image-d23c6903421f10c7191873592b8e823362fecbe8-882x878-png",
+              "_rev": "Tzj6HTgy8pdpTpwT6swTOV",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-07-03T01:59:09Z",
+              "assetId": "d23c6903421f10c7191873592b8e823362fecbe8",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.0045558086560364,
+                  "height": 878,
+                  "width": 882
+                },
+                "hasAlpha": true,
+                "isOpaque": false,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3e4d5a",
+                    "foreground": "#fff",
+                    "population": 0.13,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#0962a7",
+                    "foreground": "#fff",
+                    "population": 0.02,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#0c8cdc",
+                    "foreground": "#fff",
+                    "population": 7.21,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c0cbda",
+                    "foreground": "#000",
+                    "population": 6,
+                    "title": "#000"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#97defb",
+                    "foreground": "#000",
+                    "population": 0.02,
+                    "title": "#000"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#6a98be",
+                    "foreground": "#fff",
+                    "population": 5.6,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#0c8cdc",
+                    "foreground": "#fff",
+                    "population": 7.21,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "Screenshot 2024-09-04 at 4.06.49 PM copy.png",
+              "path": "images/61nocsj5/production/d23c6903421f10c7191873592b8e823362fecbe8-882x878.png",
+              "sha1hash": "d23c6903421f10c7191873592b8e823362fecbe8",
+              "size": 707827,
+              "uploadId": "4HFy23qjSubxkqsd26YzC8Xr75pmt6rS",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/d23c6903421f10c7191873592b8e823362fecbe8-882x878.png"
+            }
+          },
+          "layout": "",
+          "mediaType": "image",
+          "page": [
+            {
+              "_key": "17540996b132",
+              "_type": "internalLink",
+              "reference": {
+                "_id": "4950b5ef-48d9-4dd1-8c95-3d3cbba939bb",
+                "language": null,
+                "parent": null,
+                "slug": {
+                  "_type": "slug",
+                  "current": "barracuda"
+                },
+                "title": "Barracuda"
+              },
+              "targetBlank": false
+            }
+          ],
+          "title": "Barracuda"
+        },
+        {
+          "_key": "0a5ecc59f60a",
+          "_type": "featuredProduct",
+          "description": "Autonomy for Every Mission",
+          "image": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-07-03T01:59:56Z",
+              "_id": "image-c79ccecf787d455420edb440cbc7bf6a114cc680-882x878-png",
+              "_rev": "1jtCdTkcaAd0i2szlMdhT5",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-07-03T01:59:56Z",
+              "assetId": "c79ccecf787d455420edb440cbc7bf6a114cc680",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.0045558086560364,
+                  "height": 878,
+                  "width": 882
+                },
+                "hasAlpha": true,
+                "isOpaque": false,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#254650",
+                    "foreground": "#fff",
+                    "population": 0.07,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#1c446c",
+                    "foreground": "#fff",
+                    "population": 11.59,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#1c446c",
+                    "foreground": "#fff",
+                    "population": 11.59,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bac5ce",
+                    "foreground": "#000",
+                    "population": 1.93,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#a4cbd5",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#548599",
+                    "foreground": "#fff",
+                    "population": 0.53,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#4f99ac",
+                    "foreground": "#fff",
+                    "population": 0.9,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "Layer 27.png",
+              "path": "images/61nocsj5/production/c79ccecf787d455420edb440cbc7bf6a114cc680-882x878.png",
+              "sha1hash": "c79ccecf787d455420edb440cbc7bf6a114cc680",
+              "size": 476717,
+              "uploadId": "TGolLCHQpUJXNZ2qdODQNGJlf438VDrM",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/c79ccecf787d455420edb440cbc7bf6a114cc680-882x878.png"
+            }
+          },
+          "layout": "",
+          "mediaType": "image",
+          "page": [
+            {
+              "_key": "bbfa97e287ea",
+              "_type": "internalLink",
+              "reference": {
+                "_id": "b3a76414-cc7d-4b11-bc92-d746db987acb",
+                "language": null,
+                "parent": {
+                  "_id": "9b2a6f22-bf61-4544-a460-6584975cb7d9",
+                  "parent": null,
+                  "slug": {
+                    "_type": "slug",
+                    "current": "lattice"
+                  }
+                },
+                "slug": {
+                  "_type": "slug",
+                  "current": "lattice-mesh"
+                },
+                "title": "Lattice Mesh"
+              },
+              "targetBlank": false
+            }
+          ],
+          "title": "Lattice"
+        },
+        {
+          "_key": "35fe2e286a1b",
+          "_type": "featuredProduct",
+          "description": "Launch, Loiter, Recover, Reuse",
+          "image": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-06-03T05:16:24Z",
+              "_id": "image-955e14dfee80e6022b1744580b6996cd435c6153-976x1952-jpg",
+              "_rev": "hxS6X2vE8eBWvB3FEg7VB1",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-06-03T05:16:24Z",
+              "assetId": "955e14dfee80e6022b1744580b6996cd435c6153",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 0.5,
+                  "height": 1952,
+                  "width": 976
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#604737",
+                    "foreground": "#fff",
+                    "population": 1.71,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#592e0c",
+                    "foreground": "#fff",
+                    "population": 0.01,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#6d89a7",
+                    "foreground": "#fff",
+                    "population": 8.47,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c6c5cb",
+                    "foreground": "#000",
+                    "population": 8.23,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#edded4",
+                    "foreground": "#000",
+                    "population": 0.49,
+                    "title": "#000"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#6d89a7",
+                    "foreground": "#fff",
+                    "population": 8.47,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b5a446",
+                    "foreground": "#000",
+                    "population": 0.22,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "Home-Product-Tiles-Roadrunner-2x1.jpg",
+              "path": "images/61nocsj5/production/955e14dfee80e6022b1744580b6996cd435c6153-976x1952.jpg",
+              "sha1hash": "955e14dfee80e6022b1744580b6996cd435c6153",
+              "size": 1339591,
+              "uploadId": "EmKiLr6JqD30HdYcV0EB7XK99KPUaGQq",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/955e14dfee80e6022b1744580b6996cd435c6153-976x1952.jpg"
+            },
+            "crop": {
+              "_type": "sanity.imageCrop",
+              "bottom": 0.14131470706260033,
+              "left": 0,
+              "right": 0,
+              "top": 0.003122491974317819
+            },
+            "hotspot": {
+              "_type": "sanity.imageHotspot",
+              "height": 0.8555628009630819,
+              "width": 1,
+              "x": 0.5,
+              "y": 0.43090389245585875
+            }
+          },
+          "layout": "tall",
+          "page": [
+            {
+              "_key": "9f4a0f091257",
+              "_type": "internalLink",
+              "reference": {
+                "_id": "af79ff2e-ad51-45a3-a99b-9b36796081c2",
+                "language": null,
+                "parent": null,
+                "slug": {
+                  "_type": "slug",
+                  "current": "roadrunner"
+                },
+                "title": "Roadrunner"
+              },
+              "targetBlank": false
+            }
+          ],
+          "title": "Roadrunner"
+        },
+        {
+          "_key": "d63e20ce1a60",
+          "_type": "featuredProduct",
+          "description": "Fight Unfair",
+          "image": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-06-11T01:04:14Z",
+              "_id": "image-35c91ba3a0603c99720933d52bad4c73f9fdca5f-3000x1500-jpg",
+              "_rev": "T0U3Nwz4AsE7r2IN44SCip",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-06-11T01:04:14Z",
+              "assetId": "35c91ba3a0603c99720933d52bad4c73f9fdca5f",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 2,
+                  "height": 1500,
+                  "width": 3000
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#433f34",
+                    "foreground": "#fff",
+                    "population": 5.59,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#663904",
+                    "foreground": "#fff",
+                    "population": 0.81,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#433f34",
+                    "foreground": "#fff",
+                    "population": 5.59,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#d2bbac",
+                    "foreground": "#000",
+                    "population": 1.34,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#ecbc8d",
+                    "foreground": "#000",
+                    "population": 0.45,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b18958",
+                    "foreground": "#fff",
+                    "population": 2.84,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c78f32",
+                    "foreground": "#fff",
+                    "population": 0.3,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "Home-Product-Tiles-Fury-2x1.jpg",
+              "path": "images/61nocsj5/production/35c91ba3a0603c99720933d52bad4c73f9fdca5f-3000x1500.jpg",
+              "sha1hash": "35c91ba3a0603c99720933d52bad4c73f9fdca5f",
+              "size": 2808672,
+              "uploadId": "ZtCmDA4RP6HqErwxi0tz85ueOtDTDyub",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/35c91ba3a0603c99720933d52bad4c73f9fdca5f-3000x1500.jpg"
+            }
+          },
+          "layout": "wide",
+          "mediaType": "image",
+          "page": [
+            {
+              "_key": "51342d2d575c",
+              "_type": "internalLink",
+              "reference": {
+                "_id": "6880f541-179e-4366-9d2d-646d163d4c1c",
+                "language": null,
+                "parent": null,
+                "slug": {
+                  "_type": "slug",
+                  "current": "fury"
+                },
+                "title": "Fury"
+              },
+              "targetBlank": false
+            }
+          ],
+          "title": "Fury"
+        },
+        {
+          "_key": "85b57dc5c580",
+          "_type": "featuredProduct",
+          "description": "Own the Edge",
+          "image": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-06-11T01:03:55Z",
+              "_id": "image-16113e3a588bd30e5c67bf2ee6d7a0847845fb28-3000x3000-jpg",
+              "_rev": "OfeDqxQQkARMecYYhCBEtv",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-06-11T01:03:55Z",
+              "assetId": "16113e3a588bd30e5c67bf2ee6d7a0847845fb28",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1,
+                  "height": 3000,
+                  "width": 3000
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#4e4f38",
+                    "foreground": "#fff",
+                    "population": 7.07,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#576407",
+                    "foreground": "#fff",
+                    "population": 6.62,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#4e4f38",
+                    "foreground": "#fff",
+                    "population": 7.07,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#cacba6",
+                    "foreground": "#000",
+                    "population": 0.3,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#d7e099",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#000"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#8c9c6c",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#727d26",
+                    "foreground": "#fff",
+                    "population": 5.5,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "Home-Product-Tiles-Menace-1x1.jpg",
+              "path": "images/61nocsj5/production/16113e3a588bd30e5c67bf2ee6d7a0847845fb28-3000x3000.jpg",
+              "sha1hash": "16113e3a588bd30e5c67bf2ee6d7a0847845fb28",
+              "size": 8602453,
+              "uploadId": "dQb35qBGJimgaz37oyCJljwDvJSCYS47",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/16113e3a588bd30e5c67bf2ee6d7a0847845fb28-3000x3000.jpg"
+            }
+          },
+          "layout": "",
+          "mediaType": "image",
+          "page": [
+            {
+              "_key": "4f06d8b68ba6",
+              "_type": "internalLink",
+              "reference": {
+                "_id": "185ea94b-5dfd-4ef1-b4c8-7dcc23cbe7ba",
+                "language": null,
+                "parent": null,
+                "slug": {
+                  "_type": "slug",
+                  "current": "menace-x"
+                },
+                "title": "Menace-X"
+              },
+              "targetBlank": false
+            }
+          ],
+          "title": "Menace"
+        },
+        {
+          "_key": "49c191ad0528",
+          "_type": "featuredProduct",
+          "description": "A League of Its Own",
+          "image": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-07-03T02:02:16Z",
+              "_id": "image-a005eecc853d709de52769704c0a6cc1083ac7c4-1131x630-png",
+              "_rev": "1jtCdTkcaAd0i2szlMfReh",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-07-03T02:02:16Z",
+              "assetId": "a005eecc853d709de52769704c0a6cc1083ac7c4",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.7952380952380953,
+                  "height": 630,
+                  "width": 1131
+                },
+                "hasAlpha": true,
+                "isOpaque": true,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#356870",
+                    "foreground": "#fff",
+                    "population": 0.13,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#0c617e",
+                    "foreground": "#fff",
+                    "population": 7.95,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#0c7494",
+                    "foreground": "#fff",
+                    "population": 8.17,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#0b6e8d",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#84daf5",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#5c969e",
+                    "foreground": "#fff",
+                    "population": 0.01,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#0c7494",
+                    "foreground": "#fff",
+                    "population": 8.17,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "image (1).png",
+              "path": "images/61nocsj5/production/a005eecc853d709de52769704c0a6cc1083ac7c4-1131x630.png",
+              "sha1hash": "a005eecc853d709de52769704c0a6cc1083ac7c4",
+              "size": 835751,
+              "uploadId": "CMjZsZROLGEun32loUiGFdRLb5XM7Nm9",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/a005eecc853d709de52769704c0a6cc1083ac7c4-1131x630.png"
+            },
+            "crop": {
+              "_type": "sanity.imageCrop",
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "hotspot": {
+              "_type": "sanity.imageHotspot",
+              "height": 1,
+              "width": 1,
+              "x": 0.5,
+              "y": 0.5
+            }
+          },
+          "layout": "",
+          "mediaType": "image",
+          "page": [
+            {
+              "_key": "973f2ed7bd0f",
+              "_type": "internalLink",
+              "reference": {
+                "_id": "21da8916-530e-401f-95d1-06c409aa1d25",
+                "language": null,
+                "parent": null,
+                "slug": {
+                  "_type": "slug",
+                  "current": "dive-xl"
+                },
+                "title": "Dive-XL"
+              },
+              "targetBlank": false
+            }
+          ],
+          "title": "Dive-XL"
+        }
+      ]
+    },
+    {
+      "_key": "435e562e633a",
+      "_type": "announcementSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:59:26Z",
+        "_id": "912f9692-6f4e-473d-9194-2c48d21b6f7b",
+        "_rev": "s4FbY1rNJZOqUnJhlMzBUR",
+        "_system": {
+          "base": {
+            "id": "912f9692-6f4e-473d-9194-2c48d21b6f7b",
+            "rev": "3h6Aq9HwJKloB0447GtDIQ"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-06-18T01:04:05Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#6C6E6B",
+        "name": "Mid Dark Gray"
+      },
+      "col1": [
+        {
+          "_key": "8380bde3bea7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "59860eb18d9d",
+              "_type": "span",
+              "marks": [],
+              "text": "Designed by Anduril"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        },
+        {
+          "_key": "a5985cda8395",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "90975f07be8b",
+              "_type": "span",
+              "marks": [],
+              "text": "Built in Ohio"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "col2": [
+        {
+          "_key": "2e67204aaea3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c873bf222617",
+              "_type": "span",
+              "marks": [],
+              "text": ""
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        }
+      ],
+      "col3": [
+        {
+          "_key": "5893d80e6c5d",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f76ff8fb2154",
+              "_type": "span",
+              "marks": [],
+              "text": "Arsenal-1"
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "43f7c7741ab4",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3a0e108e6b46",
+              "_type": "span",
+              "marks": [],
+              "text": "A new standard in defense manufacturing."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "cta": {
+        "_type": "internalLink",
+        "reference": {
+          "_id": "5262367d-58bf-4c9e-a697-881c9f1a38c2",
+          "language": null,
+          "parent": null,
+          "slug": {
+            "_type": "slug",
+            "current": "arsenal-1"
+          },
+          "title": "Arsenal-1"
+        },
+        "text": "Rebuild the Arsenal"
+      },
+      "image": {
+        "_type": "imageWithMeta",
+        "asset": {
+          "_createdAt": "2025-04-10T07:35:16Z",
+          "_id": "image-b3a671f3a39291681b26483bb5e31ea22f53fa37-2844x1600-png",
+          "_rev": "0HcjeAYW3ImD1vzi8hlPQo",
+          "_type": "sanity.imageAsset",
+          "_updatedAt": "2025-04-10T07:35:16Z",
+          "assetId": "b3a671f3a39291681b26483bb5e31ea22f53fa37",
+          "extension": "png",
+          "metadata": {
+            "_type": "sanity.imageMetadata",
+            "blurHash": "MaE.;HWBR+R*WB~qjZRjWVWB-pofM{j[fP",
+            "dimensions": {
+              "_type": "sanity.imageDimensions",
+              "aspectRatio": 1.7775,
+              "height": 1600,
+              "width": 2844
+            },
+            "hasAlpha": true,
+            "isOpaque": false,
+            "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAYAAAB/Ca1DAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAG3RFWHRDcmVhdG9yAEFkb2JlIEFmdGVyIEVmZmVjdHPmoEeVAAADB0lEQVR4nCXF/VOSBwDA8ec/2e1NK48XHzCBQEBBECPfwAmKp4FCOXzBpKaRb+fLjDAEM6fXTTBQWYzWInVz7iy2drvd7bb/5/nudv3wuY9QzOcp5g94eVjgpFTi7XGZ92en/HVxzj+/XfDvH5UP3lf4u/KOP99eUDn/hfPTU34qv6H86kdKxZccHb4glysgpB6tk0okebqxSXZnl1I+x+kPRc7Lr3h3Uub3sxMqPx/z63GZs/JrXpdKHOUOyGX2KeQP+O6oQDabZ3tnj43NXYR7k1HuRKLcuztDfHWNvd0dCs/3KexnKGT3KOYzHGW/ZW/nG3afbLG5kSLxMEE6mSKfyfD94QGZZ89YTyRZWFxFGBocIhAIEQ5PMBebJ7EWJ/kwTmJ1hfjyEonVZVYWF3gwPcP0VJS7k1PEpmOkHycpPM/yIrfPdirN3P1Zxr+cQOjzBRgdu8PsgwUW55f4KjpDJDzOxMgIkfAokdFxbodGuDnoZ6DfR3+fj2DwFnOxGMlHcTY30iQTSZbmFomORhB6/RHGpuaZmV0hMnmf/v5hurt68Lp6uOkbJBQI4PcP4PN56PG46HR10uly4fX2EQyFmVtY4cnWNttbT1lfiyPYXUHavCO0e0NYnR50pmZ0DSaabQ66Otz0ebsJ+Hu4NdxLYNBDr6eb1lYnepMVS0snA8NjTM9/zXIizeLaY4TLajNKnRVRb0WhMVCrqUdn1GK1N+JwOrC3Wmhvs/BFVwsdN+w47M3o9AYuK9RUKa4i15gwOtw4vUGcniGEj+UqanVG9GYbDWYLNpsVd4cdd5eV6+2NWGw6mhrrMBhUqK8qEdUKFKKCK3I5VTI5n9XIqJarqFHrqa7VInwualBqzWj1Vq5dM9NkNNNma6K91Yjzup4brVra7DqajXU0aGsxakXMOhUmrRp9vQqtWkSjFqkTRWRyGcKnsnrpo0tq6ZMqUaquVko1l2SSSiaXDHWi1GLSSW6bXvI5jJLPZpC8Fr3UZ/2g26yRWrSi1FSnlOya/1dI9Yor0n9eWvKb32sW4AAAAABJRU5ErkJggg==",
+            "palette": {
+              "_type": "sanity.imagePalette",
+              "darkMuted": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#51433f",
+                "foreground": "#fff",
+                "population": 4.1,
+                "title": "#fff"
+              },
+              "darkVibrant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#643c30",
+                "foreground": "#fff",
+                "population": 0.05,
+                "title": "#fff"
+              },
+              "dominant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#c1bbb9",
+                "foreground": "#000",
+                "population": 5.94,
+                "title": "#fff"
+              },
+              "lightMuted": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#c1bbb9",
+                "foreground": "#000",
+                "population": 5.94,
+                "title": "#fff"
+              },
+              "lightVibrant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#d9b19f",
+                "foreground": "#000",
+                "population": 0,
+                "title": "#fff"
+              },
+              "muted": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#87604d",
+                "foreground": "#fff",
+                "population": 0.82,
+                "title": "#fff"
+              },
+              "vibrant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#844c34",
+                "foreground": "#fff",
+                "population": 0,
+                "title": "#fff"
+              }
+            }
+          },
+          "mimeType": "image/png",
+          "originalFilename": "b3a671f3a39291681b26483bb5e31ea22f53fa37-2844x1600.png",
+          "path": "images/61nocsj5/production/b3a671f3a39291681b26483bb5e31ea22f53fa37-2844x1600.png",
+          "sha1hash": "b3a671f3a39291681b26483bb5e31ea22f53fa37",
+          "size": 7985395,
+          "uploadId": "XYG8sWLt8YjJb9wS5msjZcPRaYqvElLe",
+          "url": "https://cdn.sanity.io/images/61nocsj5/production/b3a671f3a39291681b26483bb5e31ea22f53fa37-2844x1600.png"
+        }
+      },
+      "title": "Arsenal-1"
+    },
+    {
+      "_key": "0fe9236fe0df",
+      "_type": "newsFeaturedSlice",
+      "cta": {
+        "_type": "internalLink",
+        "reference": {
+          "_id": "cb940787-64b7-481d-8379-537ea6a1cf56",
+          "language": null,
+          "parent": null,
+          "slug": {
+            "_type": "slug",
+            "current": "news"
+          },
+          "title": "Newsroom"
+        },
+        "targetBlank": false,
+        "text": "All Articles"
+      },
+      "featureArticles": [
+        {
+          "_key": "5e484f812a74",
+          "_type": "newsLink",
+          "link": {
+            "_createdAt": "2025-12-09T14:44:42Z",
+            "_id": "1f825f14-b11d-4313-886d-9d1ab8d1905e",
+            "_rev": "Xf2v1VP67Ws74t0m9K0apg",
+            "_type": "article",
+            "_updatedAt": "2025-12-09T16:44:32Z",
+            "authors": [
+              {
+                "_createdAt": "2025-04-10T02:38:50Z",
+                "_id": "c1dbab2b-5fb8-472a-bb84-9db80e122a31",
+                "_rev": "8QtQE8S3U2lXjdjxKMFvCL",
+                "_type": "person",
+                "_updatedAt": "2025-11-18T00:08:12Z",
+                "bio": [],
+                "fullName": "Anduril Industries",
+                "image": {
+                  "_type": "image",
+                  "asset": {
+                    "_ref": "image-a990fb8ef1bae814dc01807f8757917489c9e64d-2536x2536-jpg",
+                    "_type": "reference"
+                  }
+                },
+                "slug": {
+                  "_type": "slug",
+                  "current": "anduril-industries"
+                }
+              }
+            ],
+            "categories": [
+              {
+                "_createdAt": "2025-04-10T03:57:42Z",
+                "_id": "76930408-9dd1-4e94-a22a-e3fb91a252c8",
+                "_rev": "eBmLOIrMzK4fuf6o6EXXw6",
+                "_type": "articleCategory",
+                "_updatedAt": "2025-09-30T19:16:31Z",
+                "slug": {
+                  "_type": "slug",
+                  "current": "news"
+                },
+                "title": "News"
+              }
+            ],
+            "category": "",
+            "date": "2025-12-09",
+            "excludeFromSearch": false,
+            "image": {
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-12-09T16:41:43Z",
+                "_id": "image-5b179e1cf9d40e018ba9370d3b9ac06e4963575d-9039x5895-jpg",
+                "_rev": "I73jWDsifc4GuLXk2vv4bk",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-12-09T16:41:43Z",
+                "assetId": "5b179e1cf9d40e018ba9370d3b9ac06e4963575d",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.5333333333333334,
+                    "height": 5895,
+                    "width": 9039
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#243a50",
+                      "foreground": "#fff",
+                      "population": 1.85,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#144672",
+                      "foreground": "#fff",
+                      "population": 1.03,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#a91e25",
+                      "foreground": "#fff",
+                      "population": 4.17,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#ce9c9d",
+                      "foreground": "#000",
+                      "population": 0.03,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c0656b",
+                      "foreground": "#fff",
+                      "population": 0.34,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#995549",
+                      "foreground": "#fff",
+                      "population": 0.05,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#a91e25",
+                      "foreground": "#fff",
+                      "population": 4.17,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "2025-Anduril-GKN-Signing-1 (1).jpg",
+                "path": "images/61nocsj5/production/5b179e1cf9d40e018ba9370d3b9ac06e4963575d-9039x5895.jpg",
+                "sha1hash": "5b179e1cf9d40e018ba9370d3b9ac06e4963575d",
+                "size": 20291923,
+                "uploadId": "lQAH5E1uWjPmjLpFS4AIqSs7NoRJ9UBe",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/5b179e1cf9d40e018ba9370d3b9ac06e4963575d-9039x5895.jpg"
+              }
+            },
+            "meta": {
+              "_type": "meta",
+              "description": "Anduril UK grows its supply chain footprint, strengthening its base of 50,000 supported jobs across the country.",
+              "excludeLLM": false,
+              "image": {
+                "_type": "image",
+                "asset": {
+                  "_createdAt": "2025-12-09T16:41:43Z",
+                  "_id": "image-5b179e1cf9d40e018ba9370d3b9ac06e4963575d-9039x5895-jpg",
+                  "_rev": "I73jWDsifc4GuLXk2vv4bk",
+                  "_type": "sanity.imageAsset",
+                  "_updatedAt": "2025-12-09T16:41:43Z",
+                  "assetId": "5b179e1cf9d40e018ba9370d3b9ac06e4963575d",
+                  "extension": "jpg",
+                  "metadata": {
+                    "_type": "sanity.imageMetadata",
+                    "dimensions": {
+                      "_type": "sanity.imageDimensions",
+                      "aspectRatio": 1.5333333333333334,
+                      "height": 5895,
+                      "width": 9039
+                    },
+                    "hasAlpha": false,
+                    "isOpaque": true,
+                    "palette": {
+                      "_type": "sanity.imagePalette",
+                      "darkMuted": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#243a50",
+                        "foreground": "#fff",
+                        "population": 1.85,
+                        "title": "#fff"
+                      },
+                      "darkVibrant": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#144672",
+                        "foreground": "#fff",
+                        "population": 1.03,
+                        "title": "#fff"
+                      },
+                      "dominant": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#a91e25",
+                        "foreground": "#fff",
+                        "population": 4.17,
+                        "title": "#fff"
+                      },
+                      "lightMuted": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#ce9c9d",
+                        "foreground": "#000",
+                        "population": 0.03,
+                        "title": "#fff"
+                      },
+                      "lightVibrant": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#c0656b",
+                        "foreground": "#fff",
+                        "population": 0.34,
+                        "title": "#fff"
+                      },
+                      "muted": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#995549",
+                        "foreground": "#fff",
+                        "population": 0.05,
+                        "title": "#fff"
+                      },
+                      "vibrant": {
+                        "_type": "sanity.imagePaletteSwatch",
+                        "background": "#a91e25",
+                        "foreground": "#fff",
+                        "population": 4.17,
+                        "title": "#fff"
+                      }
+                    }
+                  },
+                  "mimeType": "image/jpeg",
+                  "originalFilename": "2025-Anduril-GKN-Signing-1 (1).jpg",
+                  "path": "images/61nocsj5/production/5b179e1cf9d40e018ba9370d3b9ac06e4963575d-9039x5895.jpg",
+                  "sha1hash": "5b179e1cf9d40e018ba9370d3b9ac06e4963575d",
+                  "size": 20291923,
+                  "uploadId": "lQAH5E1uWjPmjLpFS4AIqSs7NoRJ9UBe",
+                  "url": "https://cdn.sanity.io/images/61nocsj5/production/5b179e1cf9d40e018ba9370d3b9ac06e4963575d-9039x5895.jpg"
+                }
+              },
+              "title": "Anduril UK deepens partnerships with UK industry for British Army’s Project NYX"
+            },
+            "parent": {
+              "_createdAt": "2025-03-18T06:18:29Z",
+              "_id": "cb940787-64b7-481d-8379-537ea6a1cf56",
+              "_rev": "UI7w687pXD97MhCMiVlJDW",
+              "_system": {
+                "base": {
+                  "id": "cb940787-64b7-481d-8379-537ea6a1cf56",
+                  "rev": "JHRzumK86OsTNWUx0Wuk9x"
+                }
+              },
+              "_type": "page",
+              "_updatedAt": "2026-01-22T18:21:45Z",
+              "category": "company",
+              "slices": [
+                {
+                  "_key": "be226df55718",
+                  "_type": "navColorSlice",
+                  "navColorMode": "dark"
+                },
+                {
+                  "_key": "862b9c27dddf",
+                  "_type": "newsroomHeader",
+                  "header": "News & Insights",
+                  "headerLabel": "NEWSROOM",
+                  "highlightedArticle": {
+                    "_type": "newsLink",
+                    "link": {
+                      "_ref": "91029ade-21c3-4fa2-8eb1-133e1cfc541b",
+                      "_type": "reference"
+                    }
+                  }
+                },
+                {
+                  "_key": "54576d983b87",
+                  "_type": "newsListSlice",
+                  "header": "All articles",
+                  "showThumbnail": true
+                }
+              ],
+              "slug": {
+                "_type": "slug",
+                "current": "news"
+              },
+              "title": "Newsroom"
+            },
+            "relatedArticles": [
+              {
+                "_createdAt": "2025-11-10T21:25:02Z",
+                "_id": "259d992e-ebd1-4a62-8085-741fca0f2cea",
+                "_rev": "lrM6sPH5UdqRTZ8gBmL3Rf",
+                "_type": "article",
+                "_updatedAt": "2025-11-21T22:15:16Z",
+                "authors": [
+                  {
+                    "_key": "bc52d533f8a3",
+                    "_ref": "c1dbab2b-5fb8-472a-bb84-9db80e122a31",
+                    "_type": "reference"
+                  }
+                ],
+                "categories": [
+                  {
+                    "_key": "435e85f4ba20",
+                    "_ref": "76930408-9dd1-4e94-a22a-e3fb91a252c8",
+                    "_type": "reference"
+                  }
+                ],
+                "date": "2025-11-11",
+                "image": {
+                  "_type": "imageWithMeta",
+                  "asset": {
+                    "_ref": "image-e60b30ccb6fc40d903774a94ff1e30755aa0f697-3840x2160-jpg",
+                    "_type": "reference"
+                  }
+                },
+                "meta": {
+                  "_type": "meta",
+                  "title": "A New Testbed for Sovereign Defence",
+                  "type": "article"
+                },
+                "parent": {
+                  "_ref": "cb940787-64b7-481d-8379-537ea6a1cf56",
+                  "_type": "reference"
+                },
+                "relatedArticles": [
+                  {
+                    "_key": "90f7f5ab39f8",
+                    "_ref": "a6711a34-2ad7-4feb-8332-059aba709489",
+                    "_type": "reference"
+                  },
+                  {
+                    "_key": "be8c277eb211",
+                    "_ref": "f9ab8d42-d7e3-47f8-a5cd-16b6cce25181",
+                    "_type": "reference"
+                  },
+                  {
+                    "_key": "102a6be1af41",
+                    "_ref": "3b152cea-7148-424d-a1d6-102c6ff85660",
+                    "_type": "reference"
+                  }
+                ],
+                "slices": [
+                  {
+                    "_key": "00e1567659c5",
+                    "_type": "oneColumnRichText",
+                    "content": [
+                      {
+                        "_key": "dea5daf7ed9b",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "d9c36115b8510",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Modernising and transforming the British military cannot happen overnight. Its ultimate success or failiure will be determined by the days and months that our technologists will spend close to the problems at hand, evaluating new solutions and thinking through new ways of how to quickly build up combat power. Here in Wales, we are developing that next frontier of advanced technologies for our sovereign defence — Anduril UK is building a testbed for globally competitive autonomy."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "lead"
+                      },
+                      {
+                        "_key": "5fd6add22742",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "fe04f1f96bb7",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "At our site, Anduril UK tests a suite of artificial intelligence-powered products for our military use, pushing reconnaissance, command-and-control, and targeting capabilities to their limits. We design them in country, to match our national need. Several of these sovereign capabilities are actively flying in the Welsh countryside while they are evaluated by our engineers. Every test is an opportunity to work out new problems "
+                          },
+                          {
+                            "_key": "d9c36115b8511",
+                            "_type": "span",
+                            "marks": [
+                              "em"
+                            ],
+                            "text": "right here"
+                          },
+                          {
+                            "_key": "d9c36115b8512",
+                            "_type": "span",
+                            "marks": [],
+                            "text": ", so that our platforms work for the expeditionary warfighter "
+                          },
+                          {
+                            "_key": "d9c36115b8513",
+                            "_type": "span",
+                            "marks": [
+                              "em"
+                            ],
+                            "text": "out there."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "32914b01e106",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "9f9a3854a316",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Every technnology evaluation we conduct is part of our core mission: strengthening and securing our defence. Anduril UK has already invested more than 40 percent of our internal revenue and capital into research and development to upscale military technology, including millions alone for the strategically vital autonomy sector. We feel there is a generational opportunity to strengthen our sovereign protection, create meaningful, lasting employment, and drive economic growth, but it must be harnessed through these mechanisms of investment."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "ac36cb208d76",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "7a26f8f74150",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Anduril UK has worked within the British defence industrial base for some time. It’s now up to us to seize the potential to scale that participation far further. The nation has all the talent, skill, and ingenuity we need to achieve superior results and battle-proven defence technology. Now we must all choose to harness it."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "c9a100a00d3c",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "f313528c2ac4",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "We’re determined in our belief that building the factories of the future begins right here and right now. It is clear that British military strength must be forged and refined by a generation of technologists prepared to do their part. Anduril’s UK operation is already approaching 100 highly skilled employees, and we’re growing rapidly. Our goal is to grow this number significantly — in short order — through investing in industrial capacity and the workforce needed to build it."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "c8b329ca014e",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "8ff2400d9474",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "But we also know that this job is too large for any one company to complete alone. Anduril UK is one component of a growing ecosystem that will create thousands of quality jobs for talented individuals who are interested in advancing our nation’s protection. We intend to be active partners with many other parts of that ecosystem, multiplying and building on our shared strength."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "76de497a54f2",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "64798aefa35b",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "The war in Ukraine demonstrates the clear need for the United Kingdom to solidify and accelerate domestic mass production. As we call upon the best of British technology to build anew, we will also invest into the industrial engine and workforce that can make that technology real and enduring."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "ceee18b466b9",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "d6003f369cd4",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "This investment is only possible because of the people who make it so. The UK is a global leader in technology. Our world-class professionals are eager to work in service of consequential missions. We want the best engineers working on the hardest problems all in service of sharpening our national warfighting skills."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "a7f99633f1e1",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "99a2e7e8800d",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "The threats to our security and to our values will not wait. A new fleet of autonomous weapons that are more agile, more precise, more producible, and more effective than those in our adversaries’ arsenals are needed to maximise our defences against them. The solution is clear: it must be designed by our talent, constructed in our factories, and tested in our skies. This process starts with test engineers in Wales, but it extends to all over Britain: in key defence infrastructure, in technology labs, and through our supply chains and SMEs. It is through these means that we can preserve a generation of peace and prosperity."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "a2014e3676fe",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "f68e1eeb0edf",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "To defend British interests, Anduril UK stands ready.\n"
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "8235f5b5889f",
+                        "_type": "videoEmbed",
+                        "thumbnail": {
+                          "_type": "imageWithMeta",
+                          "asset": {
+                            "_ref": "image-e60b30ccb6fc40d903774a94ff1e30755aa0f697-3840x2160-jpg",
+                            "_type": "reference"
+                          }
+                        },
+                        "url": "https://www.youtube.com/embed/TquN3Rbvxi8?si=Ll0y0pils1eF8m7i"
+                      }
+                    ],
+                    "fullBleed": true
+                  }
+                ],
+                "slug": {
+                  "_type": "slug",
+                  "current": "a-new-testbed-for-sovereign-defence"
+                },
+                "title": "A New Testbed for Sovereign Defence"
+              },
+              {
+                "_createdAt": "2025-05-19T13:23:38Z",
+                "_id": "a6711a34-2ad7-4feb-8332-059aba709489",
+                "_rev": "HjF5LQ1xOtbwMYPgOVqnt2",
+                "_type": "article",
+                "_updatedAt": "2025-09-30T22:41:21Z",
+                "authors": [
+                  {
+                    "_key": "0ec8aece1725",
+                    "_ref": "c1dbab2b-5fb8-472a-bb84-9db80e122a31",
+                    "_type": "reference"
+                  }
+                ],
+                "categories": [
+                  {
+                    "_key": "435e85f4ba20",
+                    "_ref": "76930408-9dd1-4e94-a22a-e3fb91a252c8",
+                    "_type": "reference"
+                  }
+                ],
+                "date": "2025-05-19",
+                "image": {
+                  "_type": "imageWithMeta",
+                  "asset": {
+                    "_ref": "image-952a91dd1cb7e89aa631d4fb70876ad6bb203877-1600x1035-jpg",
+                    "_type": "reference"
+                  }
+                },
+                "meta": {
+                  "_type": "meta",
+                  "description": "Anduril Industries UK today is announcing that it will lead a team for upcoming programmes, including to bid for future flight opportunities.",
+                  "title": "Anduril Industries UK and Archer, supported by Skyports Drone Services and AtkinsRéalis, Team Up to Test Dual-Use eVTOL Cargo Aircraft in UK Market",
+                  "type": "article"
+                },
+                "parent": {
+                  "_ref": "cb940787-64b7-481d-8379-537ea6a1cf56",
+                  "_type": "reference"
+                },
+                "relatedArticles": [
+                  {
+                    "_key": "00bc1617d1b7",
+                    "_ref": "3b12549e-2a89-42a9-87e0-c3658b100825",
+                    "_type": "reference"
+                  },
+                  {
+                    "_key": "c2a02f87ec0a",
+                    "_ref": "7e17a479-4967-4b67-8dab-da8676f17fc4",
+                    "_type": "reference"
+                  },
+                  {
+                    "_key": "6d74c94c14aa",
+                    "_ref": "177cc819-dad3-4f8a-a5a6-272e707a6d33",
+                    "_type": "reference"
+                  }
+                ],
+                "slices": [
+                  {
+                    "_key": "00e1567659c5",
+                    "_type": "oneColumnRichText",
+                    "content": [
+                      {
+                        "_key": "33b4102f3ff5",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "653bf2eeaba50",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Anduril Industries UK today is announcing that it will lead a team for upcoming programmes, including to bid for future flight opportunities. Anduril UK, building on its "
+                          },
+                          {
+                            "_key": "653bf2eeaba51",
+                            "_type": "span",
+                            "marks": [
+                              "f7b016ac9bf8"
+                            ],
+                            "text": "existing partnership"
+                          },
+                          {
+                            "_key": "653bf2eeaba52",
+                            "_type": "span",
+                            "marks": [],
+                            "text": " with aerospace company Archer, will receive additional support from Skyports Drone Services and AtkinsRéalis, two other leading technology companies."
+                          }
+                        ],
+                        "markDefs": [
+                          {
+                            "_key": "f7b016ac9bf8",
+                            "_type": "link",
+                            "href": "https://investors.archer.com/news/news-details/2024/Archer-Announces-Strategic-Partnership-With-Anduril-to-Develop-Hybrid-VTOL-Military-Aircraft-Raises-An-Additional-430M/default.aspx?utm_source=chatgpt.com"
+                          }
+                        ],
+                        "style": "lead"
+                      },
+                      {
+                        "_key": "138dd5ddc2b9",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "3c0e075dcbec",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Together, Anduril and its partners will explore civil and defence applications in the UK using Archer’s Midnight eVTOL aircraft. This includes explorations for beyond visual line of sight (BVLOS) operations, enabling low-emission, rapid-response logistics to support a wide range of UK-focused civil and military use cases, including cargo."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "e5c82d0779f6",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "4c014e1ca656",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Anduril will serve as the lead systems integrator incorporating software-defined mission autonomy, communications, and command-and-control systems tailored for UK operational needs. Archer will act as the platform provider, adapting Archer’s Midnight platform for dual-use applications and continuing its work with Anduril on the planned hybrid aircraft."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "1c891739c4f6",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "bb8143d96a50",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "This also marks Anduril bringing in Archer’s VTOL technologies to the UK market, furthering investment, job creation and competition to strengthen the UK’s capabilities in aviation and defence, and furthering Anduril UK’s commitment to UK Defence and wider economic growth. The group will also continue work together on Archer and Anduril’s previously announced hybrid-propulsion VTOL aircraft."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "1a23b81d4b20",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "57e7445b6f1a",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "This approach to air system design and development will be supported by AtkinsRéalis’ deep expertise in safely and efficiently incorporating novel aviation technologies into UK airspace – AtkinsRéalis was recently appointed as the Civil Aviation Authority’s (CAA) first approved assessor of commercial drones."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "be0ccbd74038",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "5d62fb75ed80",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Skyports Drone Services complements this with its own extensive operational experience, having delivered numerous beyond visual line of sight (BVLOS) campaigns for major clients including the NHS and Royal Mail. In 2024, it took part in The Royal Navy Heavy Lift Challenge, showcasing the efficacy of dual-use aircraft."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "605c58078e8c",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "7727f5bd3694",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "By combining the latest advancements in eVTOL aircraft development, software-defined systems integration, regulatory expertise and operational delivery, this team is well-positioned to support the UK’s ambition to become a global leader in aviation technologies."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "60f414b1fd49",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "4587dd9a8285",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Dr Rich Drake, Managing Director of Anduril UK said, “The UK has clear ambitions both for innovation and growth, as well as to continue its leadership in advanced air mobility. This partnership brings together Archer’s leading eVTOL technology, Skyports’ infrastructure expertise and AtkinsRéalis’ safety systems in order to support future flight projects, accelerating VTOL and BVLOS developments. It also unlocks opportunities in defence and civil domains, including rapid, low-emission urban transport and surveillance capabilities for defence applications. Introducing Archer to the UK, alongside experienced local partners, marks a step forward in delivering integrated air mobility”."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "28871eb1982e",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "c61e2fa6ce4c",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Verity Richardson, Head of Business Development, UK, at Archer said, “This team marks the next phase of our partnership with Anduril. There’s an incredible amount of opportunity here in the UK and worldwide to deploy dual-use advanced aircraft and we look forward to making it a reality”."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "696370bb5360",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "7f657f0a9e5f",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Alex Brown, Director of Skyports Drone Services said, “The UK Government is making strong progress in enabling permanent BVLOS drone operations so partnering with Anduril and Archer is a natural step, as we onboard more advanced aircraft and increase our payload and range capabilities. Our first project on cargo services will lay the groundwork for other applications with significant value, such as surveillance and search and rescue”."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "cb912e57fc7f",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "257183442398",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "David Clark, Global Head of Aerospace & Defence, AtkinsRéalis, said, “Leveraging our experience in novel aircraft design and emerging regulatory frameworks, AtkinsRéalis will be supporting the team to safely integrate automated uncrewed aircrafts into the UK’s skies. The combination of local expertise with investment from industry leaders like Archer and Anduril will strengthen the UK's position at the forefront of the future of flight”."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "190068422fe4",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "106a77325661",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Anduril UK’s software-focused approach to product development enables it to deploy new systems on compressed timelines, fielding several dual-use military capabilities, most notably providing the Ghost autonomous uncrewed air system to the UK MOD. The programme would further demonstrate Anduril UK’s commitment to engineering and manufacturing scalable technologies in the UK, building on current approaches, and bringing further investment and job creation."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "917e75d38f27",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "f11140bad706",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Over the past two years, AtkinsRéalis and Skyports have been demonstrating the feasibility of an eVTOL ecosystem in the UK, as members of the Advanced Mobility Ecosystem Consortium, which is supported by the Future Flight Challenge Phase 3. This consortium is developing key technology and infrastructure, and exploring key aspects of the passenger journey, vehicle operation, airspace navigation, ground charging, and local stakeholder engagement."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "594acce39074",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "940243aaad97",
+                            "_type": "span",
+                            "marks": [],
+                            "text": ""
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "e68bc35580c0",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "5f7a4c11739f0",
+                            "_type": "span",
+                            "marks": [
+                              "strong"
+                            ],
+                            "text": "About Anduril Industries UK"
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "a315138dc5fd",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "33d442b5d09f0",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Anduril has been operating in the UK since 2019, securing contracts with UK MOD and wider UK Government. They have rapidly expanded their UK footprint from four to more than 40 in two years and intend to double again in the next twelve months, focusing on high-value technology manufacturing. Anduril UK is committed to strengthening sovereign UK defence capabilities by investing in R&D, autonomous systems, and AI-enabled Command-and-Control platforms - all essential to delivering the UK's vision of a resilient and innovative defence sector. For more information, visit"
+                          },
+                          {
+                            "_key": "33d442b5d09f1",
+                            "_type": "span",
+                            "marks": [
+                              "599f636023e2"
+                            ],
+                            "text": " tryplaneta.com"
+                          },
+                          {
+                            "_key": "33d442b5d09f2",
+                            "_type": "span",
+                            "marks": [],
+                            "text": ". "
+                          }
+                        ],
+                        "markDefs": [
+                          {
+                            "_key": "599f636023e2",
+                            "_type": "internalLink",
+                            "reference": {
+                              "_ref": "e89bef56-785e-4374-a5ed-02677442fcd5",
+                              "_type": "reference"
+                            },
+                            "targetBlank": false
+                          }
+                        ],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "bdeb498c055a",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "73c375b3500e",
+                            "_type": "span",
+                            "marks": [],
+                            "text": ""
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "b81e7b3f48ab",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "140dc04369d50",
+                            "_type": "span",
+                            "marks": [
+                              "strong"
+                            ],
+                            "text": "About Archer"
+                          }
+                        ],
+                        "markDefs": [
+                          {
+                            "_key": "ff1c09d62548",
+                            "_type": "link",
+                            "href": "https://cts.businesswire.com/ct/CT?id=smartlink&url=http%3A%2F%2Fwww.archer.com%2F&esheet=54165800&newsitemid=20241212020131&lan=en-US&anchor=www.archer.com&index=1&md5=0622eae6df6a5f8532e57b9ef0592c49"
+                          }
+                        ],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "3f358d624a4e",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "64ff2bc4e2fc",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Archer is designing and developing the key enabling technologies and aircraft necessary to power the future of aviation. To learn more, visit "
+                          },
+                          {
+                            "_key": "48e1c1d67a6c1",
+                            "_type": "span",
+                            "marks": [
+                              "ff1c09d62548",
+                              "strong"
+                            ],
+                            "text": "www.archer.com"
+                          },
+                          {
+                            "_key": "48e1c1d67a6c2",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "."
+                          }
+                        ],
+                        "markDefs": [
+                          {
+                            "_key": "ff1c09d62548",
+                            "_type": "link",
+                            "href": "https://cts.businesswire.com/ct/CT?id=smartlink&url=http%3A%2F%2Fwww.archer.com%2F&esheet=54165800&newsitemid=20241212020131&lan=en-US&anchor=www.archer.com&index=1&md5=0622eae6df6a5f8532e57b9ef0592c49"
+                          }
+                        ],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "f9cbc0795f4c",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "932fffeab79d",
+                            "_type": "span",
+                            "marks": [],
+                            "text": ""
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "a978619f27c5",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "efa688b377c11",
+                            "_type": "span",
+                            "marks": [
+                              "strong"
+                            ],
+                            "text": "About Skyports Drone Services"
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "474aeb923dd1",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "fe57053f8674",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Skyports Drone Services is the world’s leading drone airline. We are experts in BVLOS flight for delivery and inspection use cases. We partner with maritime and offshore industries, healthcare providers, infrastructure and asset owners, and public bodies to improve connectivity, safety and sustainability with drone operations. Skyports Drone Services is committed to scaling the drone industry to enable businesses and individuals to reap the rewards of drone technology. Skyports’ CEO Duncan Walker Co-Chairs the Future of Flight Industry Group alongside Aviation Minister Mike Kane."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "02e1f0f40bf5",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "8b73a914d208",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Find out more at:"
+                          },
+                          {
+                            "_key": "93dc5c1ae8a81",
+                            "_type": "span",
+                            "marks": [
+                              "cb225db208f8"
+                            ],
+                            "text": " www.skyportsdroneservices.com"
+                          }
+                        ],
+                        "markDefs": [
+                          {
+                            "_key": "cb225db208f8",
+                            "_type": "link",
+                            "href": "http://www.skyportsdroneservices.com/"
+                          }
+                        ],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "8db11465be8b",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "63d25fc80dba0",
+                            "_type": "span",
+                            "marks": [],
+                            "text": ""
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "2b4cf4ccca2d",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "94cc4c3740930",
+                            "_type": "span",
+                            "marks": [
+                              "strong"
+                            ],
+                            "text": "About AtkinsRéalis"
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "a8754a40231b",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "e8ee796c3e46",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Created by the integration of long-standing organisations dating back to 1911, AtkinsRéalis is a world-class engineering services and nuclear company dedicated to engineering a better future for our planet and its people."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "7aabc0afbc9d",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "daff7b36084d",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "News and information are available at"
+                          },
+                          {
+                            "_key": "6648ba7040ba1",
+                            "_type": "span",
+                            "marks": [
+                              "a26b77363535"
+                            ],
+                            "text": " www.atkinsrealis.co"
+                          },
+                          {
+                            "_key": "6648ba7040ba2",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "m or follow us on"
+                          },
+                          {
+                            "_key": "6648ba7040ba3",
+                            "_type": "span",
+                            "marks": [
+                              "2901b61a9feb"
+                            ],
+                            "text": " LinkedIn"
+                          },
+                          {
+                            "_key": "6648ba7040ba4",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "."
+                          }
+                        ],
+                        "markDefs": [
+                          {
+                            "_key": "a26b77363535",
+                            "_type": "link",
+                            "href": "http://www.atkinsrealis.com/"
+                          },
+                          {
+                            "_key": "2901b61a9feb",
+                            "_type": "link",
+                            "href": "http://linkedin/"
+                          }
+                        ],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "ba4108b3a0d2",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "e24ee19eb1f80",
+                            "_type": "span",
+                            "marks": [],
+                            "text": ""
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "1f0182c5d642",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "7b3844e761e80",
+                            "_type": "span",
+                            "marks": [
+                              "strong"
+                            ],
+                            "text": "Archer Forward-Looking Statements"
+                          },
+                          {
+                            "_key": "7b3844e761e81",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "This press release contains forward looking statements regarding Archer’s future business plans and expectations, including statements regarding Archer's business strategy, products, and technology, as well as plans and objectives of management for future operations. These forward-looking statements are only predictions and may differ materially from actual results due to a variety of factors. The risks and uncertainties that could cause actual results to differ from the results predicted are more fully detailed in Archer’s filings with the Securities and Exchange Commission, including its most recent Annual Report on Form 10-K available at"
+                          },
+                          {
+                            "_key": "7b3844e761e82",
+                            "_type": "span",
+                            "marks": [
+                              "2fc70aa67d61"
+                            ],
+                            "text": " www.sec.gov"
+                          },
+                          {
+                            "_key": "7b3844e761e83",
+                            "_type": "span",
+                            "marks": [],
+                            "text": ". In addition, please note that any forward-looking statements contained herein are based on assumptions that Archer believes to be reasonable as of the date of this press release. Archer undertakes no obligation to update these statements as a result of new information or future events."
+                          }
+                        ],
+                        "markDefs": [
+                          {
+                            "_key": "2fc70aa67d61",
+                            "_type": "link",
+                            "href": "http://www.sec.gov/"
+                          }
+                        ],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "3d974caf6bbb",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "661519ea684f",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Source: Archer"
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "317221d49d06",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "88cae4dc8202",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Text: ArcherIR"
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "e7e973a280cd",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "d4ae4117db4f0",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "\n"
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      }
+                    ],
+                    "fullBleed": true
+                  }
+                ],
+                "slug": {
+                  "_type": "slug",
+                  "current": "anduril-industries-uk-and-archer-supported-by-skyports-drone-services-and-atkinsrealis-team-up"
+                },
+                "title": "Anduril Industries UK and Archer, supported by Skyports Drone Services and AtkinsRéalis, Team Up to Test Dual-Use eVTOL Cargo Aircraft in UK Market"
+              },
+              {
+                "_createdAt": "2023-11-07T21:25:12Z",
+                "_id": "f9ab8d42-d7e3-47f8-a5cd-16b6cce25181",
+                "_rev": "eBmLOIrMzK4fuf6o6Gj48a",
+                "_type": "article",
+                "_updatedAt": "2025-09-30T22:41:21Z",
+                "authors": [
+                  {
+                    "_key": "44d43ae2cffb",
+                    "_ref": "c1dbab2b-5fb8-472a-bb84-9db80e122a31",
+                    "_type": "reference"
+                  }
+                ],
+                "categories": [
+                  {
+                    "_key": "7932c63b26c6",
+                    "_ref": "76930408-9dd1-4e94-a22a-e3fb91a252c8",
+                    "_type": "reference"
+                  }
+                ],
+                "date": "2023-11-20",
+                "image": {
+                  "_type": "imageWithMeta",
+                  "asset": {
+                    "_ref": "image-54c6aa4e939e54deff50c31981dc601085a745af-1800x1013-png",
+                    "_type": "reference"
+                  }
+                },
+                "meta": {
+                  "_type": "meta",
+                  "description": "Anduril appoints Richard Drake as General Manager of Anduril UK & Europe",
+                  "title": "Anduril appoints Richard Drake as General Manager of Anduril UK & Europe",
+                  "type": "article"
+                },
+                "parent": {
+                  "_ref": "cb940787-64b7-481d-8379-537ea6a1cf56",
+                  "_type": "reference"
+                },
+                "relatedArticles": [
+                  {
+                    "_key": "c90f7e5b207a",
+                    "_ref": "9f2b5c10-9154-4cd4-bce7-e400a702b6fd",
+                    "_type": "reference"
+                  },
+                  {
+                    "_key": "bebc0de4a41a",
+                    "_ref": "293b2a6e-259b-4913-b460-9de94c64cc68",
+                    "_type": "reference"
+                  },
+                  {
+                    "_key": "017f49f56633",
+                    "_ref": "f14b165c-cbb5-4c68-8a4e-d6787991ec74",
+                    "_type": "reference"
+                  }
+                ],
+                "slices": [
+                  {
+                    "_key": "6039ac2eb633",
+                    "_type": "oneColumnRichText",
+                    "content": [
+                      {
+                        "_key": "19b016c99ccf",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "f491a72cf8fd0",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Defence technology company Anduril Industries today announces the appointment of Richard Drake as General Manager of Anduril UK and the broader European region."
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "lead"
+                      },
+                      {
+                        "_key": "c4e74901a19f",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "7a10c3551a18",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "As the General Manager of Anduril UK, Drake will steer Anduril as it continues a high growth trajectory in the UK. The appointment signals Anduril’s intent to replicate its successful approach to autonomous defence capabilities in other strategic regional markets."
+                          }
+                        ],
+                        "markDefs": []
+                      },
+                      {
+                        "_key": "47fb900d135f",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "788ef671738f",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Drake brings with him 16 years of experience in defence systems technology and a deep understanding of the defence procurement market. In his previous role at Babcock International as Chief Executive of Mission Systems and Group Chief Technology Officer, Drake was responsible for driving innovation and technology across the Group, managing more than 1,500 staff and reporting directly to the Group CEO. He delivered significant business growth and profitability for Babcock’s Defence Systems Technology business. Drake previously held the roles of Programme Director, Business Development Director, and Engineering Director in the same business where he led engineering activities for nearly 10 years. Prior to this, Drake was the Head of Landing Gear Extension and Retraction Systems within Airbus."
+                          }
+                        ],
+                        "markDefs": []
+                      },
+                      {
+                        "_key": "70b02624ce06",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "90d9ceeb3a40",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Founded in 2017, Anduril now employs almost 2,200 people globally — more than 40 in the UK — and is valued at over £6.9 billion. Anduril continues to make a significant impact in Europe and was recently awarded a £17 million contract with the UK Ministry of Defence Strategic Command to employ counter intrusion and counter UAS capabilities at multiple locations across the UK Ministry of Defence estate, including a number of Permanent Joint Operating Bases (PJOBs)."
+                          }
+                        ],
+                        "markDefs": []
+                      },
+                      {
+                        "_key": "e0708a966811",
+                        "_type": "richTextImage",
+                        "image": {
+                          "_type": "imageWithMeta",
+                          "asset": {
+                            "_ref": "image-2fdcf1c8dd80e38cfdc0e95528a739901ed07d86-1800x1013-jpg",
+                            "_type": "reference"
+                          }
+                        },
+                        "imageWidth": "100",
+                        "style": "center"
+                      },
+                      {
+                        "_key": "becc4e28e47e",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "5b956c5c81c10",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Anduril Industries SVP of Global Defence said: “We’re thrilled to have Richard join our team, he is a best-in-class defence executive and an inspirational leader. His highly collaborative, technology-centered approach to business growth has been gained from over nearly two decades in the defence and security sector. We are keen for Richard to continue the great work our UK team has achieved since 2018.”"
+                          }
+                        ],
+                        "markDefs": [],
+                        "style": "normal"
+                      },
+                      {
+                        "_key": "ae86db9eea35",
+                        "_type": "block",
+                        "children": [
+                          {
+                            "_key": "ecb4ba3d973e",
+                            "_type": "span",
+                            "marks": [],
+                            "text": "Richard Drake said: “I am delighted to be joining Anduril. This is a business with an exciting proposition, a desire to set ambitious industry benchmarks, and a clear, aspirational purpose; to reboot the arsenal of democracy. I very much look forward to working with the many capable and motivated people in the UK and Europe business to achieve concerted strategic growth, serve our customers with advanced technology and apply my passion for design and product development to Anduril.”"
+                          }
+                        ],
+                        "markDefs": []
+                      }
+                    ],
+                    "fullBleed": true
+                  }
+                ],
+                "slug": {
+                  "_type": "slug",
+                  "current": "anduril-appoints-richard-drake-as-general-manager-of-anduril-uk-and-europe"
+                },
+                "title": "Anduril appoints Richard Drake as General Manager of Anduril UK & Europe"
+              }
+            ],
+            "slices": [
+              {
+                "_key": "c1acd2a16d58",
+                "_type": "oneColumnRichText",
+                "arsenalPadding": false,
+                "content": [
+                  {
+                    "_key": "ce46594c0e89",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "f92b6632a06b",
+                        "_type": "span",
+                        "marks": [
+                          "em",
+                          "em"
+                        ],
+                        "text": "Anduril UK grows its supply chain footprint, strengthening its base of 50,000 supported jobs across the country"
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "b6ed105c6acf",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "07f37f8a4192",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "Anduril UK has announced an exclusive teaming agreement with GKN Aerospace to collaborate on the British Army’s Project NYX and the Ministry of Defence’s Land Autonomous Collaborative Platform programme. The partnership will also explore future opportunities at GKN Aerospace’s Isle of Wight airframe production facility. The agreement is the latest in a series of more than 100 suppliers that Anduril has in the UK including those in support of Project NYX, marking another step in Anduril’s commitment to supporting British defence while powering technology and innovation across the UK and Europe."
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "54e08cdab9fe",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "07f37f8a4192",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "Through this partnership, GKN Aerospace will become Anduril UK’s airframe manufacturing and electrical integration partner for Project NYX and other future programmes. Headquartered in the UK, GKN Aerospace has over 265 years of industrial heritage, supplying products and services to commercial and military aircraft and engine contractors. GKN Aerospace already employs nearly 1000 people at its site in Cowes. This partnership will act as a catalyst for further growth and possible job creation related to emerging, autonomous markets."
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "d2b7bee25081",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "07f37f8a4192",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "The partnership with GKN Aerospace follows a series of other agreements that Anduril UK has signed with a range of partners and suppliers from across the UK industrial base to support Project NYX. These include companies such as Atom Performance Technologies, Flarebright, Olsen Actuators and Isembard, all of which play a vital role in the development and enhancement of the UK’s defence and resilience. Anduril UK’s supply chain supports an estimated 50,000 UK jobs, with significant room for growth as the company continues to build on its work in the UK and pursue additional sovereign development opportunities."
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "e1c28b0a119e",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "07f37f8a4192",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "In addition to powering the existing British industrial base, Anduril’s Project NYX team will bring advanced capabilities and additional investment, job creation, and competition into the UK market. Archer Aviation will also collaborate with GKN Aerospace and Anduril UK, bringing the latest advancements in eVTOL aircraft development and hybrid propulsion to meet the British Army’s operational requirements."
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "1b1b64d6e5e0",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "07f37f8a4192",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "With Anduril as the lead systems integrator, GKN Aerospace as the airframe manufacturing partner, Archer’s eVTOL expertise, and many more domestic suppliers and partners, Anduril UK’s Project NYX team pairs the best of British innovation and manufacturing expertise with leading capabilities supported by global investment in enabling technologies. The team underscores Anduril UK’s commitment to supplying the UK Armed Forces with advanced capabilities that enhance the safety and effectiveness of British service personnel on the front lines."
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "281c51a6d6f5",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "7bbedb887332",
+                        "_type": "span",
+                        "marks": [
+                          "strong",
+                          "strong"
+                        ],
+                        "text": "Rich Drake, Managing Director of Anduril UK"
+                      },
+                      {
+                        "_key": "ea441cfd854f",
+                        "_type": "span",
+                        "marks": [],
+                        "text": ", said:"
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "13436f72031c",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "ea441cfd854f",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "“This partnership with GKN Aerospace is an exciting next step in our journey to provide and deliver innovative, sovereign solutions to the UK MOD. As we work together to create novel solutions to continuously evolving threats, we are committed to utilising the full depth and breadth of British engineering talent to provide sovereign solutions to British service personnel.”"
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "81160f4697db",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "fdf0da99efe6",
+                        "_type": "span",
+                        "marks": [
+                          "strong"
+                        ],
+                        "text": "Dave Bond, Senior Vice President of Defence Technology for GKN Aerospace, "
+                      },
+                      {
+                        "_key": "fee3dad35e27",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "said:"
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "160964c1f025",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "fee3dad35e27",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "“This is an extremely exciting partnership, combining cutting edge technologies and world-class industrial capabilities. Together, GKN Aerospace and Anduril will bring all-new defence solutions to the field in rapid time. This is the start of a deep and strategic partnership and I look forward to collaborating with Anduril UK for many years to come.”"
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "ecd91f901311",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "83d701445192",
+                        "_type": "span",
+                        "marks": [
+                          "strong",
+                          "strong"
+                        ],
+                        "text": "Make UK Defence Director-General Andrew Kinniburgh said:"
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "4c37fb337d9b",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "490478594459",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "“As the UK’s leading champion for the defence supply chain, we are big believers in our world leading sector – delivering innovation and economic growth across the UK."
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "943a09a23f42",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "490478594459",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "“Today’s announcement of Anduril and GKN Aerospace’s partnership is a vote of confidence in our growing sector; bringing together a legendary engineering business like GKN and a technology led business like Anduril lays the foundations for more highly skilled and well paid jobs in the Isle of Wight and across the UK."
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "6561f15c8582",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "490478594459",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "“It’s vital that we turn the Defence Industrial Strategy’s commitment to back UK based businesses into a reality, ensuring that defence spending is directed first to our world class defence industrial base in the UK and delivering UK economic growth.”\n\n"
+                      },
+                      {
+                        "_key": "8eabfaf06a7e",
+                        "_type": "span",
+                        "marks": [
+                          "strong"
+                        ],
+                        "text": "Richard Quigley, MP for Isle of Wight West,"
+                      },
+                      {
+                        "_key": "71623119a053",
+                        "_type": "span",
+                        "marks": [],
+                        "text": " said:"
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "8ac2f657e6a4",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "71623119a053",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "“The partnership between GKN Aerospace and Anduril UK is exceptionally positive news for the Isle of Wight. It demonstrates that innovative, high-tech manufacturing and advanced defence capability are being developed right here, supporting local jobs and the growth of vital skills. Partnerships like this help ensure our region remains at the forefront of cutting-edge industry, and it goes hand in hand with the work I am already doing with GKN and other Island employers to create opportunities for school leavers. I warmly welcome the opportunities it will create for our community.”"
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "e56acc340c86",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "7a89094ce0b5",
+                        "_type": "span",
+                        "marks": [
+                          "strong",
+                          "strong"
+                        ],
+                        "text": "About Anduril UK"
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "b15ed6bdd496",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "9c3661f31c1d",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "Anduril has been operating in the UK since 2019, securing contracts with end—users including the Royal Marines and Strategic Command. Anduril UK have rapidly expanded their footprint and intend to continue this trajectory, focusing on high—value technology manufacturing and R&D. Anduril UK is committed to strengthening sovereign UK defence capabilities by investing in R&D, autonomous systems, and AI-enabled Command-and-Control platforms — all essential to delivering the Government’s vision of a resilient and innovative defence sector."
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "08decf917e2f",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "ed423e23950d",
+                        "_type": "span",
+                        "marks": [
+                          "strong",
+                          "strong"
+                        ],
+                        "text": "About GKN Aerospace"
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  },
+                  {
+                    "_key": "359a7b59105e",
+                    "_type": "block",
+                    "children": [
+                      {
+                        "_key": "616e96edb483",
+                        "_type": "span",
+                        "marks": [],
+                        "text": "With over 265 years of industrial heritage, GKN Aerospace is a leading global supplier of airframe and engine structures, supplying products and services to commercial and military aircraft and engine contractors. Looking beyond immediate market requirements, GKN Aerospace has consistently inspired and innovated within the aerospace industry, with a manufacturing presence in 12 countries, and products improving the performance of over 100,000 flights per day. GKN Aerospace has provided solutions for platforms such as the F-35 Lightning II, the C-130, Chinook CH-47, Apache AH-64, NH90, UH-60 Black Hawk, and AgustaWestland AW101. GKN Aerospace is also a key supplier for UAV and RPAS programmes, with specific market and technology leadership in advanced aerostructures, EWIS and lightweight technologies.\n"
+                      }
+                    ],
+                    "markDefs": [],
+                    "style": "normal"
+                  }
+                ],
+                "fullBleed": false,
+                "paragraphWidth": "w-100"
+              }
+            ],
+            "slug": {
+              "_type": "slug",
+              "current": "anduril-uk-deepens-partnerships-with-uk-industry-for-british-army-s-project-nyx"
+            },
+            "title": "Anduril UK deepens partnerships with UK industry for British Army’s Project NYX"
+          }
+        }
+      ],
+      "header": "News & Insights",
+      "highlightedArticle": {
+        "_type": "newsLink",
+        "link": {
+          "_createdAt": "2026-01-15T02:59:13Z",
+          "_id": "5ac1578e-97c1-4bf9-87a4-689d55733e6e",
+          "_rev": "JHRzumK86OsTNWUx0WuVuL",
+          "_type": "article",
+          "_updatedAt": "2026-01-15T05:01:02Z",
+          "authors": [
+            {
+              "_createdAt": "2025-04-10T02:38:50Z",
+              "_id": "c1dbab2b-5fb8-472a-bb84-9db80e122a31",
+              "_rev": "8QtQE8S3U2lXjdjxKMFvCL",
+              "_type": "person",
+              "_updatedAt": "2025-11-18T00:08:12Z",
+              "bio": [],
+              "fullName": "Anduril Industries",
+              "image": {
+                "_type": "image",
+                "asset": {
+                  "_ref": "image-a990fb8ef1bae814dc01807f8757917489c9e64d-2536x2536-jpg",
+                  "_type": "reference"
+                }
+              },
+              "slug": {
+                "_type": "slug",
+                "current": "anduril-industries"
+              }
+            }
+          ],
+          "categories": [
+            {
+              "_createdAt": "2025-04-10T03:57:42Z",
+              "_id": "76930408-9dd1-4e94-a22a-e3fb91a252c8",
+              "_rev": "eBmLOIrMzK4fuf6o6EXXw6",
+              "_type": "articleCategory",
+              "_updatedAt": "2025-09-30T19:16:31Z",
+              "slug": {
+                "_type": "slug",
+                "current": "news"
+              },
+              "title": "News"
+            }
+          ],
+          "date": "2026-01-15",
+          "excludeFromSearch": false,
+          "image": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2026-01-15T03:03:07Z",
+              "_id": "image-6d307fef819ac1c6b20235a880196236c1997f88-11648x8736-jpg",
+              "_rev": "pt49lkRbh5FaG5YiQFrtvq",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2026-01-15T03:03:07Z",
+              "assetId": "6d307fef819ac1c6b20235a880196236c1997f88",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.3333333333333333,
+                  "height": 8736,
+                  "width": 11648
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3a4151",
+                    "foreground": "#fff",
+                    "population": 0.74,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#0c0409",
+                    "foreground": "#fff",
+                    "population": 0.66,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b3b3b4",
+                    "foreground": "#000",
+                    "population": 17.54,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b3b3b4",
+                    "foreground": "#000",
+                    "population": 17.54,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#dd9bc4",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#748c9c",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bf3f8f",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "2025-Bolt-Shipment-4-WM.jpg",
+              "path": "images/61nocsj5/production/6d307fef819ac1c6b20235a880196236c1997f88-11648x8736.jpg",
+              "sha1hash": "6d307fef819ac1c6b20235a880196236c1997f88",
+              "size": 53328807,
+              "uploadId": "2oHLeSXUTzjYr9BNAVqnDhROJxka2TBq",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/6d307fef819ac1c6b20235a880196236c1997f88-11648x8736.jpg"
+            }
+          },
+          "meta": {
+            "_type": "meta",
+            "description": "The U.S. Marine Corps awarded Anduril a $23.9 million contract to deliver more than 600 Bolt-M systems for the next phase of the Organic Precision Fires-Light (OPF-L) program beginning in February 2026. The USMC’s OPF-L program is designed to provide dismounted Marine infantry rifle squads with a man-packable, easy-to-operate precision strike capability to engage adversaries beyond line of sight.",
+            "excludeLLM": false,
+            "title": "Anduril Awarded $23.9 Million Contract for U.S. Marine Corps Organic Precision Fires-Light Program",
+            "type": "article"
+          },
+          "parent": {
+            "_createdAt": "2025-03-18T06:18:29Z",
+            "_id": "cb940787-64b7-481d-8379-537ea6a1cf56",
+            "_rev": "UI7w687pXD97MhCMiVlJDW",
+            "_system": {
+              "base": {
+                "id": "cb940787-64b7-481d-8379-537ea6a1cf56",
+                "rev": "JHRzumK86OsTNWUx0Wuk9x"
+              }
+            },
+            "_type": "page",
+            "_updatedAt": "2026-01-22T18:21:45Z",
+            "category": "company",
+            "slices": [
+              {
+                "_key": "be226df55718",
+                "_type": "navColorSlice",
+                "navColorMode": "dark"
+              },
+              {
+                "_key": "862b9c27dddf",
+                "_type": "newsroomHeader",
+                "header": "News & Insights",
+                "headerLabel": "NEWSROOM",
+                "highlightedArticle": {
+                  "_type": "newsLink",
+                  "link": {
+                    "_ref": "91029ade-21c3-4fa2-8eb1-133e1cfc541b",
+                    "_type": "reference"
+                  }
+                }
+              },
+              {
+                "_key": "54576d983b87",
+                "_type": "newsListSlice",
+                "header": "All articles",
+                "showThumbnail": true
+              }
+            ],
+            "slug": {
+              "_type": "slug",
+              "current": "news"
+            },
+            "title": "Newsroom"
+          },
+          "slices": [
+            {
+              "_key": "619995bce0e6",
+              "_type": "oneColumnRichText",
+              "arsenalPadding": false,
+              "content": [
+                {
+                  "_key": "980f625398ac",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "f64b64c4f8b1",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Anduril Awarded $23.9 Million Contract for U.S. Marine Corps Organic Precision Fires-Light Program"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "lead"
+                },
+                {
+                  "_key": "138bdc501b77",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "722fc78cd446",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "\nThe U.S. Marine Corps awarded Anduril a $23.9 million contract to deliver more than 600 Bolt-M systems for the next phase of the Organic Precision Fires-Light (OPF-L) program beginning in February 2026. The USMC’s OPF-L program is designed to provide dismounted Marine infantry rifle squads with a man-packable, easy-to-operate precision strike capability to engage adversaries beyond line of sight.\n\nThe contract award comes after 13 months of rigorous testing. During that phase, Anduril delivered an initial tranche of more than 250 Bolt-M systems and validated Bolt’s performance against a variety of safety, environmental, and performance requirements. Across hundreds of flights, Bolt-M demonstrated its category-leading range, endurance, and payload capacity against multiple target sets. Following that successful testing, the U.S. Marine Corps selected Bolt-M for initial fielding.\n\nUnder the next phase of the program, Anduril will deliver more than 600 Bolt-M systems - and associated ground control and ancillary equipment - to the USMC between February 2026 and April 2027. Bolt-M will be fielded into the first operational Marine units beginning in the summer of 2026, where end users will train and employ organic, loitering, precision strike capabilities in tactical formations.\n\nIn parallel, Anduril has been investing internally to scale production capacity and processes for Bolt-M to meet the needs of the OPF-L program, and others. Anduril has refined its Bolt production process - across design engineering, supply chain, quality, manufacturing engineering and operations - and the Bolt production facility itself, scaling production capacity to more than 100 all-up-rounds per month. This year, Anduril plans to scale production across Bolt variants to a sustained rate of more than 175 systems per month."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "38e9d42124a3",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "274750c2d316",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "\nAnduril recently built and delivered more than 300 Bolt systems to another customer within just five months of contract award. That effort validated Anduril’s production ethos: develop, manufacture and deliver category-defining, reliable products at unprecedented speed and scale."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ],
+              "fullBleed": true,
+              "paragraphWidth": "w-100"
+            }
+          ],
+          "slug": {
+            "_type": "slug",
+            "current": "anduril-awarded-usd23-9-million-contract-for-u-s-marine-corps-organic-precision-fires-light-program"
+          },
+          "title": "Anduril Awarded $23.9 Million Contract for U.S. Marine Corps Organic Precision Fires-Light Program"
+        }
+      },
+      "showThumbnail": false
+    },
+    {
+      "_key": "7421e4647b68",
+      "_type": "mediaLinkSlice",
+      "cards": [
+        {
+          "_key": "57a5d3c0a644",
+          "_type": "mediaLinkCard",
+          "color": {
+            "_createdAt": "2025-03-28T19:57:45Z",
+            "_id": "312278d0-9291-4102-932f-2fbe38d107f5",
+            "_rev": "x8r7rwnZNJLuzU8uziaQjt",
+            "_system": {
+              "base": {
+                "id": "312278d0-9291-4102-932f-2fbe38d107f5",
+                "rev": "3h6Aq9HwJKloB0447GtDIQ"
+              }
+            },
+            "_type": "color",
+            "_updatedAt": "2025-06-18T01:03:01Z",
+            "contrastColor": "#FFFFFF",
+            "hex": "#505544",
+            "name": "Green"
+          },
+          "cta": [
+            {
+              "_key": "58a12ec6d617",
+              "_type": "internalLink",
+              "reference": {
+                "_id": "80da306c-8db6-459b-a6ab-7886f484aee7",
+                "language": null,
+                "parent": null,
+                "slug": {
+                  "_type": "slug",
+                  "current": "rebooting-the-arsenal"
+                },
+                "title": "Rebooting the Arsenal"
+              },
+              "targetBlank": false,
+              "text": "Read More"
+            }
+          ],
+          "image": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-07-12T00:48:41Z",
+              "_id": "image-dddfeebfe9d2f943790ffdbbf2bdbcca1efe6a0d-3840x2160-png",
+              "_rev": "NHQt83J1WoMv22VJcatr4A",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-07-12T00:48:41Z",
+              "assetId": "dddfeebfe9d2f943790ffdbbf2bdbcca1efe6a0d",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.7777777777777777,
+                  "height": 2160,
+                  "width": 3840
+                },
+                "hasAlpha": true,
+                "isOpaque": true,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3a515f",
+                    "foreground": "#fff",
+                    "population": 1.78,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#943635",
+                    "foreground": "#fff",
+                    "population": 0.24,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#cfbfab",
+                    "foreground": "#000",
+                    "population": 3.66,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#cfbfab",
+                    "foreground": "#000",
+                    "population": 3.66,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#ddb099",
+                    "foreground": "#000",
+                    "population": 0.2,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#8c946c",
+                    "foreground": "#fff",
+                    "population": 0.01,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#ce5056",
+                    "foreground": "#fff",
+                    "population": 0.01,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "Website_Reboot-Uncle Sam(No Border)@2x.png",
+              "path": "images/61nocsj5/production/dddfeebfe9d2f943790ffdbbf2bdbcca1efe6a0d-3840x2160.png",
+              "sha1hash": "dddfeebfe9d2f943790ffdbbf2bdbcca1efe6a0d",
+              "size": 2380852,
+              "uploadId": "MGQmDjmQ9N65Mb1PjKP6t4E4hw2Fntoo",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/dddfeebfe9d2f943790ffdbbf2bdbcca1efe6a0d-3840x2160.png"
+            }
+          },
+          "label": "PT — \n01 / 02",
+          "title": "Rebooting\nThe Arsenal"
+        },
+        {
+          "_key": "f958cf641d83",
+          "_type": "mediaLinkCard",
+          "color": {
+            "_createdAt": "2025-03-28T19:59:10Z",
+            "_id": "06a5beb4-22c7-4d8c-97f1-2776c1f020e8",
+            "_rev": "s4FbY1rNJZOqUnJhlMyiRj",
+            "_type": "color",
+            "_updatedAt": "2025-06-18T01:02:36Z",
+            "contrastColor": "#010101",
+            "hex": "#8E9291",
+            "name": "Mid Gray"
+          },
+          "cta": [
+            {
+              "_key": "31180e5151b4",
+              "_type": "internalLink",
+              "reference": {
+                "_id": "449e16c3-e512-4532-8981-477835429a02",
+                "language": null,
+                "parent": null,
+                "slug": {
+                  "_type": "slug",
+                  "current": "rebuild-the-arsenal"
+                },
+                "title": "Rebuild the Arsenal"
+              },
+              "targetBlank": false,
+              "text": "Read More"
+            }
+          ],
+          "image": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-07-12T00:48:58Z",
+              "_id": "image-a3ee20317f076eb30c952e3ac7ab05308f55d6dd-3840x2160-png",
+              "_rev": "k11xG8io6FCCQKs2FHqKfw",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-07-12T00:48:58Z",
+              "assetId": "a3ee20317f076eb30c952e3ac7ab05308f55d6dd",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.7777777777777777,
+                  "height": 2160,
+                  "width": 3840
+                },
+                "hasAlpha": true,
+                "isOpaque": true,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#2c2c43",
+                    "foreground": "#fff",
+                    "population": 7.35,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#501239",
+                    "foreground": "#fff",
+                    "population": 0.08,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#2c2c43",
+                    "foreground": "#fff",
+                    "population": 7.35,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#ceaabf",
+                    "foreground": "#000",
+                    "population": 1.64,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#dda29d",
+                    "foreground": "#000",
+                    "population": 0.35,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#a15856",
+                    "foreground": "#fff",
+                    "population": 0.43,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#cc2c3d",
+                    "foreground": "#fff",
+                    "population": 5,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "Website_Rebuild-Grind(No border)@2x.png",
+              "path": "images/61nocsj5/production/a3ee20317f076eb30c952e3ac7ab05308f55d6dd-3840x2160.png",
+              "sha1hash": "a3ee20317f076eb30c952e3ac7ab05308f55d6dd",
+              "size": 9626968,
+              "uploadId": "7It5ZrgZvI9C2Pboq3BIwfajDjVJvfhF",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/a3ee20317f076eb30c952e3ac7ab05308f55d6dd-3840x2160.png"
+            }
+          },
+          "label": "PT — \n02 / 02",
+          "title": "Rebuild\nThe Arsenal"
+        }
+      ]
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "home"
+  },
+  "title": "Home",
+  "path": ""
+}

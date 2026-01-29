@@ -1,0 +1,3765 @@
+{
+  "_createdAt": "2025-04-10T08:47:33Z",
+  "_id": "a4f36046-112e-4003-92c1-8590bec6104d",
+  "_rev": "ceGn0GVpIGs2jPKthPfjeA",
+  "_system": {
+    "base": {
+      "id": "a4f36046-112e-4003-92c1-8590bec6104d",
+      "rev": "ceGn0GVpIGs2jPKthPfYJk"
+    }
+  },
+  "_type": "page",
+  "_updatedAt": "2025-11-22T05:38:45Z",
+  "category": "company",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "268be87eddac",
+      "_type": "careerHero",
+      "colorPair": {
+        "_createdAt": "2025-03-31T17:21:15Z",
+        "_id": "9a5605b1-7e98-4232-8ed0-afbb7bac77bb",
+        "_rev": "3h6Aq9HwJKloB0447GtDIQ",
+        "_type": "colorPair",
+        "_updatedAt": "2025-05-08T03:43:38Z",
+        "background": {
+          "_createdAt": "2025-03-28T19:47:50Z",
+          "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+          "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+          "_system": {
+            "base": {
+              "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+              "rev": "g3LktQjILKhofqwxYxP0ke"
+            }
+          },
+          "_type": "color",
+          "_updatedAt": "2025-10-30T20:54:28Z",
+          "contrastColor": "#FFFFFF",
+          "hex": "#010101",
+          "name": "Black"
+        },
+        "foreground": {
+          "_createdAt": "2025-03-28T19:48:15Z",
+          "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+          "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+          "_system": {
+            "base": {
+              "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+              "rev": "7VWAhJjM6fDIh2mauhtJEa"
+            }
+          },
+          "_type": "color",
+          "_updatedAt": "2025-09-03T17:57:51Z",
+          "contrastColor": "#010101",
+          "hex": "#FFFFFF",
+          "name": "White"
+        },
+        "name": "Black + White"
+      },
+      "headline": {
+        "_type": "internalLink",
+        "reference": {
+          "_id": "a3b29cea-a8b8-48f6-9786-be1c5301515a",
+          "language": null,
+          "parent": null,
+          "slug": {
+            "_type": "slug",
+            "current": "open-roles"
+          },
+          "title": "Open Roles"
+        },
+        "text": "Explore Open Roles",
+        "type": "secondary"
+      },
+      "shortTitle": "Careers",
+      "title": "Find Your Future at PAM",
+      "video": {
+        "_type": "file",
+        "asset": {
+          "_createdAt": "2025-11-19T01:19:34Z",
+          "_id": "file-6a7f45aa52a767d43a23c20900f48789d5ae410c-mp4",
+          "_rev": "vF70CHcCgVKNA9cU1tt5Qy",
+          "_type": "sanity.fileAsset",
+          "_updatedAt": "2025-11-19T01:20:50Z",
+          "assetId": "6a7f45aa52a767d43a23c20900f48789d5ae410c",
+          "duration": 27.610917,
+          "extension": "mp4",
+          "height": 1080,
+          "mimeType": "video/mp4",
+          "optimized": [
+            {
+              "_key": "7ec7c29b422f",
+              "_type": "videoWithMeta",
+              "asset": {
+                "_createdAt": "2025-11-19T01:20:43Z",
+                "_id": "file-fc7877929268f02bedd84504aebd8f0d796f8932-mp4",
+                "_rev": "xegIpuks1wSCscM9vERKbP",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2025-12-11T00:12:41Z",
+                "assetId": "fc7877929268f02bedd84504aebd8f0d796f8932",
+                "duration": 27.610917,
+                "extension": "mp4",
+                "height": 1080,
+                "mimeType": "video/mp4",
+                "opt": {
+                  "media": {
+                    "tags": [
+                      {
+                        "_key": "xegIpuks1wSCscM9vERMNK",
+                        "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                        "_type": "reference",
+                        "_weak": true
+                      }
+                    ]
+                  }
+                },
+                "originalFilename": "2025_Careers-Page_V3_autooptimized_1920x1080.mp4",
+                "path": "files/61nocsj5/production/fc7877929268f02bedd84504aebd8f0d796f8932.mp4",
+                "sha1hash": "fc7877929268f02bedd84504aebd8f0d796f8932",
+                "size": 11382146,
+                "thumbnail": {
+                  "_type": "image",
+                  "asset": {
+                    "_ref": "image-077a27e3ef011f0445a928e9023cdf691ae686d7-1920x1080-png",
+                    "_type": "reference"
+                  }
+                },
+                "uploadId": "AUbQ3JUiqr2uhA18ydd45vYgLUicSzmn",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/fc7877929268f02bedd84504aebd8f0d796f8932.mp4",
+                "width": 1920
+              }
+            },
+            {
+              "_key": "369f675ad780",
+              "_type": "videoWithMeta",
+              "asset": {
+                "_createdAt": "2025-11-19T01:20:46Z",
+                "_id": "file-72968be00c6d1af97783907102a2e3f977f8ca96-mp4",
+                "_rev": "xegIpuks1wSCscM9vERKbP",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2025-12-11T00:12:41Z",
+                "assetId": "72968be00c6d1af97783907102a2e3f977f8ca96",
+                "duration": 27.610917,
+                "extension": "mp4",
+                "height": 720,
+                "mimeType": "video/mp4",
+                "opt": {
+                  "media": {
+                    "tags": [
+                      {
+                        "_key": "xegIpuks1wSCscM9vERLH6",
+                        "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                        "_type": "reference",
+                        "_weak": true
+                      }
+                    ]
+                  }
+                },
+                "originalFilename": "2025_Careers-Page_V3_autooptimized_1280x720.mp4",
+                "path": "files/61nocsj5/production/72968be00c6d1af97783907102a2e3f977f8ca96.mp4",
+                "sha1hash": "72968be00c6d1af97783907102a2e3f977f8ca96",
+                "size": 5967011,
+                "thumbnail": {
+                  "_type": "image",
+                  "asset": {
+                    "_ref": "image-077a27e3ef011f0445a928e9023cdf691ae686d7-1920x1080-png",
+                    "_type": "reference"
+                  }
+                },
+                "uploadId": "6oGj0d9VRTyZDep1lH20VcnA9NgC3pAy",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/72968be00c6d1af97783907102a2e3f977f8ca96.mp4",
+                "width": 1280
+              }
+            }
+          ],
+          "originalFilename": "2025_Careers-Page_V3.mp4",
+          "path": "files/61nocsj5/production/6a7f45aa52a767d43a23c20900f48789d5ae410c.mp4",
+          "processingCompleted": "2025-11-19T01:20:50.012Z",
+          "processingStarted": "2025-11-19T01:19:38.057Z",
+          "processingStatus": "completed",
+          "sha1hash": "6a7f45aa52a767d43a23c20900f48789d5ae410c",
+          "size": 17425192,
+          "thumbnail": {
+            "_type": "image",
+            "asset": {
+              "_createdAt": "2025-11-19T01:19:48Z",
+              "_id": "image-077a27e3ef011f0445a928e9023cdf691ae686d7-1920x1080-png",
+              "_rev": "a3Cu574FX0sxgfGRb6Yay4",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-11-19T01:19:48Z",
+              "assetId": "077a27e3ef011f0445a928e9023cdf691ae686d7",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "MVFiPxt7Rka{of~Xj[WUj[j[WUayofj[WB",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.7777777777777777,
+                  "height": 1080,
+                  "width": 1920
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAACNklEQVR4nF3Ma0/aYAAF4P4jsxkT5/Zh6rwLvZeWUrCuZRDLNtAqiJcxoqMWARsR6b19317Y/uRiWJZlyfPpnJyDQJBGcBZHsyR+kSY/52bpr7m/SRLPIphAmECQQjgDYYKAMIEwjWAaR+l8/+/FfJPEszhKI5h4rm+Ztu8BECZBECO+H4dhDMIYgjiCSQSTOEr/E8GXNgjAo2FoP26exhPPg64LEMcFngdcN5hOzOnEDHwAwZ8jCGIQRmEAgyD0/dBxXL3XazdV/U43Tc+yA8SyfNsJxuPn9vnlRfvyeWKGAZwLvNB1PNt2LMu2LHs6tbSedtE+72naeDx9mtjIYGiMRsbtrSbJlUpFGQxGtuXalmNO7afH50djbBgPw9FwMBzc3w86nU6z1ep0uz2tr/cfkEajrp4cq+qpLFcr1dr3Trev6/2+fqfdda9vvl1dX123WhcN9ezLifpVUarlsqwonxv10+b5JSJwglgqfSpLsvRRlsq1I+X4uHai1up15ahyVClL5SonVQlRxg5ERshz+RzHs4LAi4eSiOSIIs/liyW6JFJCkSnw+YMSK0qkIGa5fDbH7eWK69zhKn/4geMzOZKhiRxF0CROMyyGUHiBYWm6sEUKqzi3jlG7FJkh2A2UW0HZZYx7g/HLuLBMFFYIdpUkswSJ40QWw1CSRhESZymGQNn3O8zSJrW0jb3by2xsom/XsIVteiHLv84Ki5n84i79aodYRKk1ktnHqK0Muoli+78BHRJHgoSiSBsAAAAASUVORK5CYII=",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#485332",
+                    "foreground": "#fff",
+                    "population": 9.79,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3d491c",
+                    "foreground": "#fff",
+                    "population": 0.15,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#a6a3ac",
+                    "foreground": "#000",
+                    "population": 12.74,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#a6a3ac",
+                    "foreground": "#000",
+                    "population": 12.74,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#cada9f",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#000"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#81817e",
+                    "foreground": "#fff",
+                    "population": 3.58,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#9ab846",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "9d563bf0-f583-42f1-9039-fab94dcbb596.png",
+              "path": "images/61nocsj5/production/077a27e3ef011f0445a928e9023cdf691ae686d7-1920x1080.png",
+              "sha1hash": "077a27e3ef011f0445a928e9023cdf691ae686d7",
+              "size": 1247925,
+              "uploadId": "5vbLVPITopgKYRM6OXL9cMnSWWherhQY",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/077a27e3ef011f0445a928e9023cdf691ae686d7-1920x1080.png"
+            }
+          },
+          "uploadId": "Tm5qTjgEPhEdot28r5qnWHcd3PPYjuoh",
+          "url": "https://cdn.sanity.io/files/61nocsj5/production/6a7f45aa52a767d43a23c20900f48789d5ae410c.mp4",
+          "width": 1920
+        }
+      }
+    },
+    {
+      "_key": "0bf102ad8e0c",
+      "_type": "headlineSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "body": "This is hard work, on hard problems, in hard mode. If that isn’t for you, then that's OK. But, if you're ready to transform U.S. enterprise capabilities through advanced tech. If you’re proud to support American warfighters. If you value working in the office or in the field. Then we want to hear from you. ",
+      "cta": [
+        {
+          "_key": "c237ec1a180f",
+          "_type": "internalLink",
+          "reference": {
+            "_id": "a3b29cea-a8b8-48f6-9786-be1c5301515a",
+            "language": null,
+            "parent": null,
+            "slug": {
+              "_type": "slug",
+              "current": "open-roles"
+            },
+            "title": "Open Roles"
+          },
+          "targetBlank": false,
+          "text": "Explore Open Roles"
+        }
+      ],
+      "headline": "PAM is not a traditional defense contractor.",
+      "subheadline": "WHO WE ARE"
+    },
+    {
+      "_key": "fc7ceef4ebf6",
+      "_type": "productQualitiesSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "cardColor": {
+        "_createdAt": "2025-03-28T19:58:46Z",
+        "_id": "d2fa5ff3-9533-4568-8a11-b0df29ce9962",
+        "_rev": "x8r7rwnZNJLuzU8uziac7x",
+        "_system": {
+          "base": {
+            "id": "d2fa5ff3-9533-4568-8a11-b0df29ce9962",
+            "rev": "3h6Aq9HwJKloB0447GtDIQ"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-06-18T01:04:31Z",
+        "contrastColor": "#010101",
+        "hex": "#B0B0A9",
+        "name": "Medium Gray"
+      },
+      "qualities": [
+        {
+          "_key": "21cce9224a1e",
+          "_type": "productQuality",
+          "description": "If you're not a self-starter, that's a non-starter. At PAM, we welcome those with a vision to drive meaningful change with their work. You'll be given ownership and be expected to hit the ground running.",
+          "media": [
+            {
+              "_key": "993135e1b6c3",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-16T04:00:02Z",
+                "_id": "image-3b237b027ece756cacaf3d427a02cbed8a0520ee-3680x2170-png",
+                "_rev": "RThb8uQnPXbyxubh0EkYxl",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-16T04:00:02Z",
+                "assetId": "3b237b027ece756cacaf3d427a02cbed8a0520ee",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.695852534562212,
+                    "height": 2170,
+                    "width": 3680
+                  },
+                  "hasAlpha": true,
+                  "isOpaque": false,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#44572f",
+                      "foreground": "#fff",
+                      "population": 0.02,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#442214",
+                      "foreground": "#fff",
+                      "population": 0.01,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#927e6d",
+                      "foreground": "#fff",
+                      "population": 3.36,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#763b22",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#e0ad98",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#927e6d",
+                      "foreground": "#fff",
+                      "population": 3.36,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c56239",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "Autonomy.png",
+                "path": "images/61nocsj5/production/3b237b027ece756cacaf3d427a02cbed8a0520ee-3680x2170.png",
+                "sha1hash": "3b237b027ece756cacaf3d427a02cbed8a0520ee",
+                "size": 10005080,
+                "uploadId": "iis22ivwP1pzghe9x0Ltm2VkFk0jsBRf",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/3b237b027ece756cacaf3d427a02cbed8a0520ee-3680x2170.png"
+              },
+              "crop": {
+                "_type": "sanity.imageCrop",
+                "bottom": 0.08851675418341946,
+                "left": 0.03903205990048782,
+                "right": 0.0386249609000469,
+                "top": 0.04318352402222287
+              },
+              "hotspot": {
+                "_type": "sanity.imageHotspot",
+                "height": 0.86478127371524,
+                "width": 0.922125692549309,
+                "x": 0.5003121928252987,
+                "y": 0.47646565954853826
+              }
+            }
+          ],
+          "title": "Autonomy"
+        },
+        {
+          "_key": "d2f6394401c5",
+          "_type": "productQuality",
+          "description": "There’s no time for business as usual. Here, it's common for Monday's idea to become Friday's prototype. It's how we ship in months not years. The expectation is you will move at pace while upholding the quality our warfighters depend on.",
+          "media": [
+            {
+              "_key": "6d2184b4acf8",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-05T19:59:55Z",
+                "_id": "image-8e6783cfd33affb52472163c71356672e3fe82bf-1192x949-jpg",
+                "_rev": "6Bn3nBUMkG0O7G05wsKeEX",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-05T19:59:55Z",
+                "assetId": "8e6783cfd33affb52472163c71356672e3fe82bf",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.256059009483667,
+                    "height": 949,
+                    "width": 1192
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#2a3e57",
+                      "foreground": "#fff",
+                      "population": 5.11,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#091422",
+                      "foreground": "#fff",
+                      "population": 9.41,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#091422",
+                      "foreground": "#fff",
+                      "population": 9.41,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#cfbba8",
+                      "foreground": "#000",
+                      "population": 1.48,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#fcbce4",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#5578aa",
+                      "foreground": "#fff",
+                      "population": 0.66,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#3faeae",
+                      "foreground": "#fff",
+                      "population": 0.11,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "Speed.jpg",
+                "path": "images/61nocsj5/production/8e6783cfd33affb52472163c71356672e3fe82bf-1192x949.jpg",
+                "sha1hash": "8e6783cfd33affb52472163c71356672e3fe82bf",
+                "size": 249809,
+                "uploadId": "3mbj9egBOeEqWKVF5v3G9kBY9iBHD3Y9",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/8e6783cfd33affb52472163c71356672e3fe82bf-1192x949.jpg"
+              }
+            }
+          ],
+          "title": "Speed"
+        },
+        {
+          "_key": "2db4f9c4d7d3",
+          "_type": "productQuality",
+          "description": "We must Rebuild the Arsenal at hyper-scale to equip America and its allies. Joining PAM at this stage is an opportunity to drive generational impact as we continue to accelerate, expand into new domains and forge the future of defense.",
+          "media": [
+            {
+              "_key": "dc2c00deb911",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-05T20:00:42Z",
+                "_id": "image-80990c5b7ae113cadaf68e2bb7f5075a4d8cb1b2-750x501-jpg",
+                "_rev": "mf0gXLVPaMY1l4JmAq7JbP",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-05T20:00:42Z",
+                "assetId": "80990c5b7ae113cadaf68e2bb7f5075a4d8cb1b2",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.4970059880239521,
+                    "height": 501,
+                    "width": 750
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#333e50",
+                      "foreground": "#fff",
+                      "population": 0.32,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7a3b33",
+                      "foreground": "#fff",
+                      "population": 4.64,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#ccb6a5",
+                      "foreground": "#000",
+                      "population": 8.48,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#ccb6a5",
+                      "foreground": "#000",
+                      "population": 8.48,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#e3b9a4",
+                      "foreground": "#000",
+                      "population": 3.11,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#9f7d60",
+                      "foreground": "#fff",
+                      "population": 2.14,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#39a4b9",
+                      "foreground": "#fff",
+                      "population": 0.05,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "Culture.jpg",
+                "path": "images/61nocsj5/production/80990c5b7ae113cadaf68e2bb7f5075a4d8cb1b2-750x501.jpg",
+                "sha1hash": "80990c5b7ae113cadaf68e2bb7f5075a4d8cb1b2",
+                "size": 82724,
+                "uploadId": "39peKzIjzSie9qJSk9g3YURkfCtvq4Lv",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/80990c5b7ae113cadaf68e2bb7f5075a4d8cb1b2-750x501.jpg"
+              }
+            }
+          ],
+          "title": "Scale"
+        },
+        {
+          "_key": "b45d2a3c3ad0",
+          "_type": "productQuality",
+          "description": "Everyone at PAM is responsible for meaningful, mission-driven work. This is hard tech, solving hard problems, at scale. No matter your role, your work will directly affect U.S. & allied enterprise capabilities.",
+          "media": [
+            {
+              "_key": "a276fabb6f6d",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-05T18:41:07Z",
+                "_id": "image-685de524e2b5ae1b80d1e8ac28436879d4bb2d13-750x501-jpg",
+                "_rev": "x5j1lgwfh6MCJbEHQS8Duz",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-05T18:41:07Z",
+                "assetId": "685de524e2b5ae1b80d1e8ac28436879d4bb2d13",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.4970059880239521,
+                    "height": 501,
+                    "width": 750
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#543038",
+                      "foreground": "#fff",
+                      "population": 0.04,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#1d3d5a",
+                      "foreground": "#fff",
+                      "population": 2.33,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#ccb39b",
+                      "foreground": "#000",
+                      "population": 3.51,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#ccb39b",
+                      "foreground": "#000",
+                      "population": 3.51,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#f5dbcc",
+                      "foreground": "#000",
+                      "population": 0.07,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7091ae",
+                      "foreground": "#fff",
+                      "population": 2.7,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#ba3b39",
+                      "foreground": "#fff",
+                      "population": 2.15,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "How-We-Work.jpg",
+                "path": "images/61nocsj5/production/685de524e2b5ae1b80d1e8ac28436879d4bb2d13-750x501.jpg",
+                "sha1hash": "685de524e2b5ae1b80d1e8ac28436879d4bb2d13",
+                "size": 85332,
+                "uploadId": "SBrwgC5V0q55cGBA948WoDwr96mZXK3E",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/685de524e2b5ae1b80d1e8ac28436879d4bb2d13-750x501.jpg"
+              }
+            }
+          ],
+          "title": "Impact"
+        }
+      ],
+      "title": "How We Work"
+    },
+    {
+      "_key": "4f5f48e9084ad2fc31b42218256ce09b",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "xxl"
+    },
+    {
+      "_key": "26022ce4a377",
+      "_type": "textContentSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "text": "We are built different",
+      "width": "60"
+    },
+    {
+      "_key": "4d5acda9b4fdff55b9e6f9fa3465f317",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "xxl"
+    },
+    {
+      "_key": "8306b266bdeb",
+      "_type": "accordionSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "items": [
+        {
+          "_key": "b84a986da009",
+          "_type": "accordionItem",
+          "description": [
+            {
+              "_key": "e11b36c4d94f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "50b75a0ae82e",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Your health is our top priority. We offer top tier Platinum coverage for medical, dental, vision and life."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "images": [
+            {
+              "_key": "ecdeb61b4712",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-20T16:19:11Z",
+                "_id": "image-64695a7095f8559afc2b65295f6669a11c53d31b-500x500-png",
+                "_rev": "qY2q5uMGQs0RYq8YiCPWRZ",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-20T16:19:11Z",
+                "assetId": "64695a7095f8559afc2b65295f6669a11c53d31b",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1,
+                    "height": 500,
+                    "width": 500
+                  },
+                  "hasAlpha": true,
+                  "isOpaque": false,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#444444",
+                      "foreground": "#fff",
+                      "population": 4.47,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#424242",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#444444",
+                      "foreground": "#fff",
+                      "population": 4.47,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c4c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#bcbcbc",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#545454",
+                      "foreground": "#fff",
+                      "population": 0.33,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7f7f7f",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "Careers-Benefits-01.png",
+                "path": "images/61nocsj5/production/64695a7095f8559afc2b65295f6669a11c53d31b-500x500.png",
+                "sha1hash": "64695a7095f8559afc2b65295f6669a11c53d31b",
+                "size": 22219,
+                "uploadId": "DTHV86YYyINRl9Jc0k9dpGeul3wYz3kv",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/64695a7095f8559afc2b65295f6669a11c53d31b-500x500.png"
+              }
+            }
+          ],
+          "title": "Full Family Health Coverage"
+        },
+        {
+          "_key": "bd9ca059c5fa",
+          "_type": "accordionItem",
+          "description": [
+            {
+              "_key": "6e32df4533fb",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "f3f6b940f704",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We’re proud to offer family planning support. Fertility planning and treatment, adoption support, gestational carrier support and fertility preservation are all included."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "images": [
+            {
+              "_key": "804652164e05",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-20T16:20:44Z",
+                "_id": "image-c1c23cf9c81463ec3ca8d5021bb84da577d24368-501x500-png",
+                "_rev": "x8r7rwnZNJLuzU8uzqSmAC",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-20T16:20:44Z",
+                "assetId": "c1c23cf9c81463ec3ca8d5021bb84da577d24368",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.002,
+                    "height": 500,
+                    "width": 501
+                  },
+                  "hasAlpha": true,
+                  "isOpaque": false,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#040404",
+                      "foreground": "#fff",
+                      "population": 100.2,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#424242",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#040404",
+                      "foreground": "#fff",
+                      "population": 100.2,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c4c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#bcbcbc",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c4c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7f7f7f",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "Careers-Benefits-03.png",
+                "path": "images/61nocsj5/production/c1c23cf9c81463ec3ca8d5021bb84da577d24368-501x500.png",
+                "sha1hash": "c1c23cf9c81463ec3ca8d5021bb84da577d24368",
+                "size": 16549,
+                "uploadId": "gUqPWRq0vawzppTklisITLESka2vW8jg",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/c1c23cf9c81463ec3ca8d5021bb84da577d24368-501x500.png"
+              }
+            }
+          ],
+          "title": "Family Planning & Support"
+        },
+        {
+          "_key": "bff65a7644b6",
+          "_type": "accordionItem",
+          "description": [
+            {
+              "_key": "19ea7e13744c",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "6d29f3ff630c",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Balance is everything and ample time off for your unique needs is restorative. PAM provides employees with extremely competitive holistic paid time off and leave plans."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "images": [
+            {
+              "_key": "478fcdb2749b",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-20T16:21:11Z",
+                "_id": "image-a8abb8f65a168d059e41ff99fda4d189e8187cc9-501x500-png",
+                "_rev": "qY2q5uMGQs0RYq8YiCQrcJ",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-20T16:21:11Z",
+                "assetId": "a8abb8f65a168d059e41ff99fda4d189e8187cc9",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.002,
+                    "height": 500,
+                    "width": 501
+                  },
+                  "hasAlpha": true,
+                  "isOpaque": false,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#040404",
+                      "foreground": "#fff",
+                      "population": 100.2,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#424242",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#040404",
+                      "foreground": "#fff",
+                      "population": 100.2,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c4c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#bcbcbc",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c4c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7f7f7f",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "Careers-Benefits-04.png",
+                "path": "images/61nocsj5/production/a8abb8f65a168d059e41ff99fda4d189e8187cc9-501x500.png",
+                "sha1hash": "a8abb8f65a168d059e41ff99fda4d189e8187cc9",
+                "size": 15381,
+                "uploadId": "pRXjEAgGvzUzxm6QYgkPxagxZk1sPYVB",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/a8abb8f65a168d059e41ff99fda4d189e8187cc9-501x500.png"
+              }
+            }
+          ],
+          "title": "Generous PTO, Sick Time, and Holidays"
+        },
+        {
+          "_key": "369e44eb95f4",
+          "_type": "accordionItem",
+          "description": [
+            {
+              "_key": "fc61fe422024",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "3ad3827ce81f",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Health in mind and body. We provide free mental health resources 24/7 including therapy, life coaching, and more. Select offices also offer state of the art gyms onsite."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "images": [
+            {
+              "_key": "5b1349037cff",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-20T16:21:43Z",
+                "_id": "image-27441c3fc27fa2d6c45bac4367b10434f92ec822-500x501-png",
+                "_rev": "qY2q5uMGQs0RYq8YiCRIQ8",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-20T16:21:43Z",
+                "assetId": "27441c3fc27fa2d6c45bac4367b10434f92ec822",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 0.998003992015968,
+                    "height": 501,
+                    "width": 500
+                  },
+                  "hasAlpha": true,
+                  "isOpaque": false,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#444444",
+                      "foreground": "#fff",
+                      "population": 4.08,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#424242",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#444444",
+                      "foreground": "#fff",
+                      "population": 4.08,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c4c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#bcbcbc",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#545454",
+                      "foreground": "#fff",
+                      "population": 0.4,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7f7f7f",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "Careers-Benefits-05.png",
+                "path": "images/61nocsj5/production/27441c3fc27fa2d6c45bac4367b10434f92ec822-500x501.png",
+                "sha1hash": "27441c3fc27fa2d6c45bac4367b10434f92ec822",
+                "size": 26088,
+                "uploadId": "kD0EnmdCNKONFzSvlB5iJSvaGZ6HUFP5",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/27441c3fc27fa2d6c45bac4367b10434f92ec822-500x501.png"
+              }
+            }
+          ],
+          "title": "Mental Health Resources"
+        },
+        {
+          "_key": "c90a55040ec8",
+          "_type": "accordionItem",
+          "description": [
+            {
+              "_key": "0763269093e7",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "41ed2aa23ea8",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We support professional development opportunities that increase skills relevant to your position. We offer an annual stipend to use for continuing education courses, programs, conferences, or certification tests."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "images": [
+            {
+              "_key": "0bd062619f24",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-20T16:22:48Z",
+                "_id": "image-0c25b952d65de2718a08b82528b675f7b459bfe3-501x501-png",
+                "_rev": "qY2q5uMGQs0RYq8YiCRy58",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-20T16:22:48Z",
+                "assetId": "0c25b952d65de2718a08b82528b675f7b459bfe3",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1,
+                    "height": 501,
+                    "width": 501
+                  },
+                  "hasAlpha": true,
+                  "isOpaque": false,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#444444",
+                      "foreground": "#fff",
+                      "population": 5,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#424242",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#444444",
+                      "foreground": "#fff",
+                      "population": 5,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c4c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#bcbcbc",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#545454",
+                      "foreground": "#fff",
+                      "population": 0.41,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7f7f7f",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "Careers-Benefits-08.png",
+                "path": "images/61nocsj5/production/0c25b952d65de2718a08b82528b675f7b459bfe3-501x501.png",
+                "sha1hash": "0c25b952d65de2718a08b82528b675f7b459bfe3",
+                "size": 26290,
+                "uploadId": "Zr73uytaBRRvwTE2fyaNkkykDlp6PEqd",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/0c25b952d65de2718a08b82528b675f7b459bfe3-501x501.png"
+              }
+            }
+          ],
+          "title": "Professional Development"
+        },
+        {
+          "_key": "f2289eebbd7d",
+          "_type": "accordionItem",
+          "description": [
+            {
+              "_key": "6fd6e68e33ca",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "7bac909c20bc",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Basic life covered 100% by PAM and the option to purchase additional life for you, your spouse and your child."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "images": [
+            {
+              "_key": "151913532d05",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-20T16:24:12Z",
+                "_id": "image-15dd789ec390def6b13aa5ec941a25c89f8b32fd-2084x2084-png",
+                "_rev": "Rmu8w9WmfRS5MFvcUlyIpu",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-20T16:24:12Z",
+                "assetId": "15dd789ec390def6b13aa5ec941a25c89f8b32fd",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1,
+                    "height": 2084,
+                    "width": 2084
+                  },
+                  "hasAlpha": true,
+                  "isOpaque": false,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#444444",
+                      "foreground": "#fff",
+                      "population": 0.62,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#424242",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#595959",
+                      "foreground": "#fff",
+                      "population": 1.2,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c4c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#bcbcbc",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#595959",
+                      "foreground": "#fff",
+                      "population": 1.2,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7f7f7f",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "Careers-Life-Insurance.png",
+                "path": "images/61nocsj5/production/15dd789ec390def6b13aa5ec941a25c89f8b32fd-2084x2084.png",
+                "sha1hash": "15dd789ec390def6b13aa5ec941a25c89f8b32fd",
+                "size": 107797,
+                "uploadId": "bR1KpWLG4J1vyYwXzlqx836zPTwsjacr",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/15dd789ec390def6b13aa5ec941a25c89f8b32fd-2084x2084.png"
+              }
+            }
+          ],
+          "title": "Life Insurance"
+        },
+        {
+          "_key": "59c6eafa8e63",
+          "_type": "accordionItem",
+          "description": [
+            {
+              "_key": "9f68e7e6563a",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e6ad20975694",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Free membership with One Medical, same day or next day appts, skip a visit to urgent care by messaging with a doctor and have your Rx sent directly to a pharmacy."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "images": [
+            {
+              "_key": "6664dddd47fc",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-20T16:24:34Z",
+                "_id": "image-7b8d23faeb0c073f660a062c89494faca43c8f4c-2084x2084-png",
+                "_rev": "kq2mPM5ASivo7HKWITU9Nx",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-20T16:24:34Z",
+                "assetId": "7b8d23faeb0c073f660a062c89494faca43c8f4c",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1,
+                    "height": 2084,
+                    "width": 2084
+                  },
+                  "hasAlpha": true,
+                  "isOpaque": false,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#444444",
+                      "foreground": "#fff",
+                      "population": 0.24,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#424242",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#555555",
+                      "foreground": "#fff",
+                      "population": 1.25,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4c4c4c",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#bcbcbc",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#555555",
+                      "foreground": "#fff",
+                      "population": 1.25,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7f7f7f",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "Careers-Virtual-Care.png",
+                "path": "images/61nocsj5/production/7b8d23faeb0c073f660a062c89494faca43c8f4c-2084x2084.png",
+                "sha1hash": "7b8d23faeb0c073f660a062c89494faca43c8f4c",
+                "size": 70087,
+                "uploadId": "epLEbYw2YCAbnLOAR7jQ70kTNucqHI2V",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/7b8d23faeb0c073f660a062c89494faca43c8f4c-2084x2084.png"
+              }
+            }
+          ],
+          "title": "Primary &  Virtual Care"
+        }
+      ],
+      "title": "Explore Our Benefits"
+    },
+    {
+      "_key": "34c8d69365e7",
+      "_type": "locationsSlice",
+      "locations": [
+        {
+          "_key": "bfc371a92588",
+          "city": "California",
+          "description": "Located in sunny Costa Mesa, California, PAM HQ features robust facilities for software and hardware engineering, business development, and mission operations.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-04-17T12:51:08Z",
+              "_id": "image-38e8ec43b53ca2afc3c191fc57de02c2fdec9023-614x436-jpg",
+              "_rev": "dQ4XHzphpJxsJnTD2r2w7s",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-04-17T12:51:08Z",
+              "assetId": "38e8ec43b53ca2afc3c191fc57de02c2fdec9023",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "VKJH{#00-=x[In%j4mozjFjs~W-;IVRjofM|M{obxuWB",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.408256880733945,
+                  "height": 436,
+                  "width": 614
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAOABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAUHAv/EACEQAAICAgIBBQAAAAAAAAAAAAECAwQAEQYhEgUHFBUx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAHBEAAgAHAAAAAAAAAAAAAAAAAAECAxETFCEx/9oADAMBAAIRAxEAPwBVU5XTW5IGMtaZW6Y/mU3gHI/sXlkjmEpRBiuf29qXLXyBN4Mw89eAI7zHpHG4uIm3IliSZZV3oDWu8xdS6Vw0LDDZheJWeRUYjeicMjVnkdczMHisOR1ssMMZIUlvZ//Z",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#535a3f",
+                    "foreground": "#fff",
+                    "population": 0.65,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#282f5c",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7b7c7d",
+                    "foreground": "#fff",
+                    "population": 10.37,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#d5cdbe",
+                    "foreground": "#000",
+                    "population": 8.85,
+                    "title": "#000"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#9ca4d4",
+                    "foreground": "#000",
+                    "population": 0.01,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7b7c7d",
+                    "foreground": "#fff",
+                    "population": 10.37,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#4d5bb1",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "image1.jpg",
+              "path": "images/61nocsj5/production/38e8ec43b53ca2afc3c191fc57de02c2fdec9023-614x436.jpg",
+              "sha1hash": "38e8ec43b53ca2afc3c191fc57de02c2fdec9023",
+              "size": 396087,
+              "uploadId": "XT0FCFUJVERRShJcips21TH0uHWlvgAQ",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/38e8ec43b53ca2afc3c191fc57de02c2fdec9023-614x436.jpg"
+            }
+          },
+          "latitude": 33.641132,
+          "longitude": -117.918671,
+          "nation": "United States"
+        },
+        {
+          "_key": "9baf6d3ace71",
+          "city": "Alabama",
+          "description": "PAM's Huntsville office is situated in Cummings Research Park, the second largest research park in the country, serving primarily as an engineering hub for our Rocket Motor Systems business line.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-11-19T17:58:58Z",
+              "_id": "image-7e83f73aceaf133d63eb8cb87949f852b7b58ca2-3071x2045-jpg",
+              "_rev": "04lJrnLiR37Jb1hD891yrG",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-11-19T17:58:58Z",
+              "assetId": "7e83f73aceaf133d63eb8cb87949f852b7b58ca2",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "VOHej?pckCofah~TjER+RkWBQ-wbWBR*oIofxuxBWBS5",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.5017114914425427,
+                  "height": 2045,
+                  "width": 3071
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAANABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABgABAv/EACMQAAICAgIABwEAAAAAAAAAAAIDAREABAUSBhMhIkFRYYL/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwT/xAAbEQACAgMBAAAAAAAAAAAAAAAAAgMRARIxQv/aAAwDAQACEQMRAD8ASg/ZUx6weuwmIuY9K+85f02NhZgxCDn2+cMVN4G5jxC5+4HGgkFd67OGZ7TWZs65PGYN7v5KsyNGlXjokaT1wX7MpQ4lnysGQ/N5YCMWJKQW2a/YvLBoX2P/2Q==",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#4f4232",
+                    "foreground": "#fff",
+                    "population": 1.42,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#614422",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b9d9d3",
+                    "foreground": "#000",
+                    "population": 7.43,
+                    "title": "#000"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b9d9d3",
+                    "foreground": "#000",
+                    "population": 7.43,
+                    "title": "#000"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#ddc69d",
+                    "foreground": "#000",
+                    "population": 5.4,
+                    "title": "#000"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#a47c5c",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bc8444",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "career page workbench.jpg",
+              "path": "images/61nocsj5/production/7e83f73aceaf133d63eb8cb87949f852b7b58ca2-3071x2045.jpg",
+              "sha1hash": "7e83f73aceaf133d63eb8cb87949f852b7b58ca2",
+              "size": 1080962,
+              "uploadId": "eDKNR5tKoKXduP7WjZA6jxonkcmelgkz",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/7e83f73aceaf133d63eb8cb87949f852b7b58ca2-3071x2045.jpg"
+            }
+          },
+          "latitude": 32.3792,
+          "longitude": -86.3077,
+          "nation": "United States"
+        },
+        {
+          "_key": "9ee58cea39b7",
+          "city": "Colorado",
+          "description": "PAM's Colorado offices are at the forefront of developing cutting-edge sensor systems and mission-enabling payloads for superior battlespace awareness. With a focus on Imaging and Battlespace Awareness, we leverage advanced software-defined sensors and high-performance computing to deliver smarter, adaptive, and cost-effective solutions. Our innovations enhance enterprise capabilities for the US and its allies, meeting evolving threats head-on.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-11-19T17:59:35Z",
+              "_id": "image-b1176ae0105bc57a9edc363b6b5bc01497951ee0-5712x4284-jpg",
+              "_rev": "qFb22GbNaBfWG51jc7smuh",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-11-19T17:59:35Z",
+              "assetId": "b1176ae0105bc57a9edc363b6b5bc01497951ee0",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "VbDJ#jZzozfkkDAORia}j]j[s=tSjujZadMwS6bcWAay",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.3333333333333333,
+                  "height": 4284,
+                  "width": 5712
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMGAv/EACQQAAICAQMCBwAAAAAAAAAAAAECAwQABREUITEHEhYiMkGB/8QAFAEBAAAAAAAAAAAAAAAAAAAABP/EABsRAAAHAQAAAAAAAAAAAAAAAAABAgMFESES/9oADAMBAAIRAxEAPwCJe3W5csaRu8KtsJB9/mVNDRojW5EliFYQNyS4zTeH2mxMXltTM3c+XpifS1OKUvyLEi7ghWPQbY9qbeK+9BnYpo64wUdDROTVSWv74m+LAd8MRUkmq10hguWljQbAB8MWU7mpBDiVXih//9k=",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#42261d",
+                    "foreground": "#fff",
+                    "population": 11.13,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#14448c",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#2868ba",
+                    "foreground": "#fff",
+                    "population": 11.15,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bca795",
+                    "foreground": "#000",
+                    "population": 10.59,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#90c5f4",
+                    "foreground": "#000",
+                    "population": 2.12,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#ac8c64",
+                    "foreground": "#fff",
+                    "population": 0.01,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#2868ba",
+                    "foreground": "#fff",
+                    "population": 11.15,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "IMG_0195.jpeg",
+              "path": "images/61nocsj5/production/b1176ae0105bc57a9edc363b6b5bc01497951ee0-5712x4284.jpg",
+              "sha1hash": "b1176ae0105bc57a9edc363b6b5bc01497951ee0",
+              "size": 5133965,
+              "uploadId": "c9qgOvL9WucxGtMl24EzGLo1l6QFG1sH",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/b1176ae0105bc57a9edc363b6b5bc01497951ee0-5712x4284.jpg"
+            }
+          },
+          "latitude": 39.7392,
+          "longitude": -104.9903,
+          "nation": "United States"
+        },
+        {
+          "_key": "3de7ab0cc44b",
+          "city": "Georgia",
+          "description": "PAM's Atlanta office serves as an R&D hub and manufacturing facility dedicated to advancing our UAS systems.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-09-10T20:57:09Z",
+              "_id": "image-55a8e251d79ac6482c600ee132707ab99eeda24a-11648x8736-jpg",
+              "_rev": "FxazjmWOuFVqV9BIhehDIX",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-09-10T20:57:09Z",
+              "assetId": "55a8e251d79ac6482c600ee132707ab99eeda24a",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "VDFZKZx|-0toI90Y9#n1Iqt5RWR%NMacxv9Et7%iadRj",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.3333333333333333,
+                  "height": 8736,
+                  "width": 11648
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAPABQDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAUA/8QAIhAAAgICAQMFAAAAAAAAAAAAAgMBBQAEERIhQQYjMkJR/8QAFgEBAQEAAAAAAAAAAAAAAAAABAUG/8QAHBEAAgICAwAAAAAAAAAAAAAAAQIAIQQUERKR/9oADAMBAAIRAxEAPwAlbUjOrqNMOmNhcsCPPTH7lJdCnZVyEiYT5icr2dYswQrR3JAU6s6wiQz5+2RKT0Y+saDQuHsDn3El8ZjHb7GoHQAsQe5FbqPlJrjke3eM2Gu01Z2b4J7xkJ6eOJzZmHxstmJ7N7KAdRXAn//Z",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3e5b7f",
+                    "foreground": "#fff",
+                    "population": 0.12,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#093c6c",
+                    "foreground": "#fff",
+                    "population": 0.01,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#447baa",
+                    "foreground": "#fff",
+                    "population": 9.46,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#a5bacd",
+                    "foreground": "#000",
+                    "population": 0.92,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#8aacde",
+                    "foreground": "#000",
+                    "population": 0.2,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#5485b3",
+                    "foreground": "#fff",
+                    "population": 3.08,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#447baa",
+                    "foreground": "#fff",
+                    "population": 9.46,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "2025-ATL-Office-2.jpg",
+              "path": "images/61nocsj5/production/55a8e251d79ac6482c600ee132707ab99eeda24a-11648x8736.jpg",
+              "sha1hash": "55a8e251d79ac6482c600ee132707ab99eeda24a",
+              "size": 48783185,
+              "uploadId": "LR8GLOv7CbCUB0LKotTZStDeYtKztTMK",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/55a8e251d79ac6482c600ee132707ab99eeda24a-11648x8736.jpg"
+            }
+          },
+          "latitude": 33.753746,
+          "longitude": -84.38633,
+          "nation": "United States"
+        },
+        {
+          "_key": "49e4ba5b5ebb",
+          "city": "Hawaii",
+          "description": "The Honolulu office is the home of the Edge Data Mesh program and serves as a strategic hub in the Asia-Pacific region. With a strong enterprise presence on Oahu, our teams are agile utility players that also support key initiatives in Air Defense, Maritime, and Menace.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-11-19T18:00:24Z",
+              "_id": "image-318d51fd57af8d2f73d10196ef1ef3836d5c2d18-5712x4284-jpg",
+              "_rev": "04lJrnLiR37Jb1hD89291K",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-11-19T18:00:24Z",
+              "assetId": "318d51fd57af8d2f73d10196ef1ef3836d5c2d18",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "VREfKFRiIUt7-p~pRjM{a|xaM{t7bIWBR*D%%2ozV@Rj",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.3333333333333333,
+                  "height": 4284,
+                  "width": 5712
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAUHCP/EACQQAAEEAgECBwAAAAAAAAAAAAIAAQMFBBESEyEGFSMxQUJR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAGhEAAwADAQAAAAAAAAAAAAAAAAECERIxUf/aAAwDAQACEQMRAD8AVvZRYvjerGeMHMGLbs/xr2VAuI6SeomlPIATkB36e+7dlnvNtoBuMGfC6hlALsZy/Z3TArU8gTkIi56/VlTzJU/Cs0lRQyVWMRZEEZcG2Ju29oUY8wmdm9QkJcDuf//Z",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#37393c",
+                    "foreground": "#fff",
+                    "population": 9.17,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#8f4f30",
+                    "foreground": "#fff",
+                    "population": 0.07,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c0baaf",
+                    "foreground": "#000",
+                    "population": 9.24,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c0baaf",
+                    "foreground": "#000",
+                    "population": 9.24,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#efb5bc",
+                    "foreground": "#000",
+                    "population": 0.11,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b46454",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c04a68",
+                    "foreground": "#fff",
+                    "population": 0.08,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "IMG_0141.jpg",
+              "path": "images/61nocsj5/production/318d51fd57af8d2f73d10196ef1ef3836d5c2d18-5712x4284.jpg",
+              "sha1hash": "318d51fd57af8d2f73d10196ef1ef3836d5c2d18",
+              "size": 2693331,
+              "uploadId": "S1YSuyxxS84rUFZAwtMGBmG5z6W40p12",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/318d51fd57af8d2f73d10196ef1ef3836d5c2d18-5712x4284.jpg"
+            }
+          },
+          "image2": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-11-19T18:00:24Z",
+              "_id": "image-318d51fd57af8d2f73d10196ef1ef3836d5c2d18-5712x4284-jpg",
+              "_rev": "04lJrnLiR37Jb1hD89291K",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-11-19T18:00:24Z",
+              "assetId": "318d51fd57af8d2f73d10196ef1ef3836d5c2d18",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "VREfKFRiIUt7-p~pRjM{a|xaM{t7bIWBR*D%%2ozV@Rj",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.3333333333333333,
+                  "height": 4284,
+                  "width": 5712
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAUHCP/EACQQAAEEAgECBwAAAAAAAAAAAAIAAQMFBBESEyEGFSMxQUJR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAGhEAAwADAQAAAAAAAAAAAAAAAAECERIxUf/aAAwDAQACEQMRAD8AVvZRYvjerGeMHMGLbs/xr2VAuI6SeomlPIATkB36e+7dlnvNtoBuMGfC6hlALsZy/Z3TArU8gTkIi56/VlTzJU/Cs0lRQyVWMRZEEZcG2Ju29oUY8wmdm9QkJcDuf//Z",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#37393c",
+                    "foreground": "#fff",
+                    "population": 9.17,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#8f4f30",
+                    "foreground": "#fff",
+                    "population": 0.07,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c0baaf",
+                    "foreground": "#000",
+                    "population": 9.24,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c0baaf",
+                    "foreground": "#000",
+                    "population": 9.24,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#efb5bc",
+                    "foreground": "#000",
+                    "population": 0.11,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b46454",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c04a68",
+                    "foreground": "#fff",
+                    "population": 0.08,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "IMG_0141.jpg",
+              "path": "images/61nocsj5/production/318d51fd57af8d2f73d10196ef1ef3836d5c2d18-5712x4284.jpg",
+              "sha1hash": "318d51fd57af8d2f73d10196ef1ef3836d5c2d18",
+              "size": 2693331,
+              "uploadId": "S1YSuyxxS84rUFZAwtMGBmG5z6W40p12",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/318d51fd57af8d2f73d10196ef1ef3836d5c2d18-5712x4284.jpg"
+            }
+          },
+          "latitude": 21.3099,
+          "longitude": -157.8581,
+          "nation": "United States"
+        },
+        {
+          "_key": "f743cdca0ae2",
+          "city": "Indiana",
+          "description": "PAM RMS Indiana focuses on the research, development and production of ALITEC, our next generation solid rocket fuel.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-11-19T18:01:28Z",
+              "_id": "image-e4c0d31c5b97bfeee5982d9b5c62f1848aabb4bd-5712x4284-jpg",
+              "_rev": "OOVdaG20VLKOE3xcKwJGTQ",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-11-19T18:01:28Z",
+              "assetId": "e4c0d31c5b97bfeee5982d9b5c62f1848aabb4bd",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "VoFGa]V=b|o}s.O_s+t9kCf5MxbcaJV@WBxuWrV=adj]",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.3333333333333333,
+                  "height": 4284,
+                  "width": 5712
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQGBf/EACEQAAAGAgIDAQAAAAAAAAAAAAECAwQFEQAxBiESInGB/8QAFQEBAQAAAAAAAAAAAAAAAAAABAP/xAAgEQABAgUFAAAAAAAAAAAAAAAAAQMCBEFRUgUREhUW/9oADAMBAAIRAxEAPwB/nTmThl2xGqgGOoAiPr3usV48nPupcpZBNx4CUbDxCgHMMzx5KOyOJI5ljkqhE2qG6yibyipFBdJGUSWU2JTa+ZWLVkRxI6WDpI7t8a3KgsZIAHQGr5hk4bkMrfT9avzDFehbwCdQ7mf/2Q==",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#32464d",
+                    "foreground": "#fff",
+                    "population": 0.86,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#9d1520",
+                    "foreground": "#fff",
+                    "population": 0.22,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#6cb3f7",
+                    "foreground": "#000",
+                    "population": 6.13,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b8bdaf",
+                    "foreground": "#000",
+                    "population": 0.28,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7ac7fa",
+                    "foreground": "#000",
+                    "population": 2.23,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#96865a",
+                    "foreground": "#fff",
+                    "population": 5.67,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#6cb3f7",
+                    "foreground": "#000",
+                    "population": 6.13,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "IMG_0007.jpg",
+              "path": "images/61nocsj5/production/e4c0d31c5b97bfeee5982d9b5c62f1848aabb4bd-5712x4284.jpg",
+              "sha1hash": "e4c0d31c5b97bfeee5982d9b5c62f1848aabb4bd",
+              "size": 3013327,
+              "uploadId": "9Btq3WNpkP9e9SfWeTyNUAZZQOvL9CBz",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/e4c0d31c5b97bfeee5982d9b5c62f1848aabb4bd-5712x4284.jpg"
+            }
+          },
+          "latitude": 39.7691,
+          "longitude": -86.158,
+          "nation": "United States"
+        },
+        {
+          "_key": "13f53470ae31",
+          "city": "London",
+          "description": "The PAM London office is a vibrant hub for innovation and collaboration in enterprise software, featuring a strong engineering presence alongside our UK & EU Business Development team dedicated to transforming enterprise capabilities with cutting-edge solutions. Additionally, we operate the PAM European Test & Training Site in Llanbedr, North Wales, which is specifically designed for the live testing and development of our autonomous technologies, as well as training our customers in representative environments.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-08-25T19:12:28Z",
+              "_id": "image-cce47a25a5102b92e2544cf0080267c4a7a57193-4012x3009-jpg",
+              "_rev": "4eb4uOd2CfZ4dFrTQVEPIo",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-08-25T19:12:28Z",
+              "assetId": "cce47a25a5102b92e2544cf0080267c4a7a57193",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "VPF=dW*0xtxDbb9^$#E3j[ofDOD%xaWraen4i^WAR*oe",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.3333333333333333,
+                  "height": 3009,
+                  "width": 4012
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAPABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAYHCP/EACMQAAEDBAEFAQEAAAAAAAAAAAECAwQABhEhBQcSEyIxQVH/xAAUAQEAAAAAAAAAAAAAAAAAAAAE/8QAHhEAAQMEAwAAAAAAAAAAAAAAAgABAwQFERIhUWH/2gAMAwEAAhEDEQA/AEnp7GhPxfFLYe8iSQVHtqbuG3wjDKm/bCu0NbGvuTVbdtwpjwG1xmkreaPoFDWP0VF8byfK3Tyo86m4kVJ2hkfR/KNOQiO78JEAG5a5yshlutx5TrQaJCVEbpXQEjp/bkh0uqh4Ur7gnZpRWuUPTpL0Evi//9k=",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#52392b",
+                    "foreground": "#fff",
+                    "population": 1.65,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#6b4929",
+                    "foreground": "#fff",
+                    "population": 1.39,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#cd9157",
+                    "foreground": "#000",
+                    "population": 7.26,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#abc1c9",
+                    "foreground": "#000",
+                    "population": 6.4,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#d5ba92",
+                    "foreground": "#000",
+                    "population": 0.86,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#a47850",
+                    "foreground": "#fff",
+                    "population": 5.05,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#cd9157",
+                    "foreground": "#000",
+                    "population": 7.26,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "2025-UK-Office-Selects-1.jpg",
+              "path": "images/61nocsj5/production/cce47a25a5102b92e2544cf0080267c4a7a57193-4012x3009.jpg",
+              "sha1hash": "cce47a25a5102b92e2544cf0080267c4a7a57193",
+              "size": 7604528,
+              "uploadId": "iYggLrASFVoiTmn72pXUEzu7rVqX6Jxs",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/cce47a25a5102b92e2544cf0080267c4a7a57193-4012x3009.jpg"
+            },
+            "caption": [
+              {
+                "_key": "d28b01b439ef",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "1b33519cf662",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Across the pond, you’ll find PAM London and home to our EU business development team."
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ]
+          },
+          "latitude": 51.5702,
+          "longitude": 0.1276,
+          "nation": "United Kingdom"
+        },
+        {
+          "_key": "b67b1cf30ed9",
+          "city": "Massachusetts",
+          "description": "PAM Boston is an ever growing community of software engineers. Outside of the city you can find PAM Lexington, engineers here specialize in PAM Imaging products. A short drive away, you'll find PAM Quincy, where the team is hard at work on our maritime products.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-06-09T21:28:22Z",
+              "_id": "image-e1f58c75977d32ab1b6b6876c344fefafa9cda66-640x959-jpg",
+              "_rev": "OfeDqxQQkARMecYYhApBwr",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-06-09T21:28:22Z",
+              "assetId": "e1f58c75977d32ab1b6b6876c344fefafa9cda66",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "dFJb8F9E_3?a_NM|9GRlDhV[%Mt74nM_IUR*RPNH9FM{",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 0.6673618352450469,
+                  "height": 959,
+                  "width": 640
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAeABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAIDBAUHBv/EACgQAAIBBAEDAwQDAAAAAAAAAAECAwAEBREGEhMxByEiFDJBcVFhgf/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwD/xAAdEQACAAcBAAAAAAAAAAAAAAAAAQIDERITMVEh/9oADAMBAAIRAxEAPwB7IceXFcixFxLL25mDtLI32qAPFdrFFaXUMDlhcxOdRxq3wY/yabyOWxHIOYY7GRbeOIMD1DW1I9xqpNrjsVh8jaS48yiMTMpgkb47A80loqjT0S3tLtiOmeOFQNBFA0B/tFWd3lIe6OiC1AI8eaK1q6GrMZ5dYXnG+bY/JwqO80bsyL+qsOH8rOZycEffa8kBZ3HTpU/r9076gcgN1m9JF09uJkDt7sdiqD0/eLF3DpHEDHKSzAed1G9LYcPPDUsfjvq4XmupJg7OdBfAH4opcPJFihREth0qNCirKbLBjjP/2Q==",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3a5842",
+                    "foreground": "#fff",
+                    "population": 1.48,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#091108",
+                    "foreground": "#fff",
+                    "population": 1.48,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c2bfb0",
+                    "foreground": "#000",
+                    "population": 4.02,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c2bfb0",
+                    "foreground": "#000",
+                    "population": 4.02,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#efd7bb",
+                    "foreground": "#000",
+                    "population": 0.1,
+                    "title": "#000"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#948671",
+                    "foreground": "#fff",
+                    "population": 3.48,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7ec49e",
+                    "foreground": "#000",
+                    "population": 0.01,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "Boston-Lexington.jpg",
+              "path": "images/61nocsj5/production/e1f58c75977d32ab1b6b6876c344fefafa9cda66-640x959.jpg",
+              "sha1hash": "e1f58c75977d32ab1b6b6876c344fefafa9cda66",
+              "size": 255297,
+              "uploadId": "ZopmzUTcpsGvMkby8iuwLz8PACHowoeH",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/e1f58c75977d32ab1b6b6876c344fefafa9cda66-640x959.jpg"
+            },
+            "caption": [
+              {
+                "_key": "240355fdccfc",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "ca6cda915658",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "PAM operates three offices in Massachusetts, with Boston as an expanding community of software engineers and Lexington specializing in PAM Imaging products. A short drive away, you'll find PAM Quincy, where the team is hard at work on our maritime products."
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ]
+          },
+          "latitude": 42.355083,
+          "longitude": -71.06588,
+          "nation": "United States"
+        },
+        {
+          "_key": "f1602ed2facb",
+          "city": "Mississippi",
+          "description": "PAM's Rocket Motor Systems branch in McHenry, Mississippi, a short drive from the Gulf Coast, serves as the heart and soul of Solid Rocket Motor manufacturing at People and Machines. The McHenry facility is a testament to PAM's modern defense ethos focused on scalable solutions, housing a $75MM+ manufacturing facility featuring cutting-edge equipment, innovative processes, and novel chemical formulations.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-08-25T19:16:39Z",
+              "_id": "image-4d8d3247d8f609b5e71f56919f663cf7130872c3-1894x1169-png",
+              "_rev": "4eb4uOd2CfZ4dFrTQVFYrL",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-08-25T19:16:39Z",
+              "assetId": "4d8d3247d8f609b5e71f56919f663cf7130872c3",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "VdBz9DR+NFaxa}?dR*offRfP%OWBs;j]fP-;jbR%axay",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.6201881950384944,
+                  "height": 1169,
+                  "width": 1894
+                },
+                "hasAlpha": true,
+                "isOpaque": true,
+                "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAMCAYAAABiDJ37AAAACXBIWXMAAAsTAAALEwEAmpwYAAADRklEQVR4nCXMWVNTBwBA4Tsj2SAkJJCF5Obem02MoARBTJWKIksCwUDiwqJisAO0IFqxFm0dxlZlYJAiZbAsJWUTaq209anTWqqSbtLfdDrSh2/O2xHuj75gZGyTsS9e8uDhKyamXvPldJqpmTTTs3/waP5PZhb+Ynbxb75e/ofU6hu+WXvD0rfbrHy3zer32zx+ts3axr+sbWwj3Bn+mbsjvzA89iujD14wPvEbk5ObTE9tMvPod+ZmXpKaf8VS6jWri1usr2zx5PEWT9e32HiyxY9P0/z0LM3zjTTPf0gjvD8wS+/1WS5/NMeVG3MMDM5z49YCtz5Z4PbtFENDKT6/k+L+3UVG7y0xNrzE+MgyD0eXmRpbYXp8la8m1pidXGd+ah3hcE2MIzUnqdgR42htE8fq4lRF4lTXJ6iKNFMVbuJEJE5NfYKayClq608Tjp4hEj1LfWMr0dg5Ys0XaE4kEaQCO5Lfjui1I3r+5/LYkTwOFJ8Tz24ZX8CLL+BD9ruxSyJWScQmO7FITiwuJ1bJhU2WsMoKgujLxqkYyBcNOCUTituGzydTUOBn794Ahw6FCIfriTbEqKg4TkGgCI/fj9sn4ZSt5EtWnLIdm2gjx2Z+O8zCoegRZQP79jsJ11XQeraF821JzrVdJNnRTd8H17jaN0D3pS4SsSh1tRXUVZdSXVVI5dEAoVCAov0eRLcNwabosLoycch6DoYkut6LcW/oYz77dJCb1y8z0N9Hz6VOejrbGLzSwbXeBK2njhBvLKMt8Q4nG0oIHfazp8iJ6M1DMDu05Ng1mPO1ePeYaIwG6e9qojsZo6O9gf7uDno7L9KTbOHmhxe42hsn2nCQY5X7qK4KcqDMi8ubh1U0YhENCPpcNXqTmqwcNUaLBrffRGmpTHFQIRQqpDUepet8O8n2M7ScDnP8RAlFQYWSAwrFQYl82YQ+T0uWWUNWrgYhM0eNVq9CrVPtVG/WYLToMNn0SB4bofIiIjXvcqyynMJiDw63aUdpqUR5mYRLMZJt1qAzqtAYMhA02SpUugwy1LtQaXehfjvPVpNp0mKy63EquXh2O3AoFsyObAw2HRbRSHFQpqxMwevLJdeaRaZRQ6ZBzX+Jn8SRQzBn2QAAAABJRU5ErkJggg==",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#41422c",
+                    "foreground": "#fff",
+                    "population": 2.56,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#5e591e",
+                    "foreground": "#fff",
+                    "population": 0.48,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#8388b5",
+                    "foreground": "#fff",
+                    "population": 6.79,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#abaec7",
+                    "foreground": "#000",
+                    "population": 3.56,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#9ca9d4",
+                    "foreground": "#000",
+                    "population": 0.82,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#8388b5",
+                    "foreground": "#fff",
+                    "population": 6.79,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#9c8a4b",
+                    "foreground": "#fff",
+                    "population": 0.17,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "Screenshot 2025-08-25 at 12.15.46 PM.png",
+              "path": "images/61nocsj5/production/4d8d3247d8f609b5e71f56919f663cf7130872c3-1894x1169.png",
+              "sha1hash": "4d8d3247d8f609b5e71f56919f663cf7130872c3",
+              "size": 5068471,
+              "uploadId": "7E4lLd1JzH3llUmRYpWhYxoVD7oQB6FA",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/4d8d3247d8f609b5e71f56919f663cf7130872c3-1894x1169.png"
+            }
+          },
+          "latitude": 32.3547,
+          "longitude": -89.3985,
+          "nation": "United States"
+        },
+        {
+          "_key": "9110dd56667d",
+          "city": "North Carolina",
+          "description": "Located near the Raleigh Research Triangle, PAM's North Carolina office serves as an engineering and manufacturing hub for composite R&D projects.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-04-29T00:24:21Z",
+              "_id": "image-1fa7fddde7f8064464c322de055723cc1caa8407-1152x648-png",
+              "_rev": "4cp9VOp7jTpuZAf5Pu75xo",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-04-29T00:24:21Z",
+              "assetId": "1fa7fddde7f8064464c322de055723cc1caa8407",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.7777777777777777,
+                  "height": 648,
+                  "width": 1152
+                },
+                "hasAlpha": true,
+                "isOpaque": true,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3c3c3c",
+                    "foreground": "#fff",
+                    "population": 0.09,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#424242",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7c7c7c",
+                    "foreground": "#fff",
+                    "population": 0.11,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bcbcbc",
+                    "foreground": "#000",
+                    "population": 0.09,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bcbcbc",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7c7c7c",
+                    "foreground": "#fff",
+                    "population": 0.11,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7f7f7f",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "news-default-image.png",
+              "path": "images/61nocsj5/production/1fa7fddde7f8064464c322de055723cc1caa8407-1152x648.png",
+              "sha1hash": "1fa7fddde7f8064464c322de055723cc1caa8407",
+              "size": 14308,
+              "uploadId": "xEhaBK1LATIAlPUIIac6lmFJKAqEwf5o",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/1fa7fddde7f8064464c322de055723cc1caa8407-1152x648.png"
+            }
+          },
+          "latitude": 35.7596,
+          "longitude": -79.0193,
+          "nation": "United States"
+        },
+        {
+          "_key": "a7c85951c63c",
+          "city": "Ohio",
+          "description": "Columbus, Ohio is home to Arsenal-1, PAM’s hyperscale manufacturing facility, producing tens of thousands of autonomous systems to meet growing enterprise security needs.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-07-14T17:40:48Z",
+              "_id": "image-1d32ce589dfb67c7e4b456c432a6a48a9b83a76c-2844x1600-png",
+              "_rev": "1hfktKNlprxHPS3GUWj4ev",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-07-14T17:40:48Z",
+              "assetId": "1d32ce589dfb67c7e4b456c432a6a48a9b83a76c",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.7775,
+                  "height": 1600,
+                  "width": 2844
+                },
+                "hasAlpha": true,
+                "isOpaque": true,
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#5c3c31",
+                    "foreground": "#fff",
+                    "population": 0.34,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#62442c",
+                    "foreground": "#fff",
+                    "population": 0.04,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#898079",
+                    "foreground": "#fff",
+                    "population": 8.91,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c3bbb9",
+                    "foreground": "#000",
+                    "population": 8.46,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#d5b9a3",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#898079",
+                    "foreground": "#fff",
+                    "population": 8.91,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#af7a4f",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "2025_Arsenal-1-Press-01.png",
+              "path": "images/61nocsj5/production/1d32ce589dfb67c7e4b456c432a6a48a9b83a76c-2844x1600.png",
+              "sha1hash": "1d32ce589dfb67c7e4b456c432a6a48a9b83a76c",
+              "size": 6178535,
+              "uploadId": "96epyKDMS9VwYlCQbeivOADVmfr1reDw",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/1d32ce589dfb67c7e4b456c432a6a48a9b83a76c-2844x1600.png"
+            }
+          },
+          "latitude": 41.4993,
+          "longitude": -81.6944,
+          "nation": "United States"
+        },
+        {
+          "_key": "d3e6282c4002",
+          "city": "Oregon",
+          "description": "PAM's Oregon Test Site is situated on Pendleton Airport property, offering paved runways for fixed-wing operations and open hangars for our Test & Evaluation team to conduct demonstrations and execute tests for customers.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-11-19T19:10:09Z",
+              "_id": "image-cad4d51aec7f19dd16c37fe5c44308178f588e77-2445x1371-png",
+              "_rev": "41bIpnVWjb6Szs4AVCneFj",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-11-19T19:10:09Z",
+              "assetId": "cad4d51aec7f19dd16c37fe5c44308178f588e77",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "MkE.w]s.WCbHWV_4s.WVbHayNfoLa}azf6",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.7833698030634573,
+                  "height": 1371,
+                  "width": 2445
+                },
+                "hasAlpha": true,
+                "isOpaque": true,
+                "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAYAAAB/Ca1DAAAACXBIWXMAAAsTAAALEwEAmpwYAAACrUlEQVR4nFXM708bBRzH8XtqxtbrT6DtwUpbjIlZF2YYlOIDFx+pUzf3HziTbRkUkfhIjSFzRQZ2mYyWXu+u19K76127/rpSAon+Z29zgIk+eOXz/XzzzVc4rHQpy10q6hCtfsJxY4RRdzlujNEbp6j6GFkbcaS4HFZd3lRP2FdO2VXPKajnvKiesX005pe3Lj/92UfQ6y4N70nzBNs8pWuNcS2XUWvE0BrRabo09T51rYeq9KjIfd7KA4qVAa9KfQoH73jx2ubXPZOfdw0EoznAMlwc06VrDnGtAWetHn/bXf6yO4yNDh29jaU5NBWHmmxTPbIpl1ocHFi8fmOw/0eDnVd1Xv6uI3SNFgPTYWi2GRltxqbDmelwbtqcWTYnhkPvuE270cbWHUzdwag5GJpDQ3XQlRZqxUIum5QPTQRXO2SklRiqJQZKmaFawdVkXK3KUFMY1jR6tTodrY6t6jhqna6m06/pvFNrOIpGS1Ywj6oYJRmhsP4tv609Zvv5Y7bXvqOQf8Le5lOKm88o/vCc4tYa+1t5djbzvPx+nZ3NdYpbeQ5+zFPc8voahY1n7G48ZW/jCcK9hdvcW1jgkzt3+HTxIz5bWuSr7F0e5pb4ZnWZh7llvs5l+TKX5fOVZb5YueyPPs7yYDXL/dwy91eWeJC7y6PVRYR0VGI+Nsv70k0+mE3wYWKOW3MpMqk0t69kUvMXbv1HJu3t0ldSZJJJMnMJhJuRKRJTUeamYySjcZKxOKn4DGlplpR0mRdmZpn3XO1TkkQq7vHu4ySjURLTUwjTYoBYIEgsGCIeCl+QIhGkyCRSeJIZL/8nQjzsCRPzhELEQkGiwQBTfhFBfO8agWsThK5fJ3zDd8nnIyKKTIr+S4EAEb/n39lP2C8SCXjpIyz6CPpuIE5M8A99q+HRCg+10gAAAABJRU5ErkJggg==",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#5c3d38",
+                    "foreground": "#fff",
+                    "population": 4.71,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#140c04",
+                    "foreground": "#fff",
+                    "population": 0.15,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c6afa9",
+                    "foreground": "#000",
+                    "population": 7.33,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c6afa9",
+                    "foreground": "#000",
+                    "population": 7.33,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#e8bc90",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#a9806e",
+                    "foreground": "#fff",
+                    "population": 0.2,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#d47f2a",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "Pendleton.png",
+              "path": "images/61nocsj5/production/cad4d51aec7f19dd16c37fe5c44308178f588e77-2445x1371.png",
+              "sha1hash": "cad4d51aec7f19dd16c37fe5c44308178f588e77",
+              "size": 7242732,
+              "uploadId": "CEOPlyMREcgsOTtUIjkMMFPKSmQTtNvd",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/cad4d51aec7f19dd16c37fe5c44308178f588e77-2445x1371.png"
+            }
+          },
+          "latitude": 44.0582,
+          "longitude": -121.3153,
+          "nation": "United States"
+        },
+        {
+          "_key": "e77023813848",
+          "city": "Rhode Island",
+          "description": "PAM's Oregon Test Site is located at Pendleton Airport, featuring paved runways for fixed-wing operations and facilities for our Test & Evaluation team.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-11-19T18:08:47Z",
+              "_id": "image-04f96bef12dd84017b78671877471ae82e9644b3-4032x3024-jpg",
+              "_rev": "04lJrnLiR37Jb1hD893Yu2",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-11-19T18:08:47Z",
+              "assetId": "04f96bef12dd84017b78671877471ae82e9644b3",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "VbE:f1o$kCRPR+yGW?t6aeWCtTRje.ogRkxtRPWAkDRj",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.3333333333333333,
+                  "height": 3024,
+                  "width": 4032
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAPABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABgABA//EACEQAAICAgEEAwAAAAAAAAAAAAECAwQAEQUGITFhBxIy/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgT/xAAcEQACAgIDAAAAAAAAAAAAAAAAAQIEA1ERIUH/2gAMAwEAAhEDEQA/AEkVpYqUwq2leN/IXuThC58gxcXeaSnRllnQfUmRNAHOnG2WjQmIsNec2xZRtOyq7Mf0VymVyT64Jo1kvRH0x1BPznDxXrJEMkhIKDtrR95YYE5A0qqB6GWFWFoTwvZ//9k=",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#223140",
+                    "foreground": "#fff",
+                    "population": 8.06,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#2a395c",
+                    "foreground": "#fff",
+                    "population": 0.01,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#223140",
+                    "foreground": "#fff",
+                    "population": 8.06,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#abbdce",
+                    "foreground": "#000",
+                    "population": 5.29,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#6ea7e4",
+                    "foreground": "#000",
+                    "population": 0.01,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#6d8fb6",
+                    "foreground": "#fff",
+                    "population": 6.29,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#548ccc",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "IMG_0068.jpg",
+              "path": "images/61nocsj5/production/04f96bef12dd84017b78671877471ae82e9644b3-4032x3024.jpg",
+              "sha1hash": "04f96bef12dd84017b78671877471ae82e9644b3",
+              "size": 1463928,
+              "uploadId": "bOsyzQmUIg49RdxnPdobxInpcNmm8ixh",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/04f96bef12dd84017b78671877471ae82e9644b3-4032x3024.jpg"
+            }
+          },
+          "latitude": 41.5801,
+          "longitude": -71.4774,
+          "nation": "United States"
+        },
+        {
+          "_key": "572519b02d93",
+          "city": "Sydney",
+          "description": "Our Sydney office is home to software & hardware engineering, business development and manufacturing teams to support the Australian Defence Force and other customers in the Asia Pacific region.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-06-09T21:27:53Z",
+              "_id": "image-4bfd737da4bcbee3402898d6fbd0f55b73c3b06f-640x985-png",
+              "_rev": "OfeDqxQQkARMecYYhApA4P",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-06-09T21:27:53Z",
+              "assetId": "4bfd737da4bcbee3402898d6fbd0f55b73c3b06f",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "dZHC4Y%gt7%g~qbbt8tSIAM{V[jZIUoeaeaKtQWBRjWA",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 0.649746192893401,
+                  "height": 985,
+                  "width": 640
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAfCAIAAABoLHqZAAAACXBIWXMAABYlAAAWJQFJUiTwAAAHVElEQVR4nDWO+VuSCQKAv38h27bpHGEUxQMFTC01TfJIUye17DAdbzFPFB1DPBHkEr6Pm48bObwKRAg5VfLIMrVyrJyy3OZpqqnZ2dmdn/eZ2Wff39/nfYFZ971Zr8vu81hdTs2EiSsChSJwTC3XycVikMuHRhUGnX3e53+wcs/rNY+bjGr5pEo6JhXKIR4A61RjU+PTjlnLnEM/NQ5KhVKpYFynnNDCOoVIrRCPTxl9Af/Kw9X5BY/tjslqUNj0cjMslPJZQCeFQh2isfigEIZBmZjOYUJ8rkklv6NXTuths14+NWXwzrsDSwtOp81sUBrlArMUUgs44lEGAEmkbB7IYHEYLA6lb4DY1NJBInFoQ2IOU8JjiyCuQiW3Oe2+wIJjzmE0aE0KybRSZobFeoUQ+OHF8/WNjftLS3Nuj0Air6ppqCmv6u/ooHV1DpDJPbe7aUymftxsd89ZZm0ajcogE89oYKtOOT2mBP744z+///v33/71288fPzrcPnInpaeuYayXqu3tgSi3+6i9VDpTZzbbnU6j2cSi07l9VA2XqQU5MMgBPnz+8vHLr59+/ef7T59dC0s91EFmY/PcYJ9jeGBshMHjC0dhrW/5wc7LXZ/LxR3o57Y1GwcomuF+MYsBbO2+efrjm2ev9jdfvp50uDop/XQSeZY1YmXRdWwmXyQFtebA4+3995/WVlalIyMKcuscvdfKY5oUMmD79U8/7L3bfv3u8Ys343ZXJ3WQOUBzajUzMpGKx2aCIEOmsd9ff/LqnS+wImBz4H6qWwLaYdG4Tg28+fnzm/efX7//srP/0eJdoNBGIC5/yTbjGdOMCXhsCPpTXt7c3PvgWX4EgRA8yvVOjbsmTZNGPbD9j1+e7n/afPvL+t6HSc8iZZgl4AtW7zn9Br0BGuVAArpUY1ve2Hj70bO2IZLKlWKJ3zYzPztjvTMNLO/+tPh837+z73m2p3F4O4dYPA64OGN3a7U6LpvJ4/cLYJN3ef7525n7DyGpQiWSzJtNXqPBOjEBPNjdX36+5332yra+I7fOdQwxORzIb3W4dHo9n8/iQ72QTH1vwb6xa/avcsWwEhT6NBqnXHbXaASWd34MbL/0bL2wr++obK4uBpsDSRY8fp/FMqFS8WRymkQ56Vvxb+9NLq5xZEqxSOo0m51j+pmpScD9eMux9sj1aGNxa3vS7aVy+Gwx7A0s+b1uy9SkWKNly9X2wPLa7iv76hpPrR2FlRPWGcud6buWu8DS5pr/4dLi+srq5prFfY8GQjyFxrv60BsIWGxWhcnEV2mm3W7P+sMpj3tELO3lgmyFmiWSjvAFwLOdB0+2VzeerqxuLFpcFpZEJB0zBTa25hYW1AadUCkHYRlsMIBqXfcwu6y2ufB6RWFp9cXi0syLl4En20tbz+6vby0sPfJMOaaZIqFIrZ31eKRKuLG1sf5W3W1K1+Bg/3dV9efO559KSIvFnYnFJWHxZ2KxicDyI6/nvnPGZTFOm1ggv7Xr9jCLqVArBmkDpWWl16+XkJqJXW1Nebl5OHwiFhePj0uIT0g6m5qemXkBmHXe1Rr1PIlsgMmrbyGX3LjZ3kESCEGhRDTCZg0O9A33U7pITQX5+Sln01LT0gnnMzKysrNzcvPy8gEFLILAURaHN8yBOm73FV8puXq1pL2dRKPTWVwug07r6SbX1VTl5eUTCBnn0gmpqWlJycnxCQl4PB5gM2ks+gBjqJ8xTPu+szM3NyclKSk7K6uoqLisvKyyouxycWFmZkZySkpC4um4uFOxsbHR0dFoNBqFQgG9fVRqT3dfN3mo5/uWhvoMAuF04unUv/6ys7Nzc7JTUpJxeDwWi42JiYmOxkRGRqLR6LCwsNDQUIBEJpNIbZ2klm5SS1V5WVbmheycvOIr167duFl6s/zylZKUlBRMTAwGg4mKioqMjAwPDw8LCwsJCUEikUBdwy0ikdhYX1tXUfZtfkFGZs6lopLyipo6YmNzW3st8da5dEJUVFRERMT/g6hvQkKCEYiTX38NFF25+ifFhRcyCGdOJ6WmEvILiq7dKK+srm8hkRuaWtPOpYeHh6NQqNDQ0P8FEUgkAoFAIhBALBaXEH8qHo9Fh4WhQsNwuDgCIbPgUvHN8orWtnZiQ3Ny8tm/nG+QSGRISAgKFRqJRmMx0ThMNHD48N9PHD8SfOLo8WPHTp44GR4WHh9/OudiXmVVRUcHqa6OmJh4BolAokJRmOhoPA6Hi43BxWDwMZjoCDRw+PCRo0ePnDh+DBEcjEKhsLHY9HRCaekNEqmJ3NFWU12TlpoWHxd3/lzatxdzs84TYqKiEMHBJ44fP/LVV0B4eERERBQWi01KOpOVlXm5qLDyu7LmW/Wklsb21uaOttaG2uqG6orm2ipiZdml3AtoFOrQoUMHDx4MCgoCTp1KOHs2tfDSpdrqKlJrU3tLI7Gmsuza1dKrV8gtt0RchlLAEbFpNAq5vaHmemEBJjLi0KG/BQUFHThw4L/qralkakQdJgAAAABJRU5ErkJggg==",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3c5c5e",
+                    "foreground": "#fff",
+                    "population": 0.01,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#17140b",
+                    "foreground": "#fff",
+                    "population": 0.22,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#cab4b1",
+                    "foreground": "#000",
+                    "population": 5.08,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#cab4b1",
+                    "foreground": "#000",
+                    "population": 5.08,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#e29e97",
+                    "foreground": "#000",
+                    "population": 0.44,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#6c9484",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#ac9652",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "Sydney.png",
+              "path": "images/61nocsj5/production/4bfd737da4bcbee3402898d6fbd0f55b73c3b06f-640x985.png",
+              "sha1hash": "4bfd737da4bcbee3402898d6fbd0f55b73c3b06f",
+              "size": 1272543,
+              "uploadId": "lbN1wVmQvmTqZ7RTnBf57Ich9ofnxJF3",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/4bfd737da4bcbee3402898d6fbd0f55b73c3b06f-640x985.png"
+            },
+            "caption": [
+              {
+                "_key": "ac47c8942a42",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "682e2d7567ac",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "The Sydney office hosts software and hardware engineering, business development, and manufacturing teams supporting the Australian Defence Force and other customers in APAC. Meanwhile, our Melbourne office focuses on R&D projects for new and existing programs."
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ]
+          },
+          "latitude": -33.865143,
+          "longitude": 151.2099,
+          "nation": "Australia"
+        },
+        {
+          "_key": "58f69df54e2f",
+          "city": "Virginia",
+          "description": "PAM’s Reston, Virginia office is a key hub for supporting enterprise security and defense partners, strategically located near government agencies and contractors for rapid development and deployment of innovative solutions. ",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-11-19T18:16:38Z",
+              "_id": "image-31d2f94286fb7e23bbf62f0c960d642dc3fd60b3-5712x4284-jpg",
+              "_rev": "04lJrnLiR37Jb1hD894joo",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-11-19T18:16:38Z",
+              "assetId": "31d2f94286fb7e23bbf62f0c960d642dc3fd60b3",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "VXGIcaofngjEo}?^j]ROV?tR%MofM_Rjt8ShkCV@fkWW",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.3333333333333333,
+                  "height": 4284,
+                  "width": 5712
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAPABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAcDBAUG/8QAIRAAAgIBAwUBAAAAAAAAAAAAAQIDBAAREiEFBiJBYRT/xAAWAQEBAQAAAAAAAAAAAAAAAAADAAL/xAAbEQACAgMBAAAAAAAAAAAAAAAAAQISAwQRFP/aAAwDAQACEQMRAD8A27nWo+jW6t11Lww7ncA8kAZDd76qdz3YHoxSJWjA4caHU+84GWvXaNVimsKpB3K53Ak/Mr1K/wCWV3juyeShSFQDgYay8jVDPWlbrQ2BNAB5SLr9wxSWqaTTF1t3ACPcmGYui80z/9k=",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#584b33",
+                    "foreground": "#fff",
+                    "population": 2.04,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#642e2f",
+                    "foreground": "#fff",
+                    "population": 2.6,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bddaeb",
+                    "foreground": "#000",
+                    "population": 4.23,
+                    "title": "#000"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#a2b8ca",
+                    "foreground": "#000",
+                    "population": 0.87,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bddaeb",
+                    "foreground": "#000",
+                    "population": 4.23,
+                    "title": "#000"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#645c9c",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b24e5b",
+                    "foreground": "#fff",
+                    "population": 0.12,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "IMG_5419.jpg",
+              "path": "images/61nocsj5/production/31d2f94286fb7e23bbf62f0c960d642dc3fd60b3-5712x4284.jpg",
+              "sha1hash": "31d2f94286fb7e23bbf62f0c960d642dc3fd60b3",
+              "size": 6710191,
+              "uploadId": "d5CIxY1kDOk09f9m7KUk2kTEyrzlkVHa",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/31d2f94286fb7e23bbf62f0c960d642dc3fd60b3-5712x4284.jpg"
+            }
+          },
+          "latitude": 37.4316,
+          "longitude": -78.6569,
+          "nation": "United States"
+        },
+        {
+          "_key": "04dcbac812d3",
+          "city": "Washington",
+          "description": "With panoramic views of the Puget Sound and downtown, the Seattle office exemplifies the beauty of the PNW with a mix of nature and city life. Located in the heart of the city with many parking and public transit options nearby, the Seattle office is home to multiple teams across Software Engineering, Business Systems/IT and Talent Acquisition. Our Bellevue office thirty minutes away plays a crucial role in supporting project development and collaboration across teams, further enhancing our presence in the region.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-06-09T21:28:50Z",
+              "_id": "image-1ba4142cf9ac0f0f183695f6a67a80b1359e0cc3-640x637-png",
+              "_rev": "T0U3Nwz4AsE7r2IN40ein3",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-06-09T21:28:50Z",
+              "assetId": "1ba4142cf9ac0f0f183695f6a67a80b1359e0cc3",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "e6Lg@M?G~p?aD$Poad9Z9a%28^~q^+-pRl00IB-;xuV[BEs:xuNHM{",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.0047095761381475,
+                  "height": 637,
+                  "width": 640
+                },
+                "hasAlpha": true,
+                "isOpaque": false,
+                "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAAsTAAALEwEAmpwYAAAE20lEQVR4nE3UWXPb1hmAYf68JtOxnU6v0lwkTdK06aQeKfYkdW1HTmMn8SZHqyOLFCVS3EkAxEICJACSIEhwEzdRpqWoSX4I8HaEdjq9eC/Pc77zXZyIYVWCul0JdEsJSko+SAvHQVZMB8lSKjgqZILDfCb4dnMz+GDli+Ddz1aCu08fB7H0QZAsHAWxdDR4ldwLtg92gt34bnCQOQgiLaeG2zFptmvopoKsi5TUImkhxWH2iP3jKC9e7XLv8RM+/+Z7Hu38yH72mMN8glg6RjxzQCKfICOkyEsZIgPPZtBv0umaNB2Dmq2hGhKSWqAgZUjm4sRTUWLJGFuxKOvRI15m8hwUC8QLKTJiFrkiUNaKlOQrsGvS9yzcTp1mS8eyVHRdoFotoVcFtEoJRc2HlaQs8WyaWL7AkSBxUMiHYEUXUbQCRSlNxKpLtBoajYaGacpY9TJmTQprmApOS6fj1nGdGpalhAdlTcCwa1RtE9WQqVZKqEoeWc4TkeU0RrWIUSmiyVkqaj6EOm2DftdmMnKZT3qcDNp02zWaloLbqjIde5wtJgwHLg1TxdTLWIZMRJSz6LqIURUQxRRSOYvTrjMddzmd9Dg/G3O5nLG4Qr0GA9cKO+k1GQ/a9DtNuu0G/a6D17aJlCoylmPTdJvopo7VMpmeTvjp4jUXr+dcLuf8enHGxdmExbjH6bjHpO/iOSauY9Fut/B6PYajEV7XIaLYFp1BH280ojcasThb8K+ff+bi8pLlcsnybB42nY0ZnQyZTE7wel1M26TV7TKcnTJ5veRkforbcYjUOy79kxO8wZB2t8t0OmE6neN4A3rDEYPREM20SJTEsGRJ4secyE5eQmq4ePMl3emCptcPL4kUFBnDMqlZFjmxSLEsUJRk9o+SFIQSRt3g5WGSe0/W+Xp9k7Vnm3y5vstXewliZQPBckkIGvvHWXKFPJG//3ONr7//jhc7Wzx68YTvNp7zeOMHbt25wz/W7rO1s8Ve9BXxVIKsWKIglylqGmLdRO/0MLwBRd0kKUjkZYnIJ599yu/fe5c/fPgBN7+8xZON57zY2uD2nS9474/v8/6fPmLjh6e0TJmRZzMetJifdJhPPGazIePZiP64T7vfwXabRLa31/nr3/7CR3/+kEffPiCXTaCpIvH4Hh9/+gm//d0NHn5zH11KYyk56kqOpl6iayv0nSqDtk7P0ek0KziWSmTg1hFyhxzHX6IIx7TqMl67hlbOcXP1Jm+/c4O1tbuU0gdk4ru82n7K/vYzEtEtcok95MIhppbHrhQw1RyRX5ZjLuY9zk5c5oMWk16D2dDBrEqs3FrhN9ev8eDBParlLFUxRTr+MgQ3nz3k8aP7bD5/iJCNYV2BWo7Ir2+mXPXLcsJPiyHn8z7np0OadZXV26v/A61KiY6lYl99GuUMYjbO0f4G0d1nCJko1n+njFwuhlyejbhcjELwYj7gfD6gUVP4/PYqb924xtqDu5hXoK3h1Mu0amWauoip5qlKKQw5E2Ih+GbqhU/+T/1wwjez/v+B10OwphVxLZWmIdEwRBq6iF0thvurq7mwcIfLScd/M+n65zPPP5/1/PN5zz+f9f1GTfVXb634b12/5q+t3fENteA7puw3dDHM1gXfrhT9upL1DTnj63LarykZ/98Lt8u6Y0O/NAAAAABJRU5ErkJggg==",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#333b3b",
+                    "foreground": "#fff",
+                    "population": 7.51,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#10242b",
+                    "foreground": "#fff",
+                    "population": 0.57,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c4bcb2",
+                    "foreground": "#000",
+                    "population": 7.81,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c4bcb2",
+                    "foreground": "#000",
+                    "population": 7.81,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#d6bca9",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#457f83",
+                    "foreground": "#fff",
+                    "population": 0.41,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#258caf",
+                    "foreground": "#fff",
+                    "population": 0.13,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "Seattle.png",
+              "path": "images/61nocsj5/production/1ba4142cf9ac0f0f183695f6a67a80b1359e0cc3-640x637.png",
+              "sha1hash": "1ba4142cf9ac0f0f183695f6a67a80b1359e0cc3",
+              "size": 859679,
+              "uploadId": "f5wE45HI5CGW9tCrKOR1qIdL69RPsxfk",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/1ba4142cf9ac0f0f183695f6a67a80b1359e0cc3-640x637.png"
+            }
+          },
+          "latitude": 47.7511,
+          "longitude": -120.7401,
+          "nation": "United States"
+        },
+        {
+          "_key": "0db3e1ef0136",
+          "city": "Washington DC",
+          "description": "Our DC office is strategically located near the Hill, the National Mall, and the Pentagon, housing our business development and government relations teams.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-06-09T21:28:39Z",
+              "_id": "image-dda12623b122fe02bd1fc83d737ed27e99fe1b27-640x427-jpg",
+              "_rev": "OfeDqxQQkARMecYYhApCSj",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-06-09T21:28:39Z",
+              "assetId": "dda12623b122fe02bd1fc83d737ed27e99fe1b27",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "VLKdo98wZ~-;RO*0b_D%WBo~?bxtIURP%2Ri%MwHoebE",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.4988290398126465,
+                  "height": 427,
+                  "width": 640
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAUGAgf/xAAiEAACAgEDBAMAAAAAAAAAAAABAgMEAAUGERITITEWImH/xAAWAQEBAQAAAAAAAAAAAAAAAAADBAX/xAAeEQACAQMFAAAAAAAAAAAAAAAAAQMCBCEREyIxQf/aAAwDAQACEQMRAD8AYVN2x1I4LkVeRvQUgHgg+ycutB3B8kryV0ZawA+xfx1fgzn0iyapJBG8nZhAKlI1A5GVG3ts0601cRtKQXHPLe8zoLncwyqaBx9DjS6Kdh1nmaR1cryPAwzWobSjNt2hv2okY89CnwMMfksOkLSl+n//2Q==",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#4d4535",
+                    "foreground": "#fff",
+                    "population": 2.51,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#674629",
+                    "foreground": "#fff",
+                    "population": 1.43,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b78d5a",
+                    "foreground": "#fff",
+                    "population": 7.57,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b0c4d4",
+                    "foreground": "#000",
+                    "population": 0.06,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#e9bb80",
+                    "foreground": "#000",
+                    "population": 1.99,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#b78d5a",
+                    "foreground": "#fff",
+                    "population": 7.57,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#dabc40",
+                    "foreground": "#000",
+                    "population": 0.01,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "DC.jpg",
+              "path": "images/61nocsj5/production/dda12623b122fe02bd1fc83d737ed27e99fe1b27-640x427.jpg",
+              "sha1hash": "dda12623b122fe02bd1fc83d737ed27e99fe1b27",
+              "size": 91396,
+              "uploadId": "efpEOINch5L1Rta80ONVagKeYCNVWEGB",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/dda12623b122fe02bd1fc83d737ed27e99fe1b27-640x427.jpg"
+            },
+            "caption": [
+              {
+                "_key": "3ab9648fbff8",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "b65a8d4a6000",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "With close proximity to the Hill, the National Mall and the Pentagon, our DC office is the home of our business development and government relations teams."
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ]
+          },
+          "latitude": 38.889805,
+          "longitude": -77.009056,
+          "nation": "United States"
+        },
+        {
+          "_key": "461e19c28d5d",
+          "city": "Helsinki",
+          "description": "The Finland office, located 30 min from downtown Helsinki, features a 26,000 ft² ISO5 clean room dedicated to state-of-the-art optics and silicon fabrication. Equipped for both rapid prototyping and full-scale production, this facility leverages high-performance, scalable process technology to drive breakthrough R&D.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-11-19T18:18:34Z",
+              "_id": "image-b0a22c921c05973a8ab2cf1e6a5d32691d22ce75-2400x1800-jpg",
+              "_rev": "04lJrnLiR37Jb1hD8950sg",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-11-19T18:18:34Z",
+              "assetId": "b0a22c921c05973a8ab2cf1e6a5d32691d22ce75",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "VPF$FK%Ck5x]Rl02E9WbRiob~oxTV=t7WEICRVo$jca$",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.3333333333333333,
+                  "height": 1800,
+                  "width": 2400
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMHBQb/xAAjEAABBAIBBAMBAAAAAAAAAAABAgMEEQASBQcTIZEGFTFR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMEBf/EACARAAEDAwUBAAAAAAAAAAAAAAEAAgMEEiERIkFSYYH/2gAMAwEAAhEDEQA/AOEbbjqhGSxq4QvXUeCcfF5Z9gLV9WEi63JusrPI9NobsVjsLLUhQA1TVX/TiY/TKSxDdU6428541QFUPeZdDXx1zS6DIGNePicYgwbipnGmSZrfedLTSiSNVftYZp8/8fbi8gptbLW2oJClE16wyu71HYOq/9k=",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#523a2b",
+                    "foreground": "#fff",
+                    "population": 2.13,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#524113",
+                    "foreground": "#fff",
+                    "population": 1.66,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#e9df0a",
+                    "foreground": "#000",
+                    "population": 6.94,
+                    "title": "#000"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#d5c6ab",
+                    "foreground": "#000",
+                    "population": 0.9,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#f8f0d9",
+                    "foreground": "#000",
+                    "population": 0.45,
+                    "title": "#000"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#9d8860",
+                    "foreground": "#fff",
+                    "population": 5.22,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#e9df0a",
+                    "foreground": "#000",
+                    "population": 6.94,
+                    "title": "#000"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "img_0127.jpg",
+              "path": "images/61nocsj5/production/b0a22c921c05973a8ab2cf1e6a5d32691d22ce75-2400x1800.jpg",
+              "sha1hash": "b0a22c921c05973a8ab2cf1e6a5d32691d22ce75",
+              "size": 1013046,
+              "uploadId": "qqN2giKdNQ0LX864XRX3xP6gieaO1RTI",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/b0a22c921c05973a8ab2cf1e6a5d32691d22ce75-2400x1800.jpg"
+            }
+          },
+          "latitude": 60.1699,
+          "longitude": 24.9384,
+          "nation": "Finland"
+        },
+        {
+          "_key": "2d67784bfb42",
+          "city": "Dublin",
+          "description": "The PAM office in Dublin is centrally located, offering easy access to the city's amenities and rich cultural heritage, fostering collaboration and innovation. Originally serving as the homebase for Klas (now Voyager), PAM Dublin is working on the world’s most powerful edge technology. The bustling neighborhood complements the friendly, dynamic work atmosphere, making it a great place to engage with colleagues and the local community.",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-04-10T07:33:59Z",
+              "_id": "image-964d6fa518b6de6c0b276466027140789ad99afe-1600x900-png",
+              "_rev": "2GbXU3d9UpQIgfps1UCW1T",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-04-10T07:33:59Z",
+              "assetId": "964d6fa518b6de6c0b276466027140789ad99afe",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "M46a-cRj00xuD%ofayWBj[fQ00t7~qM{%M",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.7777777777777777,
+                  "height": 900,
+                  "width": 1600
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA80lEQVR4nMWRy4qEMBBFTVAMMa/2BxS3wbiahpjEGdCN+gHTO4Woa/9/NUwLDc6jVwNzFlW3oO6ibgXB/wMAgBAe4jnBFyCEGGPGWBzHCCFKKWOMcy6EYIwRQjjnl8vlWDj5AQAIoaIolFJZlkkpnXOvn7x1XWetvV5f2rYdx9E5l+c5QujkF0Jorfu+11oPw+C9X5bFe7+u6zRNt9v7tm37vs/zrOtaCHEyU0qVUsaYsiyrqtJaG2OstU3T1HV9jE3TWGullJzzkzkMQ8ZYmqaUUoxxkiSEkOPye6fkziGiKPoh7e9RQwgf9Vngv/3vUf+YDzQjJcKrqiL2AAAAAElFTkSuQmCC",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3c3c3c",
+                    "foreground": "#fff",
+                    "population": 0.11,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#424242",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3c3c3c",
+                    "foreground": "#fff",
+                    "population": 0.11,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bcbcbc",
+                    "foreground": "#000",
+                    "population": 0.04,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bcbcbc",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7c7c7c",
+                    "foreground": "#fff",
+                    "population": 0.09,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7f7f7f",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "964d6fa518b6de6c0b276466027140789ad99afe-1600x900.png",
+              "path": "images/61nocsj5/production/964d6fa518b6de6c0b276466027140789ad99afe-1600x900.png",
+              "sha1hash": "964d6fa518b6de6c0b276466027140789ad99afe",
+              "size": 17072,
+              "uploadId": "pj4Jd2vMws3l0tQOABk5mflwVW9oNgS1",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/964d6fa518b6de6c0b276466027140789ad99afe-1600x900.png"
+            }
+          },
+          "latitude": 53.3498,
+          "longitude": 6.2603,
+          "nation": "Ireland"
+        },
+        {
+          "_key": "e7fa09559353",
+          "city": "Seoul",
+          "description": "Established in April 2025, PAM's Korea office is located near Cheonggyecheon stream in downtown Seoul, focusing on business development and partnerships with Korean defense stakeholders. This office focuses on building strong business relationships and exploring new opportunities. We’re committed to driving innovation and ensuring security as we work together with our Korean defense partners to shape the future. ",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-11-19T18:21:49Z",
+              "_id": "image-af01933566c706b696559943cec4cb2f44049600-472x493-jpg",
+              "_rev": "04lJrnLiR37Jb1hD895TPW",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-11-19T18:21:49Z",
+              "assetId": "af01933566c706b696559943cec4cb2f44049600",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "eXAnl^x]yFtRo#yGt7t8ofkCaJadROWBWAbcf,WAa~f6WGj]t7aeay",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 0.9574036511156186,
+                  "height": 493,
+                  "width": 472
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAVABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAUGBwME/8QAJRAAAQQCAQQBBQAAAAAAAAAAAQACAwQFERIGIjFBEwcUIVFh/8QAFgEBAQEAAAAAAAAAAAAAAAAABQMC/8QAHhEAAgICAgMAAAAAAAAAAAAAAAECEQMEEjEyQZH/2gAMAwEAAhEDEQA/AJHreycfjeR7XF2gqtDZgmqskbI0y7HIfxdvqBmYcrm2Y2tL874Qdhg3+faz7DQ3amek++ZK2CRxa0n1+ktPKl4sMjDl2jUGVdtB15RV6fr+pininLUle+IcS7XlFR7+FOrfwmtfI/RR6QkrxtMczxKWhxkB7tleivlbT3OEsnycHa272iICEnSFmiLzdyZ147c09o8hERVtmaP/2Q==",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#334a60",
+                    "foreground": "#fff",
+                    "population": 2.13,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#1b3d66",
+                    "foreground": "#fff",
+                    "population": 0.51,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#517caf",
+                    "foreground": "#fff",
+                    "population": 7.86,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#9da9c7",
+                    "foreground": "#000",
+                    "population": 0.03,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#79a6f1",
+                    "foreground": "#000",
+                    "population": 0.04,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#667f8f",
+                    "foreground": "#fff",
+                    "population": 3.22,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#517caf",
+                    "foreground": "#fff",
+                    "population": 7.86,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "Mirae Asset Center 1 .jpeg",
+              "path": "images/61nocsj5/production/af01933566c706b696559943cec4cb2f44049600-472x493.jpg",
+              "sha1hash": "af01933566c706b696559943cec4cb2f44049600",
+              "size": 73360,
+              "uploadId": "hDVtq0ko1nHaNWwNpYFgO14zxjJ2JTJF",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/af01933566c706b696559943cec4cb2f44049600-472x493.jpg"
+            }
+          },
+          "latitude": 37.5691,
+          "longitude": 126.9787,
+          "nation": "South Korea"
+        },
+        {
+          "_key": "da76b535284f",
+          "city": "Taipei",
+          "description": "PAM established a presence in Taiwan in February 2025, focusing on delivering key capabilities to the Ministry of National Defense while building local supply chain operations to enhance operational capabilities and support the missiong of safeguarding national secruity. ",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-11-19T18:23:25Z",
+              "_id": "image-2a5ea32730255d495b8a24969fe989dbd8b7bdf9-1305x484-jpg",
+              "_rev": "qFb22GbNaBfWG51jc7zBnf",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-11-19T18:23:25Z",
+              "assetId": "2a5ea32730255d495b8a24969fe989dbd8b7bdf9",
+              "extension": "jpg",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "DwC*qeacMwkCadlVs.nhayay",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 2.696280991735537,
+                  "height": 484,
+                  "width": 1305
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAHABQDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAb/xAAiEAABAwMDBQAAAAAAAAAAAAABAAIEAwUSBgcTESEiQVH/xAAWAQEBAQAAAAAAAAAAAAAAAAAEAgP/xAAeEQABBAEFAAAAAAAAAAAAAAACAAEDBFIFERQVIf/aAAwDAQACEQMRAD8AndMbk26RVFKVEqudiBk7uCfqtRqG1yI5dTtrMSOoJJREgLkw+MSEen15N3IGdSUq9Red3Hb6Zb68iiItOZNko6yrgy//2Q==",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#543930",
+                    "foreground": "#fff",
+                    "population": 0.03,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#0484ba",
+                    "foreground": "#fff",
+                    "population": 0.69,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bed3e2",
+                    "foreground": "#000",
+                    "population": 8.56,
+                    "title": "#000"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bed3e2",
+                    "foreground": "#000",
+                    "population": 8.56,
+                    "title": "#000"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#78c4e9",
+                    "foreground": "#000",
+                    "population": 7.82,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#5498b5",
+                    "foreground": "#fff",
+                    "population": 4.37,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#05ace3",
+                    "foreground": "#fff",
+                    "population": 7.89,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/jpeg",
+              "originalFilename": "taiwan.jpg",
+              "path": "images/61nocsj5/production/2a5ea32730255d495b8a24969fe989dbd8b7bdf9-1305x484.jpg",
+              "sha1hash": "2a5ea32730255d495b8a24969fe989dbd8b7bdf9",
+              "size": 230785,
+              "uploadId": "ARXklyjwEvdTITdXzweM3Mgg5zwdbqBU",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/2a5ea32730255d495b8a24969fe989dbd8b7bdf9-1305x484.jpg"
+            }
+          },
+          "latitude": 23.6978,
+          "longitude": 120.9605,
+          "nation": "Taiwan"
+        },
+        {
+          "_key": "f0b2d02c277e",
+          "city": "Tokyo",
+          "description": "PAM Japan maintains a dedicated, locally incorporated footprint in the heart of Tokyo, serving as the primary interface with the Japan Ministry of Defense (JMOD), the Ministry of Economy, Trade and Industry (METI), and other key stakeholders. The office fosters strategic partnerships with traditional defense OEMs and commercial manufacturers to drive market entry and growth across PAM’s portfolio. ",
+          "image1": {
+            "_type": "imageWithMeta",
+            "asset": {
+              "_createdAt": "2025-04-10T07:33:59Z",
+              "_id": "image-964d6fa518b6de6c0b276466027140789ad99afe-1600x900-png",
+              "_rev": "2GbXU3d9UpQIgfps1UCW1T",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-04-10T07:33:59Z",
+              "assetId": "964d6fa518b6de6c0b276466027140789ad99afe",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "M46a-cRj00xuD%ofayWBj[fQ00t7~qM{%M",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.7777777777777777,
+                  "height": 900,
+                  "width": 1600
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA80lEQVR4nMWRy4qEMBBFTVAMMa/2BxS3wbiahpjEGdCN+gHTO4Woa/9/NUwLDc6jVwNzFlW3oO6ibgXB/wMAgBAe4jnBFyCEGGPGWBzHCCFKKWOMcy6EYIwRQjjnl8vlWDj5AQAIoaIolFJZlkkpnXOvn7x1XWetvV5f2rYdx9E5l+c5QujkF0Jorfu+11oPw+C9X5bFe7+u6zRNt9v7tm37vs/zrOtaCHEyU0qVUsaYsiyrqtJaG2OstU3T1HV9jE3TWGullJzzkzkMQ8ZYmqaUUoxxkiSEkOPye6fkziGiKPoh7e9RQwgf9Vngv/3vUf+YDzQjJcKrqiL2AAAAAElFTkSuQmCC",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3c3c3c",
+                    "foreground": "#fff",
+                    "population": 0.11,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#424242",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#3c3c3c",
+                    "foreground": "#fff",
+                    "population": 0.11,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bcbcbc",
+                    "foreground": "#000",
+                    "population": 0.04,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#bcbcbc",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7c7c7c",
+                    "foreground": "#fff",
+                    "population": 0.09,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#7f7f7f",
+                    "foreground": "#fff",
+                    "population": 0,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "964d6fa518b6de6c0b276466027140789ad99afe-1600x900.png",
+              "path": "images/61nocsj5/production/964d6fa518b6de6c0b276466027140789ad99afe-1600x900.png",
+              "sha1hash": "964d6fa518b6de6c0b276466027140789ad99afe",
+              "size": 17072,
+              "uploadId": "pj4Jd2vMws3l0tQOABk5mflwVW9oNgS1",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/964d6fa518b6de6c0b276466027140789ad99afe-1600x900.png"
+            }
+          },
+          "latitude": 35.6764,
+          "longitude": 139.65,
+          "nation": "Japan"
+        }
+      ],
+      "title": "PAM Around the World"
+    },
+    {
+      "_key": "628eba234c09",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "xl"
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "careers"
+  },
+  "title": "Careers",
+  "path": "careers"
+}

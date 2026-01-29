@@ -1,0 +1,1866 @@
+{
+  "_createdAt": "2025-04-10T23:44:40Z",
+  "_id": "95fb8e9e-b85a-4f2e-8505-eace3df317d4",
+  "_rev": "NvEAI9nVG1WJqAXXanJ8Ri",
+  "_system": {
+    "base": {
+      "id": "95fb8e9e-b85a-4f2e-8505-eace3df317d4",
+      "rev": "wTrZEr9nhydhC1JehysbL8"
+    }
+  },
+  "_type": "page",
+  "_updatedAt": "2025-12-11T21:05:43Z",
+  "category": "company",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "661c1b40278f",
+      "_type": "navColorSlice",
+      "navColorMode": "dark"
+    },
+    {
+      "_key": "d31e0d258311",
+      "_type": "careerHero",
+      "colorPair": {
+        "_createdAt": "2025-03-31T17:18:44Z",
+        "_id": "aecb56d0-db91-425b-ad64-cac206407e72",
+        "_rev": "V7qxc5zOMp6OUcrQGBFTvn",
+        "_system": {
+          "base": {
+            "id": "aecb56d0-db91-425b-ad64-cac206407e72",
+            "rev": "FxazjmWOuFVqV9BIhVZFEL"
+          }
+        },
+        "_type": "colorPair",
+        "_updatedAt": "2025-09-09T22:51:48Z",
+        "background": {
+          "_createdAt": "2025-03-28T19:56:03Z",
+          "_id": "88cee65f-1aea-4957-b631-663ee79c7d27",
+          "_rev": "dKXh8GgHayCRnpNDz37gy4",
+          "_system": {
+            "base": {
+              "id": "88cee65f-1aea-4957-b631-663ee79c7d27",
+              "rev": "x8r7rwnZNJLuzU8uziaUD1"
+            }
+          },
+          "_type": "color",
+          "_updatedAt": "2025-11-20T22:47:52Z",
+          "contrastColor": "#010101",
+          "hex": "#BDAD96",
+          "name": "Tan"
+        },
+        "foreground": {
+          "_createdAt": "2025-03-28T19:47:50Z",
+          "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+          "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+          "_system": {
+            "base": {
+              "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+              "rev": "g3LktQjILKhofqwxYxP0ke"
+            }
+          },
+          "_type": "color",
+          "_updatedAt": "2025-10-30T20:54:28Z",
+          "contrastColor": "#FFFFFF",
+          "hex": "#010101",
+          "name": "Black"
+        },
+        "name": "Tan + Black"
+      },
+      "headline": {
+        "_type": "internalLink",
+        "reference": {
+          "_id": "a3b29cea-a8b8-48f6-9786-be1c5301515a",
+          "language": null,
+          "parent": null,
+          "slug": {
+            "_type": "slug",
+            "current": "open-roles"
+          },
+          "title": "Open Roles"
+        },
+        "targetBlank": false,
+        "text": "Join Our Talent Community",
+        "type": "secondary"
+      },
+      "shortTitle": "The Forge Program",
+      "title": "Find Your Next Mission At PAM",
+      "video": {
+        "_type": "file",
+        "asset": {
+          "_createdAt": "2025-11-07T20:00:15Z",
+          "_id": "file-12e9f3cc8d7f7a38aab59aab632098e0563d924f-mp4",
+          "_rev": "jomhJOn3IKWDRsbW3HL9lr",
+          "_type": "sanity.fileAsset",
+          "_updatedAt": "2025-11-07T20:02:03Z",
+          "assetId": "12e9f3cc8d7f7a38aab59aab632098e0563d924f",
+          "duration": 40.915875,
+          "extension": "mp4",
+          "height": 1080,
+          "mimeType": "video/mp4",
+          "optimized": [
+            {
+              "_key": "97291183f63f",
+              "_type": "videoWithMeta",
+              "asset": {
+                "_createdAt": "2025-11-07T20:01:56Z",
+                "_id": "file-9cac7c9c6feef7bf46344af20c7278cf6920d413-mp4",
+                "_rev": "xegIpuks1wSCscM9vERKbP",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2025-12-11T00:12:41Z",
+                "assetId": "9cac7c9c6feef7bf46344af20c7278cf6920d413",
+                "duration": 40.915875,
+                "extension": "mp4",
+                "height": 1080,
+                "mimeType": "video/mp4",
+                "opt": {
+                  "media": {
+                    "tags": [
+                      {
+                        "_key": "xegIpuks1wSCscM9vERS7c",
+                        "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                        "_type": "reference",
+                        "_weak": true
+                      }
+                    ]
+                  }
+                },
+                "originalFilename": "2025_Careers-Page_V2_autooptimized_1920x1080.mp4",
+                "path": "files/61nocsj5/production/9cac7c9c6feef7bf46344af20c7278cf6920d413.mp4",
+                "sha1hash": "9cac7c9c6feef7bf46344af20c7278cf6920d413",
+                "size": 17841598,
+                "thumbnail": {
+                  "_type": "image",
+                  "asset": {
+                    "_ref": "image-2fd29af221a7555dc6b95212a3b353df24a7e772-1920x1080-png",
+                    "_type": "reference"
+                  }
+                },
+                "uploadId": "aLEPgXL5Ug4eg1ze7VNGj12vPfzYuS4I",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/9cac7c9c6feef7bf46344af20c7278cf6920d413.mp4",
+                "width": 1920
+              }
+            },
+            {
+              "_key": "6ae6476f92f4",
+              "_type": "videoWithMeta",
+              "asset": {
+                "_createdAt": "2025-11-07T20:02:00Z",
+                "_id": "file-b026595ceea2632c7dbf49be62e60416c4f7469d-mp4",
+                "_rev": "xegIpuks1wSCscM9vERKbP",
+                "_type": "sanity.fileAsset",
+                "_updatedAt": "2025-12-11T00:12:41Z",
+                "assetId": "b026595ceea2632c7dbf49be62e60416c4f7469d",
+                "duration": 40.915875,
+                "extension": "mp4",
+                "height": 720,
+                "mimeType": "video/mp4",
+                "opt": {
+                  "media": {
+                    "tags": [
+                      {
+                        "_key": "xegIpuks1wSCscM9vERMFk",
+                        "_ref": "FnDLLm2tEe6VN19UzUdawl",
+                        "_type": "reference",
+                        "_weak": true
+                      }
+                    ]
+                  }
+                },
+                "originalFilename": "2025_Careers-Page_V2_autooptimized_1280x720.mp4",
+                "path": "files/61nocsj5/production/b026595ceea2632c7dbf49be62e60416c4f7469d.mp4",
+                "sha1hash": "b026595ceea2632c7dbf49be62e60416c4f7469d",
+                "size": 8677106,
+                "thumbnail": {
+                  "_type": "image",
+                  "asset": {
+                    "_ref": "image-2fd29af221a7555dc6b95212a3b353df24a7e772-1920x1080-png",
+                    "_type": "reference"
+                  }
+                },
+                "uploadId": "wlNzi4ZyySF8mHEdTSkDnjBz24FrM4qg",
+                "url": "https://cdn.sanity.io/files/61nocsj5/production/b026595ceea2632c7dbf49be62e60416c4f7469d.mp4",
+                "width": 1280
+              }
+            }
+          ],
+          "originalFilename": "2025_Careers-Page_V2.mp4",
+          "path": "files/61nocsj5/production/12e9f3cc8d7f7a38aab59aab632098e0563d924f.mp4",
+          "processingCompleted": "2025-11-07T20:02:03.765Z",
+          "processingStarted": "2025-11-07T20:00:19.169Z",
+          "processingStatus": "completed",
+          "sha1hash": "12e9f3cc8d7f7a38aab59aab632098e0563d924f",
+          "size": 52088170,
+          "thumbnail": {
+            "_type": "image",
+            "asset": {
+              "_createdAt": "2025-11-07T20:00:33Z",
+              "_id": "image-2fd29af221a7555dc6b95212a3b353df24a7e772-1920x1080-png",
+              "_rev": "RnQQLMracyPg7O7LftMMJE",
+              "_type": "sanity.imageAsset",
+              "_updatedAt": "2025-11-07T20:00:33Z",
+              "assetId": "2fd29af221a7555dc6b95212a3b353df24a7e772",
+              "extension": "png",
+              "metadata": {
+                "_type": "sanity.imageMetadata",
+                "blurHash": "MHEo-|IT~XIVxubcIURQM|oK~pogtRe.WC",
+                "dimensions": {
+                  "_type": "sanity.imageDimensions",
+                  "aspectRatio": 1.7777777777777777,
+                  "height": 1080,
+                  "width": 1920
+                },
+                "hasAlpha": false,
+                "isOpaque": true,
+                "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAACiUlEQVR4nCXL61PSAAAA8P0xPfQUTgI6HkNe8uZkoiDPBoMYiAPmGIwxNnkKXZGeWWgmmimoDIUTH5X1r/Wh3/cfQJEEXcgxNFUqUixDcUyeK+aqHM0x+TQWT6CREkNVqxwSCbvcrgye2t/fG/IX93fjh7sxQBfyLEOXN9lamauVuQpX5BiqwjFlrkBm1zMZlKLxUimXXIsiIT/L5Prnx0+/7v8+Pd5PRkCOJErFQq3MturlZo1lmSyVSzF0lqY3cAJN4ZEMEcuRSYJIZjKJCps/Ptj7+TD58/vxdjwEMCyGp9fy2VQxn85nE4m4D0U9KQxG4z4YWYERd+StH8NT5GaVZKsEjtPZjcODDj+45AcXQCgIeVbtzmXrEmR2OAwQpPf7rOGQw7msM5jkCyalZdHkQmJIYStMVpdcQadjiSSIZqOxu9MG7GZQMy8VS4RzohmZQmwwgna72mCQSV7PCITPhaKXUvCVDlp0vk3ZAjEZqFOBWq/Hk8bWm40K4HNDZqNWJhcrlGKjSWMxa0GlWCB4MT39TCiYmhNNSeSCBSvo80OQwyKTgwqFzul0MjR50v0KtBoVcgNDQr5oxJ+Mh1cgm1g0K5ydUimleq1crZao5sVWswz16sMuw4Jer9ZZYDi43W4OBz2g/6PbPfzc2W13Pn3c+bCFRoMqpXReKbWbNTYbaLEo7RaNa1G3HjBisH3V5fQHw5Uyd/b98JrvA8Or8xu+N+L7N3y/d3q0VSvFIv6AB1pdtrpXTG8CUAzxYlFvYc3D4iE6l643qqcn30bDy//5bHxzORnzt6PB9aB3cvRl+32NK+KpBJxOwGwh/a5eajeY7Xpht8Xu7bSOu53x9dVkPOQHvX8DnBtCeW6uBwAAAABJRU5ErkJggg==",
+                "palette": {
+                  "_type": "sanity.imagePalette",
+                  "darkMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#2f3c4e",
+                    "foreground": "#fff",
+                    "population": 0.79,
+                    "title": "#fff"
+                  },
+                  "darkVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#2d5c64",
+                    "foreground": "#fff",
+                    "population": 0.02,
+                    "title": "#fff"
+                  },
+                  "dominant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c9c6c1",
+                    "foreground": "#000",
+                    "population": 6.45,
+                    "title": "#fff"
+                  },
+                  "lightMuted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#c9c6c1",
+                    "foreground": "#000",
+                    "population": 6.45,
+                    "title": "#fff"
+                  },
+                  "lightVibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#a5c0d3",
+                    "foreground": "#000",
+                    "population": 0,
+                    "title": "#fff"
+                  },
+                  "muted": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#8a867a",
+                    "foreground": "#fff",
+                    "population": 2.92,
+                    "title": "#fff"
+                  },
+                  "vibrant": {
+                    "_type": "sanity.imagePaletteSwatch",
+                    "background": "#34546c",
+                    "foreground": "#fff",
+                    "population": 0.01,
+                    "title": "#fff"
+                  }
+                }
+              },
+              "mimeType": "image/png",
+              "originalFilename": "9ebec583-a303-4c7e-b69f-f83910954b1a.png",
+              "path": "images/61nocsj5/production/2fd29af221a7555dc6b95212a3b353df24a7e772-1920x1080.png",
+              "sha1hash": "2fd29af221a7555dc6b95212a3b353df24a7e772",
+              "size": 2800953,
+              "uploadId": "9WOjfITtAdTpBrC08bsXqubQTC5pIkhM",
+              "url": "https://cdn.sanity.io/images/61nocsj5/production/2fd29af221a7555dc6b95212a3b353df24a7e772-1920x1080.png"
+            }
+          },
+          "uploadId": "O7ujYKs12Ko5sHzfjDfxMxjycyaQwv4S",
+          "url": "https://cdn.sanity.io/files/61nocsj5/production/12e9f3cc8d7f7a38aab59aab632098e0563d924f.mp4",
+          "width": 1920
+        }
+      }
+    },
+    {
+      "_key": "181a5cd61d78",
+      "_type": "headlineSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:56:03Z",
+        "_id": "88cee65f-1aea-4957-b631-663ee79c7d27",
+        "_rev": "dKXh8GgHayCRnpNDz37gy4",
+        "_system": {
+          "base": {
+            "id": "88cee65f-1aea-4957-b631-663ee79c7d27",
+            "rev": "x8r7rwnZNJLuzU8uziaUD1"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-11-20T22:47:52Z",
+        "contrastColor": "#010101",
+        "hex": "#BDAD96",
+        "name": "Tan"
+      },
+      "body": "To reboot the Arsenal of Democracy, PAM has launched the Forge Program: a mission-driven initiative to attract, develop, and retain top intern and early career talent across Software, Mechanical, Electrical, and Manufacturing Engineering.",
+      "cta": [
+        {
+          "_key": "fda7921780eb",
+          "_type": "actionButton",
+          "actionType": "openForm",
+          "buttonText": "Join Our Talent Community",
+          "formId": {
+            "_type": "slug",
+            "current": "UHJvamVjdDoxMTU4MjMy"
+          }
+        }
+      ],
+      "headline": "Casting the Next Generation of American Engineers",
+      "subheadline": "WORK WITH US"
+    },
+    {
+      "_key": "a8ca9023952f",
+      "_type": "productQualitiesSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "cardColor": {
+        "_createdAt": "2025-03-28T19:58:46Z",
+        "_id": "d2fa5ff3-9533-4568-8a11-b0df29ce9962",
+        "_rev": "x8r7rwnZNJLuzU8uziac7x",
+        "_system": {
+          "base": {
+            "id": "d2fa5ff3-9533-4568-8a11-b0df29ce9962",
+            "rev": "3h6Aq9HwJKloB0447GtDIQ"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-06-18T01:04:31Z",
+        "contrastColor": "#010101",
+        "hex": "#B0B0A9",
+        "name": "Medium Gray"
+      },
+      "qualities": [
+        {
+          "_key": "6c23c7a3527b",
+          "_type": "productQuality",
+          "description": "Your code deploys to active military operations.",
+          "media": [
+            {
+              "_key": "55114b554d06",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-10-25T00:41:17Z",
+                "_id": "image-7ff3035ddce05aaa0fc5d9993ca11758aaf1d70b-11584x8688-jpg",
+                "_rev": "PXO54kilz7CSFelTvyPvNv",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-10-25T00:41:17Z",
+                "assetId": "7ff3035ddce05aaa0fc5d9993ca11758aaf1d70b",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.3333333333333333,
+                    "height": 8688,
+                    "width": 11584
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#604634",
+                      "foreground": "#fff",
+                      "population": 0.58,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#7b5e12",
+                      "foreground": "#fff",
+                      "population": 0.42,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c0ab9a",
+                      "foreground": "#000",
+                      "population": 7.77,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c0ab9a",
+                      "foreground": "#000",
+                      "population": 7.77,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#f4dcc4",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#aa735b",
+                      "foreground": "#fff",
+                      "population": 0.63,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#a66b42",
+                      "foreground": "#fff",
+                      "population": 0.02,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "2025-Forge-JW-1.jpg",
+                "path": "images/61nocsj5/production/7ff3035ddce05aaa0fc5d9993ca11758aaf1d70b-11584x8688.jpg",
+                "sha1hash": "7ff3035ddce05aaa0fc5d9993ca11758aaf1d70b",
+                "size": 46945591,
+                "uploadId": "ISjC7DbMlus5MtUhq5rXVhvHoaIddhSn",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/7ff3035ddce05aaa0fc5d9993ca11758aaf1d70b-11584x8688.jpg"
+              }
+            }
+          ],
+          "title": "Real World Impact"
+        },
+        {
+          "_key": "b86614a42953",
+          "_type": "productQuality",
+          "description": "Work with AI and autonomous systems years ahead of the industry. ",
+          "media": [
+            {
+              "_key": "f30dd7ad6f77",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-10-25T00:40:26Z",
+                "_id": "image-d8413fc9ecf88ced3351ad4cf9b9fc2e745d9cef-11648x8736-jpg",
+                "_rev": "Vx8EXzK6Z8armcT4uP1RVL",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-10-25T00:40:26Z",
+                "assetId": "d8413fc9ecf88ced3351ad4cf9b9fc2e745d9cef",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.3333333333333333,
+                    "height": 8736,
+                    "width": 11648
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#39454e",
+                      "foreground": "#fff",
+                      "population": 7.32,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#5e2c12",
+                      "foreground": "#fff",
+                      "population": 0.33,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#39454e",
+                      "foreground": "#fff",
+                      "population": 7.32,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#d1b6a7",
+                      "foreground": "#000",
+                      "population": 1.05,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#e9c0a8",
+                      "foreground": "#000",
+                      "population": 1.5,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#837c78",
+                      "foreground": "#fff",
+                      "population": 6.76,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c25437",
+                      "foreground": "#fff",
+                      "population": 0.56,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "2025-Forge-AL-4.jpg",
+                "path": "images/61nocsj5/production/d8413fc9ecf88ced3351ad4cf9b9fc2e745d9cef-11648x8736.jpg",
+                "sha1hash": "d8413fc9ecf88ced3351ad4cf9b9fc2e745d9cef",
+                "size": 48860023,
+                "uploadId": "sgW1IBC4VV1A2RxzVObhj9gMUHvutcBc",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/d8413fc9ecf88ced3351ad4cf9b9fc2e745d9cef-11648x8736.jpg"
+              }
+            }
+          ],
+          "title": "Next Level Tech"
+        },
+        {
+          "_key": "cc562d6a9ea9",
+          "_type": "productQuality",
+          "description": "Build expertise in the technologies that will define the next century.",
+          "media": [
+            {
+              "_key": "448f6f71f835",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-10-25T00:40:46Z",
+                "_id": "image-ff80c38f15149585af3ef47166e035bdf0e341bd-6989x8736-jpg",
+                "_rev": "Vx8EXzK6Z8armcT4uP1T4t",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-10-25T00:40:46Z",
+                "assetId": "ff80c38f15149585af3ef47166e035bdf0e341bd",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 0.8000228937728938,
+                    "height": 8736,
+                    "width": 6989
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#583a2b",
+                      "foreground": "#fff",
+                      "population": 0.52,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#582418",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#9a8263",
+                      "foreground": "#fff",
+                      "population": 8.46,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c0b1a2",
+                      "foreground": "#000",
+                      "population": 0.87,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#cf9764",
+                      "foreground": "#000",
+                      "population": 0.01,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#9a8263",
+                      "foreground": "#fff",
+                      "population": 8.46,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#ce6c5c",
+                      "foreground": "#fff",
+                      "population": 0.01,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "2025-Forge-MG-4.jpg",
+                "path": "images/61nocsj5/production/ff80c38f15149585af3ef47166e035bdf0e341bd-6989x8736.jpg",
+                "sha1hash": "ff80c38f15149585af3ef47166e035bdf0e341bd",
+                "size": 29769997,
+                "uploadId": "MfZPAdwrbPwOGekKLghxX9rR7vJXnzjR",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/ff80c38f15149585af3ef47166e035bdf0e341bd-6989x8736.jpg"
+              }
+            }
+          ],
+          "title": "Future-Ready Skills"
+        },
+        {
+          "_key": "7a07f3ffb4de",
+          "_type": "productQuality",
+          "description": "Learn from top tier 10x engineers redefining what's possible.",
+          "media": [
+            {
+              "_key": "1f892b463b6f",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-09T21:35:53Z",
+                "_id": "image-2a5e1b9fad71172e323c033006f585e20e9ecde0-1920x1281-jpg",
+                "_rev": "JbcYEUlxq1VrWXe8kX1xrl",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-09T21:35:53Z",
+                "assetId": "2a5e1b9fad71172e323c033006f585e20e9ecde0",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.4988290398126465,
+                    "height": 1281,
+                    "width": 1920
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4b3d33",
+                      "foreground": "#fff",
+                      "population": 2.73,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#0e0c04",
+                      "foreground": "#fff",
+                      "population": 0.28,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#4b3d33",
+                      "foreground": "#fff",
+                      "population": 2.73,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#cabeb1",
+                      "foreground": "#000",
+                      "population": 0.73,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#e7c2ca",
+                      "foreground": "#000",
+                      "population": 0.1,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#98715a",
+                      "foreground": "#fff",
+                      "population": 1.84,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c6aa38",
+                      "foreground": "#000",
+                      "population": 0,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "2.jpg",
+                "path": "images/61nocsj5/production/2a5e1b9fad71172e323c033006f585e20e9ecde0-1920x1281.jpg",
+                "sha1hash": "2a5e1b9fad71172e323c033006f585e20e9ecde0",
+                "size": 327426,
+                "uploadId": "ai01y1m0lol866Z81sV6Vlffyf9IX0OW",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/2a5e1b9fad71172e323c033006f585e20e9ecde0-1920x1281.jpg"
+              }
+            }
+          ],
+          "title": "Elite Mentorship"
+        },
+        {
+          "_key": "d19f752c301b",
+          "_type": "productQuality",
+          "description": "Lead meaningful projects from day one.",
+          "media": [
+            {
+              "_key": "fca2a0b4ff5c",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-11T23:24:15Z",
+                "_id": "image-c9929cf7cfdbd2bf14c0d851ab09975e0689f662-1920x1080-png",
+                "_rev": "CNV5mjBBP7fc6WN3bjd50E",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-11T23:24:15Z",
+                "assetId": "c9929cf7cfdbd2bf14c0d851ab09975e0689f662",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "blurHash": "MJF#]:XNMwEm$e~XnMShElrp9x=]EgR:xY",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.7777777777777777,
+                    "height": 1080,
+                    "width": 1920
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "lqip": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAALCAIAAADwazoUAAAACXBIWXMAAAAAAAAAAAHqZRakAAACqklEQVR4nAGfAmD9AHBpaXZzcnZ4dmVlYWpbUpJvYMKQfd+ul+Guld2mi9Srmqyksn2OtXGJtnCJt2uGtWyGtGFxk0VGUS4qKQCccmyReXaMiYeKjIqPiYSli4C7jn3Cj3i+inG0gWishXeWjqBzg6pjd6FkeqZjfKpnga9wgqdsbXxeVFEAlG5ph3FtjoeEp6ajsK2qrqCbrpSJo4FwlHJgim1fgm5ueXyWY3KYSld4TVyBWm2XbXyilZSpsJuaqYt9AEtEQklEQmpnZKilobOtq5mSkJCIhIl/dnpvZn1xa3VweGl2k1dlhzY8VC81TEVKZXVpdriUi92tl9yojwAmJiQqKSdcW1mgnZqYkI1ybWpwbm1+fHmDgXyRi4iLipF+iZ5weZBNTl04NT9EO0F6WlK8h3DboYXfo4YAMy0qNC0rX1lXjYmFd3BsVVBNW1lYb29uiIiHnJubnJ2fo6asr6muoJGQjXt2jndup4JxxZF5y5B1xYdrAFtOSFZBPmdUUXpwbGVeWUtHRE9NSk9OTVtbWm5ubnl4d5WPjbWgmLuai7iTgbmTgLuPeraDbKZxWJhiSgCAdGp6Y11xXFdvZV9nYVpjYFpramZfXlxISEZAPTxVS0ZwYFpyYFtwV05zVUh1VkhyUkRrSjtgQDJZOSwAgX92fnduZ19YXFZPY15XeXVvjYyIiYiFbGxqS0lHVklEY1BLRDo7LSksKyQlLCMjLCIiKiAfJxwbJBsZAGRiXGloYldVUEE9OD87N1JRTmpqZ3t6d35/fGdqbl5fa2ReaU5JUCkrMhgaIBYXHRUWHBQTGBIRFBIQEwBMSEZTUVFLS0kuLiweHRwnJyY5OThVVFJzdHFud4Feb5Nrdpdranw+P0kcHiQWFx4VFx0TExkRERURERXeBBOVxSM9JgAAAABJRU5ErkJggg==",
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#353b55",
+                      "foreground": "#fff",
+                      "population": 1.71,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#643522",
+                      "foreground": "#fff",
+                      "population": 0.07,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#eec1a9",
+                      "foreground": "#000",
+                      "population": 5.14,
+                      "title": "#000"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c1bcb6",
+                      "foreground": "#000",
+                      "population": 2.84,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#eec1a9",
+                      "foreground": "#000",
+                      "population": 5.14,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#a0725f",
+                      "foreground": "#fff",
+                      "population": 1.27,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#d35448",
+                      "foreground": "#fff",
+                      "population": 0.03,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "0fdf955a-2021-4752-8916-d4220eb2d888.png",
+                "path": "images/61nocsj5/production/c9929cf7cfdbd2bf14c0d851ab09975e0689f662-1920x1080.png",
+                "sha1hash": "c9929cf7cfdbd2bf14c0d851ab09975e0689f662",
+                "size": 1822155,
+                "uploadId": "a3cQD4QQU8EMaWnvrr6xvX8GjjAHKAkz",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/c9929cf7cfdbd2bf14c0d851ab09975e0689f662-1920x1080.png"
+              }
+            }
+          ],
+          "title": "Ownership Culture"
+        },
+        {
+          "_key": "a443ee8af636",
+          "_type": "productQuality",
+          "description": "Protect those who protect us. ",
+          "media": [
+            {
+              "_key": "de93f03872ac",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-09T21:42:09Z",
+                "_id": "image-0aa9daddc6baaa30cce8d27cdc495fc5187029cb-1920x1069-png",
+                "_rev": "JbcYEUlxq1VrWXe8kX4nCb",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-09T21:42:09Z",
+                "assetId": "0aa9daddc6baaa30cce8d27cdc495fc5187029cb",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.7960710944808231,
+                    "height": 1069,
+                    "width": 1920
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#5d3346",
+                      "foreground": "#fff",
+                      "population": 0.12,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#5c2c34",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#65777f",
+                      "foreground": "#fff",
+                      "population": 7.85,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c1c9d9",
+                      "foreground": "#000",
+                      "population": 0.76,
+                      "title": "#000"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#e77799",
+                      "foreground": "#000",
+                      "population": 0.07,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#65777f",
+                      "foreground": "#fff",
+                      "population": 7.85,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#b44c6d",
+                      "foreground": "#fff",
+                      "population": 0.01,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "3.png",
+                "path": "images/61nocsj5/production/0aa9daddc6baaa30cce8d27cdc495fc5187029cb-1920x1069.png",
+                "sha1hash": "0aa9daddc6baaa30cce8d27cdc495fc5187029cb",
+                "size": 1263405,
+                "uploadId": "T00zip0tmdYM9EUPNpJV1EZz7MeUbE5Y",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/0aa9daddc6baaa30cce8d27cdc495fc5187029cb-1920x1069.png"
+              }
+            }
+          ],
+          "title": "Mission Purpose"
+        }
+      ],
+      "title": "Opportunities"
+    },
+    {
+      "_key": "fe6a4f8697cd",
+      "_type": "accordionSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "items": [
+        {
+          "_key": "98b75e981205",
+          "description": [
+            {
+              "_key": "1a13c8a61d00",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "680b59b2a5e8",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "PAM provides relocation support to interns that are not local to their internship office."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Housing & Transportation"
+        },
+        {
+          "_key": "4aec494075bc",
+          "description": [
+            {
+              "_key": "6a3e25330124",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "2506dbc5e222",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Work hard, but look cool while doing it! Each intern gets their own swag credit during their time here so you can rock PAM anywhere you go."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Swag Credit"
+        },
+        {
+          "_key": "de652ce526bd",
+          "description": [
+            {
+              "_key": "9d7fb9225807",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "1028a9345c57",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "PAM sponsors social and educational events for interns and new grads during our Summer programs."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Summer Intern Events"
+        },
+        {
+          "_key": "46d7a78dabb0",
+          "description": [
+            {
+              "_key": "9f3cd83039e5",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "bebaf5282c38",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Each intern is paired with a manager that supports and guides them during their time at PAM."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Mentorship"
+        }
+      ],
+      "title": "Internship Perks"
+    },
+    {
+      "_key": "3b034c7cae36",
+      "_type": "announcementSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "col1": [
+        {
+          "_key": "0e1cdf3fda2a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "93fc779a4444",
+              "_type": "span",
+              "marks": [],
+              "text": "INTERNSHIPS"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "col2": [
+        {
+          "_key": "d21929768c64",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "66af0e1f0e19",
+              "_type": "span",
+              "text": ""
+            }
+          ],
+          "style": "detail"
+        }
+      ],
+      "col3": [
+        {
+          "_key": "e8c2f3fe7981",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "7cdf5c39a32e",
+              "_type": "span",
+              "marks": [],
+              "text": "A head start on shaping the future of defense"
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "1bd0917eece1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "163723f3ccd6",
+              "_type": "span",
+              "marks": [],
+              "text": "Interning at PAM means having the autonomy to execute projects that have real, material impact with a mission-driven team. PAM interns receive competitive compensation, mentorship, robust summer programming, and the potential opportunity to join the team full-time. If you're interested in Internship opportunities at PAM, apply below."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "cta": {
+        "_type": "internalLink",
+        "reference": {
+          "_id": "a3b29cea-a8b8-48f6-9786-be1c5301515a",
+          "language": null,
+          "parent": null,
+          "slug": {
+            "_type": "slug",
+            "current": "open-roles"
+          },
+          "title": "Open Roles"
+        },
+        "searchQuery": "department=internships",
+        "text": "Explore Internship Opportunities"
+      },
+      "image": {
+        "_type": "imageWithMeta",
+        "asset": {
+          "_createdAt": "2025-06-09T21:41:37Z",
+          "_id": "image-9c5b1a92eb25eb7df2594c6caeca2deaef98b362-1920x1074-png",
+          "_rev": "OfeDqxQQkARMecYYhAq7uJ",
+          "_type": "sanity.imageAsset",
+          "_updatedAt": "2025-06-09T21:41:37Z",
+          "assetId": "9c5b1a92eb25eb7df2594c6caeca2deaef98b362",
+          "extension": "png",
+          "metadata": {
+            "_type": "sanity.imageMetadata",
+            "dimensions": {
+              "_type": "sanity.imageDimensions",
+              "aspectRatio": 1.7877094972067038,
+              "height": 1074,
+              "width": 1920
+            },
+            "hasAlpha": false,
+            "isOpaque": true,
+            "palette": {
+              "_type": "sanity.imagePalette",
+              "darkMuted": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#795744",
+                "foreground": "#fff",
+                "population": 0.11,
+                "title": "#fff"
+              },
+              "darkVibrant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#6f330e",
+                "foreground": "#fff",
+                "population": 5.54,
+                "title": "#fff"
+              },
+              "dominant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#9c846c",
+                "foreground": "#fff",
+                "population": 6.58,
+                "title": "#fff"
+              },
+              "lightMuted": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#cebfaa",
+                "foreground": "#000",
+                "population": 0.05,
+                "title": "#fff"
+              },
+              "lightVibrant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#cc8a4f",
+                "foreground": "#000",
+                "population": 2.12,
+                "title": "#fff"
+              },
+              "muted": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#9c846c",
+                "foreground": "#fff",
+                "population": 6.58,
+                "title": "#fff"
+              },
+              "vibrant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#a45d20",
+                "foreground": "#fff",
+                "population": 5.4,
+                "title": "#fff"
+              }
+            }
+          },
+          "mimeType": "image/png",
+          "originalFilename": "1.png",
+          "path": "images/61nocsj5/production/9c5b1a92eb25eb7df2594c6caeca2deaef98b362-1920x1074.png",
+          "sha1hash": "9c5b1a92eb25eb7df2594c6caeca2deaef98b362",
+          "size": 1391519,
+          "uploadId": "vZqnjUdnrXndv3j1cTe8CWI6FmAmQLWP",
+          "url": "https://cdn.sanity.io/images/61nocsj5/production/9c5b1a92eb25eb7df2594c6caeca2deaef98b362-1920x1074.png"
+        }
+      },
+      "title": "Internships"
+    },
+    {
+      "_key": "08a7977d6c36a5a5940b437adfd9816a",
+      "_type": "announcementSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "col1": [
+        {
+          "_key": "0e1cdf3fda2a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "93fc779a4444",
+              "_type": "span",
+              "marks": [],
+              "text": "EARLY CAREER"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "col2": [
+        {
+          "_key": "d21929768c64",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "66af0e1f0e19",
+              "_type": "span",
+              "text": ""
+            }
+          ],
+          "style": "detail"
+        }
+      ],
+      "col3": [
+        {
+          "_key": "e8c2f3fe7981",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "7cdf5c39a32e",
+              "_type": "span",
+              "marks": [],
+              "text": "Work that matters"
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "51d464b22823",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "cc1552e004d8",
+              "_type": "span",
+              "marks": [],
+              "text": "Join the most innovative minds of your generation to build autonomous systems that defend our nation and allies while working on advanced technology that is years ahead of the competition. If you’re interested in doing important work, apply above."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "cta": {
+        "_type": "internalLink",
+        "reference": {
+          "_id": "a3b29cea-a8b8-48f6-9786-be1c5301515a",
+          "language": null,
+          "parent": null,
+          "slug": {
+            "_type": "slug",
+            "current": "open-roles"
+          },
+          "title": "Open Roles"
+        },
+        "searchQuery": "search=early-career",
+        "text": "Explore Early Career Opportunities"
+      },
+      "image": {
+        "_type": "imageWithMeta",
+        "asset": {
+          "_createdAt": "2025-06-09T21:38:35Z",
+          "_id": "image-79672970cc2b210a7e39a20518c6ccc438bd771c-1200x673-png",
+          "_rev": "JbcYEUlxq1VrWXe8kX4bIz",
+          "_type": "sanity.imageAsset",
+          "_updatedAt": "2025-06-09T21:38:35Z",
+          "assetId": "79672970cc2b210a7e39a20518c6ccc438bd771c",
+          "extension": "png",
+          "metadata": {
+            "_type": "sanity.imageMetadata",
+            "dimensions": {
+              "_type": "sanity.imageDimensions",
+              "aspectRatio": 1.7830609212481427,
+              "height": 673,
+              "width": 1200
+            },
+            "hasAlpha": false,
+            "isOpaque": true,
+            "palette": {
+              "_type": "sanity.imagePalette",
+              "darkMuted": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#4c2c3a",
+                "foreground": "#fff",
+                "population": 0.01,
+                "title": "#fff"
+              },
+              "darkVibrant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#55462e",
+                "foreground": "#fff",
+                "population": 0,
+                "title": "#fff"
+              },
+              "dominant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#ccbca2",
+                "foreground": "#000",
+                "population": 1.92,
+                "title": "#fff"
+              },
+              "lightMuted": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#ccbca2",
+                "foreground": "#000",
+                "population": 1.92,
+                "title": "#fff"
+              },
+              "lightVibrant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#d0c1a9",
+                "foreground": "#000",
+                "population": 0,
+                "title": "#fff"
+              },
+              "muted": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#6a7b94",
+                "foreground": "#fff",
+                "population": 1.87,
+                "title": "#fff"
+              },
+              "vibrant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#a4885a",
+                "foreground": "#fff",
+                "population": 0,
+                "title": "#fff"
+              }
+            }
+          },
+          "mimeType": "image/png",
+          "originalFilename": "Skillbridge-Masthead.png",
+          "path": "images/61nocsj5/production/79672970cc2b210a7e39a20518c6ccc438bd771c-1200x673.png",
+          "sha1hash": "79672970cc2b210a7e39a20518c6ccc438bd771c",
+          "size": 565584,
+          "uploadId": "ymWAqpMEE31dYwS0jyGZ5HCPxFRbvrvq",
+          "url": "https://cdn.sanity.io/images/61nocsj5/production/79672970cc2b210a7e39a20518c6ccc438bd771c-1200x673.png"
+        }
+      },
+      "title": "Early Career"
+    },
+    {
+      "_key": "d0bfaf4056fa",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "xxl"
+    },
+    {
+      "_key": "648b3fd2b9e3",
+      "_type": "formSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "form": {
+        "_type": "standardForm",
+        "confirmationText": "Thank you. Your information has been received successfully.",
+        "confirmationTitle": "Submitted",
+        "formEndpoint": "https://56qlv7ce5mevxwqkcswysspzqm0hheap.lambda-url.us-west-2.on.aws/",
+        "formError": "Something went wrong. Please review and resubmit.",
+        "formLayout": "standard",
+        "inputsList": [
+          {
+            "_key": "5098613062ac",
+            "_type": "inputsListItem",
+            "errorMessage": "This field is required.",
+            "id": "first_name",
+            "inputType": "textField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "2a4476653060",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "d57b43d5d1c9",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "First Name"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ],
+            "placeholder": "Your first name",
+            "textType": "text"
+          },
+          {
+            "_key": "aadede049ab9",
+            "_type": "inputsListItem",
+            "errorMessage": "This field is required.",
+            "id": "last_name",
+            "inputType": "textField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "7e3865d491bd",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "eff2c8cbaaef",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Last Name"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ],
+            "placeholder": "Your last name",
+            "textType": "text"
+          },
+          {
+            "_key": "7c35f611bdb6",
+            "_type": "inputsListItem",
+            "errorMessage": "This field is required.",
+            "id": "email",
+            "inputType": "textField",
+            "isEmail": true,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "902fbb49ff65",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "51e3a8496c60",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Email Address"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ],
+            "placeholder": "name@domain.com",
+            "textType": "email"
+          },
+          {
+            "_key": "6c6bf54889d4",
+            "_type": "inputsListItem",
+            "errorMessage": "This field is required.",
+            "id": "linked_in_handle",
+            "inputType": "textField",
+            "isEmail": false,
+            "isRequired": false,
+            "label": [
+              {
+                "_key": "d6e5f5aa9986",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "0bfd4410c8bd",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "LinkedIn URL"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ],
+            "placeholder": "www.linkedin.com/in/your-profile",
+            "textType": "url"
+          },
+          {
+            "_key": "f8911fbd52e4",
+            "_type": "inputsListItem",
+            "errorMessage": "This field is required.",
+            "id": "school",
+            "inputType": "textField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "e5dfc866924b",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "5d2e607d5458",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "School currently attending or most recently attended"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ],
+            "placeholder": "Your school name",
+            "textType": "text"
+          },
+          {
+            "_key": "05a98ce3d974",
+            "_type": "inputsListItem",
+            "errorMessage": "This field is required.",
+            "id": "Q3VzdG9tRmllbGRDYXRlZ29yeTozMzA0OTM=",
+            "inputType": "textField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "4debb603e762",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "8a102039ef8c",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Graduation Date (MM/YYYY)"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ],
+            "placeholder": "MM/YYYY",
+            "textType": "month"
+          },
+          {
+            "_key": "b412e76a942c",
+            "_type": "inputsListItem",
+            "buttonText": "Upload Resume",
+            "errorMessage": "This field is required.",
+            "id": "resume",
+            "inputType": "fileUpload",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "1516db4d3167",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "5d3d4dc734eb",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Resume"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ],
+            "limitedFileType": ".pdf, .doc, .docx"
+          },
+          {
+            "_key": "974920f5af0c",
+            "_type": "inputsListItem",
+            "checkboxesList": [
+              {
+                "_key": "d85c88e50974",
+                "_type": "checkboxesListItem",
+                "checkbox": "Software Engineering",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDIz"
+                }
+              },
+              {
+                "_key": "22c2d0d5534d",
+                "_type": "checkboxesListItem",
+                "checkbox": "Mechanical Engineering",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDI0"
+                }
+              },
+              {
+                "_key": "1deb2d3c7221",
+                "_type": "checkboxesListItem",
+                "checkbox": "Electrical Engineering",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDI1"
+                }
+              },
+              {
+                "_key": "2baaabcded42",
+                "_type": "checkboxesListItem",
+                "checkbox": "Flight Engineering",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDI2"
+                }
+              },
+              {
+                "_key": "6820f4e4f88f",
+                "_type": "checkboxesListItem",
+                "checkbox": "Manufacturing",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDI3"
+                }
+              },
+              {
+                "_key": "301bbfd0a620",
+                "_type": "checkboxesListItem",
+                "checkbox": "Supply Chain",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDI4"
+                }
+              },
+              {
+                "_key": "5cd0ac45dbe0",
+                "_type": "checkboxesListItem",
+                "checkbox": "Other",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDI5"
+                }
+              }
+            ],
+            "errorMessage": "This field is required.",
+            "id": "Q3VzdG9tRmllbGRDYXRlZ29yeTozMzA0OTQ=",
+            "inputType": "multiSelectField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "d309bacb4ea8",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "c6802fae2a77",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Which department are you interested in?"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ]
+          },
+          {
+            "_key": "9c74deaffe69",
+            "_type": "inputsListItem",
+            "checkboxesList": [
+              {
+                "_key": "7d36f5c1fcd1",
+                "_type": "checkboxesListItem",
+                "checkbox": "Yes",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246OTAwMDk2"
+                }
+              },
+              {
+                "_key": "2e9b1469b2e0",
+                "_type": "checkboxesListItem",
+                "checkbox": "No",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246OTAwMDk3"
+                }
+              }
+            ],
+            "errorMessage": "This field is required.",
+            "id": "Q3VzdG9tRmllbGRDYXRlZ29yeTozMzQxMzY=",
+            "inputType": "singleSelectField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "db290dbb147d",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "2f59e2a3d12c",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Are you authorized to work in the United States?"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ]
+          },
+          {
+            "_key": "87a6236eb171",
+            "_type": "inputsListItem",
+            "checkboxesList": [
+              {
+                "_key": "9eda90fedb2d",
+                "_type": "checkboxesListItem",
+                "checkbox": "Yes",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246OTAwMDk4"
+                }
+              },
+              {
+                "_key": "29eba387fc8c",
+                "_type": "checkboxesListItem",
+                "checkbox": "No",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246OTAwMDk5"
+                }
+              }
+            ],
+            "errorMessage": "This field is required.",
+            "id": "Q3VzdG9tRmllbGRDYXRlZ29yeTozMzQxMzc=",
+            "inputType": "singleSelectField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "6a489272b501",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "20db4d53934b",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Will you require sponsorship from PAM for employment now or in the future?"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ]
+          },
+          {
+            "_key": "11a38d8ec2e6",
+            "_type": "inputsListItem",
+            "errorMessage": "This field is required.",
+            "inputType": "checkboxField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "baf7c28aa306",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "8bb19d2db653",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "By submitting you agree to Gem's "
+                  },
+                  {
+                    "_key": "d8cdc6f32817",
+                    "_type": "span",
+                    "marks": [
+                      "5611b40795aa"
+                    ],
+                    "text": "terms"
+                  },
+                  {
+                    "_key": "15e30b483df8",
+                    "_type": "span",
+                    "marks": [],
+                    "text": " and "
+                  },
+                  {
+                    "_key": "df6788f544f8",
+                    "_type": "span",
+                    "marks": [
+                      "7ce08d302b55"
+                    ],
+                    "text": "privacy policy"
+                  },
+                  {
+                    "_key": "5172b125ca43",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "."
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "_key": "5611b40795aa",
+                    "_type": "link",
+                    "href": "https://www.gem.com/compliance/terms"
+                  },
+                  {
+                    "_key": "7ce08d302b55",
+                    "_type": "link",
+                    "href": "https://www.gem.com/compliance/privacy"
+                  }
+                ],
+                "style": "normal"
+              }
+            ]
+          }
+        ],
+        "recaptcha": true,
+        "submitButtonText": "Submit",
+        "trackingId": {
+          "_type": "slug",
+          "current": "forge"
+        }
+      },
+      "formId": {
+        "_type": "slug",
+        "current": "UHJvamVjdDoxMTU4MjMy"
+      }
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "forge"
+  },
+  "title": "The Forge Program",
+  "path": "forge"
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clear Cache</title>
+</head>
+<body>
+    <h1>Cache Cleared!</h1>
+    <p>Close this tab and open <a href="http://localhost:8003">http://localhost:8003</a> again.</p>
+    <script>
+        // Clear all caches
+        if ('caches' in window) {
+            caches.keys().then(names => {
+                names.forEach(name => caches.delete(name));
+                console.log('Cleared all caches');
+            });
+        }
+
+        // Clear localStorage
+        localStorage.clear();
+        console.log('Cleared localStorage');
+
+        // Clear sessionStorage
+        sessionStorage.clear();
+        console.log('Cleared sessionStorage');
+
+        alert('Cache cleared! Close this tab and reload http://localhost:8003');
+    </script>
+</body>
+</html>

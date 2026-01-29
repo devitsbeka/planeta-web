@@ -1,0 +1,43 @@
+# Backup files
+*.bak
+*.bak*
+*.backup
+*.backup*
+index-rebuilt.html
+index-pam.html
+index-simple.html
+
+# Python and scripts
+*.py
+*.sh
+
+# Documentation
+*.md
+*.md.*
+
+# Git
+.git
+.gitignore
+.claude
+
+# Development files
+START-SERVER.sh
+spa_server.py
+spa_server_8004.py
+spa_server_8005.py
+rebuild_site.py
+clear-cache.html
+
+# Vercel
+.vercel
+
+# Large video files (to be hosted on CDN)
+assets/video/pam-homepage-hero.mp4
+assets/video/*.mp4
+
+# Large texture files (to be hosted on CDN)
+assets/images/*.ktx2
+assets/images/ktx/
+
+# Geometry files
+assets/geometry/

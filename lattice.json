@@ -1,0 +1,210 @@
+{
+  "_createdAt": "2026-01-27T00:00:00Z",
+  "_id": "dale-platform-001",
+  "_rev": "DALE-P001",
+  "_type": "page",
+  "_updatedAt": "2026-01-27T00:00:00Z",
+  "category": "platform",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "nav-slice",
+      "_type": "navColorSlice",
+      "navColorMode": "dark"
+    },
+    {
+      "_key": "hero-slice",
+      "_type": "latticeHeaderSlice",
+      "colorPair": {
+        "background": {"hex": "#D8D8D4", "name": "Light Gray"},
+        "foreground": {"hex": "#010101", "name": "Black"},
+        "name": "Light Gray + Black"
+      },
+      "introduction": [
+        {
+          "_key": "intro-1",
+          "_type": "block",
+          "children": [{"_key": "span-1", "_type": "span", "marks": [], "text": "[PLATFORM]"}],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "shortTitle": "DALE",
+      "title": "AI-POWERED GLOBAL EMPLOYMENT"
+    },
+    {
+      "_key": "media-slice",
+      "_type": "latticeMediaSlice",
+      "backgroundColor": {"hex": "#D8D8D4", "name": "Light Gray"},
+      "paragraph": [
+        {
+          "_key": "para-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span-1",
+              "_type": "span",
+              "marks": [],
+              "text": "Dale is the comprehensive AI platform that connects job seekers, employers, and opportunities across the globe."
+            }
+          ],
+          "markDefs": [],
+          "style": "h6"
+        },
+        {
+          "_key": "para-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span-2",
+              "_type": "span",
+              "marks": [],
+              "text": "From creating ATS-ready resumes to navigating the job market, relocating internationally, finding remote or on-site positions, and advancing your career with gamified experiences—Dale guides you through every step of your employment journey. Whether you're a professional seeking your next opportunity or an employer building your dream team, Dale's AI-powered platform makes global employment seamless."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "shortTitle": "The Employment Platform",
+      "type": "image"
+    },
+    {
+      "_key": "features-slice",
+      "_type": "latticeFeaturesSlices",
+      "backgroundColor": {"hex": "#D8D8D4", "name": "Light Gray"},
+      "items": [
+        {
+          "_key": "feat-resume",
+          "description": "AI-powered resume builder creates ATS-optimized profiles that pass screening systems. Get matched with the right keywords, formatting, and structure for your target roles. Build multiple versions tailored to different positions.",
+          "title": "Smart Resume Builder"
+        },
+        {
+          "_key": "feat-matching",
+          "description": "Advanced AI analyzes your skills, experience, and preferences to match you with relevant opportunities worldwide. Our algorithms consider culture fit, growth potential, and compensation expectations to find your perfect role.",
+          "title": "Intelligent Matching"
+        },
+        {
+          "_key": "feat-global",
+          "description": "Access opportunities in over 190 countries. Whether you're seeking remote work or international relocation, Dale provides visa guidance, cost-of-living analysis, and cultural insights to make informed decisions.",
+          "title": "Global Reach"
+        },
+        {
+          "_key": "feat-career",
+          "description": "Personalized career coaching, skills assessments, and interview preparation powered by AI. Track your progress through gamified experiences that reward learning and growth. Build the career you've always wanted.",
+          "title": "Career Development"
+        }
+      ],
+      "showHorizontalRule": false,
+      "title": "Core Capabilities"
+    },
+    {
+      "_key": "use-cases",
+      "_type": "featureSlice",
+      "backgroundColor": {"hex": "#D8D8D4", "name": "Light Gray"},
+      "features": [
+        {
+          "_key": "uc-seekers",
+          "_type": "featureSliceBlock",
+          "headline": "For Job Seekers",
+          "subheadline": "PROFESSIONALS",
+          "description": [
+            {
+              "_key": "desc-1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-1",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Build standout resumes, discover opportunities worldwide, prepare for interviews with AI coaching, and track all your applications in one place. Dale guides you from job search to offer acceptance."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "uc-employers",
+          "_type": "featureSliceBlock",
+          "headline": "For Employers",
+          "subheadline": "COMPANIES",
+          "description": [
+            {
+              "_key": "desc-2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-2",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Source qualified candidates from Dale's global talent pool. AI-powered screening saves time while ensuring quality. Manage your entire recruitment pipeline with integrated ATS and analytics."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "uc-relocating",
+          "_type": "featureSliceBlock",
+          "headline": "For Relocating Professionals",
+          "subheadline": "GLOBAL MOBILITY",
+          "description": [
+            {
+              "_key": "desc-3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-3",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Navigate international relocation with confidence. Dale provides visa guidance, connects you with immigration specialists, offers cost-of-living comparisons, and helps you understand cultural differences in your target country."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "uc-remote",
+          "_type": "featureSliceBlock",
+          "headline": "For Remote Workers",
+          "subheadline": "WORK ANYWHERE",
+          "description": [
+            {
+              "_key": "desc-4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-4",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Find fully remote positions with companies worldwide. Filter by timezone preferences, async vs. synchronous collaboration, and remote work policies. Build a location-independent career."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "cta-section",
+      "_type": "headlineSlice",
+      "backgroundColor": {"hex": "#D8D8D4", "name": "Light Gray"},
+      "headline": "Join thousands of professionals who have found their dream jobs and companies who have built their dream teams with Dale.",
+      "subheadline": "YOUR GLOBAL EMPLOYMENT PLATFORM"
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "platform"
+  },
+  "title": "Dale Platform",
+  "path": "platform"
+}

@@ -1,0 +1,2128 @@
+{
+  "_createdAt": "2026-01-23T22:02:54Z",
+  "_id": "e7c09502-d086-43ff-a2e0-a1b910bf570f",
+  "_rev": "7A77FjhXZnPlWhBGQVyNCd",
+  "_system": {
+    "base": {
+      "id": "f531d820-57ae-42c6-a886-7860cbdd672a",
+      "rev": "FxazjmWOuFVqV9BIhW5bsv"
+    }
+  },
+  "_type": "page",
+  "_updatedAt": "2026-01-23T22:09:58Z",
+  "category": "none",
+  "meta": {
+    "_type": "meta",
+    "excludeLLM": true
+  },
+  "parent": null,
+  "slices": [
+    {
+      "_key": "c7eb9b0f737a",
+      "_type": "navColorSlice",
+      "navColorMode": "dark"
+    },
+    {
+      "_key": "b58a82e6f6a9",
+      "_type": "pageHero",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "shortTitle": "PAM",
+      "showIcon": false,
+      "title": "Applicant Privacy Notice"
+    },
+    {
+      "_key": "9ecebbc31173",
+      "_type": "privacySlice",
+      "slices": [
+        {
+          "_key": "7115a54a1ad5",
+          "_type": "horizontalRule",
+          "spacingBottom": "base",
+          "spacingTop": "base"
+        },
+        {
+          "_key": "15f401024224de9c7968f6bac65c8834",
+          "_type": "twoColumnRichText",
+          "backgroundColor": {
+            "_createdAt": "2025-03-28T19:48:15Z",
+            "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+            "_system": {
+              "base": {
+                "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+                "rev": "7VWAhJjM6fDIh2mauhtJEa"
+              }
+            },
+            "_type": "color",
+            "_updatedAt": "2025-09-03T17:57:51Z",
+            "contrastColor": "#010101",
+            "hex": "#FFFFFF",
+            "name": "White"
+          },
+          "column2": [
+            {
+              "_key": "2ca82fe51634",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "7bae5f969533",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "People and Machines, Inc., headquartered in the U.S., and its group companies (“PAM”, “we”, “us” and “our”) are committed to protecting your privacy. This Applicant Privacy Notice (\"Notice\") describes the privacy practices that applies to our collection, use and disclosure of personal information about candidates (“applicant”, \"you\" and \"your\") in connection with the recruitment and application processes for employment, contingent work, and/or internship opportunities with us when you submit personal information via any of our application portals or other recruitment mediums, whether online or off-line (collectively, the \"Sites\"), as well as how we use and share that information. Said Notice is being provided in compliance with applicable laws and may be subject to change from time-to-time as amended."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "2ae3e080ed04",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "de821892b628",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Part I: Collected Information"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "f5c42f35d95a",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "61cfd5c8391c",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Types of personal information collected"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "25673277e546",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "cc58f0e05bb0",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Personal information. We collect and process personal information in connection with your candidacy, including educational, work, employment background, contact information, preferences, qualifications, references, and career opportunities you submit an application for. Additional information such as your CV, resume, or transcripts, references, and compensation requests may also be collected."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "50799b5c30c6",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "0643bfff5a52",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Sensitive personal information"
+                },
+                {
+                  "_key": "c58c2c2dd553",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "."
+                },
+                {
+                  "_key": "b90190980d47",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " We may also collect certain types of personal information that is categorized as sensitive personal information. Often, this type of information is voluntarily provided by you and is not generally required or requested by PAM. Sensitive personal information includes an individual’s social security, driver’s license, state identification card, or passport number; an individual’s account log-in, financial account, debit card, or credit card number in combination with any required security or access code, password, or credentials allowing access to an account; information about racial or ethnic origin, religious or philosophical beliefs, or union membership; contents of mail, email, and text messages unless the business is the intended recipient of the communication; genetic data; biometric information for the purpose of uniquely identifying the individual; information collected and analyzed concerning an individual’s health; information collected and analyzed concerning an individual’s sex life or sexual orientation. It may also include information about an individual's criminal offences or convictions, as well as any other information deemed sensitive under applicable data protection laws."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "deba01f094fe",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "b5745231ac10",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We do not request sensitive personal information in connection with recruiting unless permitted or required by local law. Where required by applicable data protection or privacy law, we will obtain your consent to our use of your sensitive personal information including, where permitted by law, carrying out background and/or criminal checks to determine your suitability for an open position or opportunity at PAM."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "e4a58da4f72b",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "86797817f186",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Sources of collected information"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "fe9ad9232a97",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "7133df5549c2",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Provided through you"
+                },
+                {
+                  "_key": "045acaf5e238",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "."
+                },
+                {
+                  "_key": "2fb0cc2bb8c8",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " To process your application, we ask you to provide personal information. Although all information is provided on a voluntary basis, and you determine the extent of information you wish to provide to us, some baseline information may be necessary to complete an evaluation of your application. In the absence of certain information, our ability to consider your candidacy for employment may be impacted."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "aa3e20222f73",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "c42e96586df1",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Automatically collected"
+                },
+                {
+                  "_key": "002e3d7c3a1a",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "."
+                },
+                {
+                  "_key": "af9904fd3714",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " We may automatically collect certain information from you about your visit to our Sites using \"cookies\" and other similar tracking technologies."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "a663dc5f41d1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "f310daf019fc",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Third party information. We may obtain information about you from other sources to the extent permitted by applicable law, such as through your contact with us, including your interactions with us, or from third parties such as identity verification services and other websites on the Internet (subject to such third party’s privacy policies). Where relevant to your application, we may collect information from third parties who are lawfully entitled to share your information with us such as a background or employment check, and/or an employment or work reference. By authorizing us to have access to this information, you agree that we may collect, store and use this information in accordance with this Notice."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "d87a2a75c4cc",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "09f2089cf79f",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Part II: How We Use Your Information"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "dfa987aaea88",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "f8fba4554938",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Personal information is used for the following purposes unless restricted by applicable law:"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "4d236ed81091",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "f9f8d1a4d9d9",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Application Process. To process and evaluate your application, to assess and confirm your skills, qualifications and suitability for hiring, to make hiring decisions, to put together job offer and benefits packages, and to maintain accurate and up-to-date recruiting records."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "41ffbbdf766f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "279bc95715f7",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Communication. To communicate with you about job opportunities, vacancies, and application."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "5f2d5d2c9bb8",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e80852b6fbf8",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Recruiting. To run recruitment campaigns and manage and improve our recruiting and hiring processes."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "87e87914835f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "8bc71be59eba",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Background Checks. To conduct reference and background checks where required and/or permitted by applicable local law."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "20550526464f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "7a380882da52",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Compliance. To comply with corporate governance and legal and regulatory requirements, including equal opportunities monitoring. Some sensitive categories of personal information, such as information about health or medical conditions, is processed to comply with applicable legal obligations such as those in relation to candidates with disabilities and for health and safety purposes."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "3ab3aba9cbc0",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "7678079cd5b4",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "If you are hired, the information may be processed in connection with employment with us and as needed by corporate management."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "b1aa9388efb9",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "8a2e561f7535",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Part III: How We Disclose Your Information"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "07b40bd13db2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e2e91405aa1a",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Authorized access to your personal information is limited to those who need it in order to perform their duties and is only to be shared with third parties who have a legitimate purpose for accessing it. We may share your personal information with third parties as follows:"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "03ae7aeff9fd",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "995a2df01390",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Service providers. We may share your personal information internally and with service providers, vendors, agents and other third parties in connection with recruiting, employment, corporate governance, acquisitions and legal or regulatory requirements, including background checking services."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "d969767f5c03",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "2ee1c50b800b",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Affiliates. We may share your information with our subsidiaries and/or affiliates. Your information will only be shared in connection with recruitment, employment, or contingent work as described in this Notice. We may also obtain information about you from our affiliated companies."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "49723ae005ab",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "702e3b9f3103",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Vital interests. We may disclose information where we believe it necessary in order to protect the vital interests of any person."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "4094674e05f2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "c21d117f3101",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Mandatory Compliance. We may disclose information where we believe disclosure is necessary or required (i) by law or regulation, in order to comply with legal process or government requests (including in response to public authorities to meet equal opportunity laws, enterprise security or law enforcement requirements); or (ii) to exercise, establish or defend our legal rights."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "5e290d63bd2d",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "be4f1e093129",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Business transfers. We may share or transfer your information in connection with any merger, sale, financing, acquisition, dissolution, corporate reorganization, or similar event."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "b86604a0204f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "890c8b460527",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Your consent. We may disclose your personal information for any purpose with your consent."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "0917907c4abb",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ef5af67746ee",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Part IV: Your Privacy Rights"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "4ff1658bf5f4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "d9e674e401f7",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Residents of some territories (such as the United Kingdom or California) may be afforded additional privacy rights by applicable law."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "848a32cce167",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "041a5f6d8a89",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Your rights may include:"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "9aabf2d00364",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "2cf940178852",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Access. You may ask us to confirm whether we are processing your personal information, provide you with details about such processing (if any), and, in some limited circumstances, give you a copy of your personal information."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "cacf5d48853f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "348c9acb4f94",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Deletion. You may ask us to delete the personal information that we hold about you."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "2f6905369109",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "8eb1b79586ec",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Correction. You may ask us to correct any inaccurate or incomplete personal information that we hold about you."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "595ac15e9e91",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "3877cbc8acc3",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Objection to processing. You may request that we stop processing your personal information for specific purposes including marketing and profiling, except where limited by law."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "c776dd133c09",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "07f2588fabc9",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Restriction of processing. You may request that we restrict the processing of your personal information in certain circumstances, including when the personal information about you is not accurate or lawfully held."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "e62582bb3232",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "03c74b6af1a7",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Appeal. You may have the right to appeal a decision we make regarding the exercise of your privacy rights."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "b3870c87e94b",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a574744e0dc8",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Lodge a complaint. You may have the right to lodge a complaint with your national Data Protection Authority or equivalent regulatory body."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "4b021a84934f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "6448856382b1",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Automated decision-making. We do not employ solely automated decision making that results in automated decisions being taken. Should PAM adopt automated decision making that may impact you, we will provide notice and the right to contest the decision that was made and to request a human review of the decision."
+                }
+              ],
+              "level": 1,
+              "listItem": "bullet",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "04c4492304cc",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "9de90ed61856",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "These rights are not absolute and are subject to conditions or limitations as specified by applicable law. If you would like to exercise any of the above rights, you can submit a request to "
+                },
+                {
+                  "_key": "f2e4b5c749f1",
+                  "_type": "span",
+                  "marks": [
+                    "6fffa7d95fd2"
+                  ],
+                  "text": "legal@peopleandmachines.com"
+                },
+                {
+                  "_key": "43ed125babee",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " (please reference this Notice in your request). We will process your request in accordance with relevant privacy and data protection laws. To protect your privacy and security, we may take steps to verify your identity before complying with the request."
+                }
+              ],
+              "markDefs": [
+                {
+                  "_key": "6fffa7d95fd2",
+                  "_type": "link",
+                  "href": "mailto:legal@peopleandmachines.com"
+                }
+              ],
+              "style": "normal"
+            },
+            {
+              "_key": "a83ff8da4441",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "311877aab91a",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Part V: Security and Confidentiality"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "3e1eef9eb69e",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "3a7a96f72e16",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We maintain, and require our service providers to maintain, reasonable and appropriate measures to protect the security and confidentiality of any personal information we process. These measures include, but are not limited to, physical access controls, encryption, internet firewalls, intrusion detection, and network monitoring. PAM staff who may have access to personal information are required to keep that information confidential."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "f3075c2c3700",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "94392673b321",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Part VI: International Transfers"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "8364b7a3f2fc",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "66933cf82bb9",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Personal information, including personal information collected from or about you, may be transferred, stored, and processed by us and our service providers, partners, and affiliates in countries other than where your personal information was collected and other than where you reside, including countries whose data protection laws may be different than the laws of your country. We will protect your personal information in accordance with this Notice wherever it is processed and will take appropriate steps to protect your personal information in accordance with applicable laws."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "beb97ad3ae53",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "9a014bc1c4e4",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "For transfers of personal information from the United Kingdom to our subsidiaries or affiliates located outside of the UK, we have adopted the Standard Contractual Clauses issued by the UK’s Information Commissioner’s Office."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "2ab71860efd1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "87403352dd5b",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Part VII: Deletion and Retention"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "0740acbeed9e",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "70401a1d16ae",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We will retain personal information where we have a justifiable business need to do so and/or as long as it is needed to fulfill the purposes outlined in this Notice, unless a longer retention period is required or permitted by law. Our retention schedule is based on a combination of factors including relevant laws, regulatory requirements, legal guidance, the amount, nature, and sensitivity of the personal information, and operational efficiencies. We may also retain your information in accordance with applicable law to consider you for other job opportunities unless you have told us that you do not wish us to retain your information for such purposes. To the extent permitted or required by law, we may delete data at any time with or without prior notice."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "3b36c570c565",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a56f70ca4246",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymize it. If this is not possible due to technical reasons, we will securely store your personal information and implement appropriate measures to prevent any further processing until deletion is possible."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "ac9233de8910",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e57794887b12",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Part VIII: Additional Notices and Disclosures for Certain Locations"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "b0693339d962",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "37f53838a3cc",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "California. Part XI sets forth our disclosure obligations under California law and provides further information about privacy rights for California residents."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "c89fff73a837",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "f91220658955",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "United Kingdom: Legal Basis for Processing Personal Information. Our legal basis for collecting and using the personal information described above is dependent on the personal information being collected and the specific context in which it is collected. We will normally collect personal information if the collection is in our legitimate interests and does not infringe on your data protection interests or fundamental rights and freedoms, or if we have your consent. See Part II, ‘How We Use Your Information’, for more details regarding the purposes for which we process your personal information. To process your personal information for such purposes, we typically rely on our legitimate interests in recruiting and assessing applicants; in providing information and resources to prospective employees, workers, and interns; in promoting PAM to applicants; and in improving the functionality, effectiveness, and security of our recruitment resources and processes. As applicable, we may also rely on your consent, or such processing that may be necessary for the performance of a contract."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "4a2b8b8583f0",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "3b4360925e5e",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Part IX: Other Information"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "77785241d117",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "63dae8864aed",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "External links and social media features. Our online Sites may provide links to or the ability to connect with third-party websites, services, social networks, applications, or social media. Visiting those sites or clicking on certain links may allow the third party to collect information about you. The personal information that you share with third parties is not covered by this Notice and instead, will be subject to the privacy terms of use of the third party, if any. We explicitly disclaim any responsibility for any collection, retention, sharing, or sale of personal information you choose to share with third parties."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "8f73c946462d",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "9b8dcfab4f8b",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Changes to this Notice. We may review and update this Notice periodically from time-to-time to address changing legal, technical, and/or business developments. If material changes to this Notice are made, we will take appropriate measures to inform you of said changes to the extent required by law."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "431e77f6bb87",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a6028abfc9d8",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Your responsibilities. You are responsible for the information you provide or make available and it is expected that all information you choose to share is honest, truthful, accurate, and not misleading in any way. We require that any information you provide is not obscene, defamatory, or infringing on any rights of any third party; does not contain malicious code; and is not otherwise legally actionable. In the instance you wish to provide any personal information of another person, including a personal or professional reference, you are responsible for providing them with any mandatory notices required by law and obtaining any consents necessary for us to collect and use that information before you provide their personal information to us. Once provided, such personal information shall be subject to the terms and conditions of this Notice."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "d46ca319a3b4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "0a0a5b34fda2",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Part X: How to Contact Us"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "a4590136b9e2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "262a0658c3cb",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "If you have any questions or concerns regarding this Privacy Notice, you may submit a request to "
+                },
+                {
+                  "_key": "f54be72cd5de",
+                  "_type": "span",
+                  "marks": [
+                    "841ceb840d52"
+                  ],
+                  "text": "legal@peopleandmachines.com"
+                },
+                {
+                  "_key": "2e46893cbe3b",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " or by mail to: Attention - Legal, 1400 PAM, Costa Mesa, California, 92626, USA. Please reference this Notice in your communication."
+                }
+              ],
+              "markDefs": [
+                {
+                  "_key": "841ceb840d52",
+                  "_type": "link",
+                  "href": "mailto:legal@peopleandmachines.com"
+                }
+              ],
+              "style": "normal"
+            },
+            {
+              "_key": "97bb04c55249",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "819cf0e06ca3",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Part XI: California Privacy Rights"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "46e43e9fc884",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "147451ef2884",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "This Part sets forth additional disclosures pursuant to California law, including the California Consumer Privacy Act of 2018 as amended (“CCPA”) and the California Civil Code section 1798.83. This section provides details regarding the information defined under applicable California law as ‘personal information’ of applicants who are California residents. All references to ‘personal information’ include ‘sensitive personal information’, as defined by applicable California law, unless otherwise noted."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "1911fa1df5bc",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "07cb5a0691ff",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": ""
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "5309afa4cd4a",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "6c1a5a5f6046",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "1. Categories of personal information collected and purposes for collection and use"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "db2b24629979",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "62f6486cb8a1",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "In the preceding 12 months, we have collected the following categories of personal information for the following purposes:"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "e5a0473ca6a6",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "d4039221d99e",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Category of Personal Information"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "819ae626798a",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "4286190b75a8",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Purpose of Collection and/or Use"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "134376fd4d26",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "68a46d97497a",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Identifiers such as a real name, alias, postal address, unique personal identifier, online identifier, Internet Protocol address, email address, account name, social security number, driver’s license number, passport number, state identification card number, insurance policy number, education, employment, employment history, bank account number, credit card number, debit card number, or any other financial information, medical information, or health insurance information, or other similar identifiers."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "447baea7b57b",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "60c9a7220416",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Application Process; Recruiting; Background Checks; Compliance"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "eb6c42064ef8",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ebcf58697f41",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Characteristics of protected classifications under California or federal law"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "b2a384d65e80",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a5e5c9aeb063",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Application Process; Recruiting; Background Checks; Compliance"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "34c478024f11",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "22323d28e078",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Commercial information, including records of personal property, products or services purchased, obtained, or considered, or other purchasing or consuming histories or tendencies."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "97cd1137c8d5",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a23ac5ac699f",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Recruiting"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "9b53250c6c3c",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "b1d23883e330",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Internet or other electronic network activity information"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "ba5cbb507374",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "da9373ed1f9d",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Recruiting"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "60aca30a0d7f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "77d824f41a34",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Geolocation data"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "3ff70799622e",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ec9ce7bd5412",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Recruiting"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "cd5bac25a924",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "109b71a0c34b",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Audio,\telectronic, visual, thermal and similar information"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "d7aeeabb2d4d",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "74df3852ab00",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Application Process"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "88c237c626a2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "d813540b0c21",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Professional or employment- related information"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "d513bdc4bcf9",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "725c2a6ada85",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Application Process; Recruiting; Background Checks; Compliance"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "329ca7c48ac8",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "52145eebaba9",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Education information"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "b217ecc5afe0",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "0b9473f01f00",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Application Process; Recruiting; Background Checks; Compliance"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "9f49fa5a62ff",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "bfd4adb08c29",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Inferences drawn from the any of the above to create a profile about a consumer reflecting the consumer’s preferences, characteristics, psychological trends, predispositions, behavior, attitudes, intelligence, abilities, and aptitudes"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "34d88a4e7017",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "bc51db28769b",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Application Process; Recruiting; Compliance"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "4aae615028c2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "f47632b0f7ae",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "\n"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "3ba697393576",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "b13137ecac32",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Category of Sensitive Personal Information"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "6d3ae7bde98f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "bfaed38b8a48",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Purposes of Collection and/or Use"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "2ef6ee30a315",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "4a6d4e0c7df8",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Personal information with identifying information such as social security, driver’s license, state identification card, or passport number."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "95d5cbace8a1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "917d026298ee",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Application Process; Recruiting; Background Checks; Compliance"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "e8ccdce9190c",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e8a86417c01c",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Personal information about account credentials including account log-in, financial account, debit card, or credit card number in combination with any required security or access code, password, or credentials allowing access to an account."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "7bdf3496085e",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "97e91a2b543f",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Recruiting"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "1e77fadf684a",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a3765f69e97a",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Personal information revealing a precise geolocation."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "8407ca481c24",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "cc841485775b",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Recruiting"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "d0fe585b1f45",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "f5b9de52afc3",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Personal information that reveals a consumer’s racial or ethnic origin or religious beliefs"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "fdd79f1d5428",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "6555633718bc",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Application Process; Recruiting; Background Checks; Compliance"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "ea4b2b388bf4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "63a4647a49b0",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The contents of a consumer’s mail, email, and text messages unless the business is the intended recipient of the communication."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "e85fb348b14f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "9be218a483f2",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "n/a"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "4a7d824429ec",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a5b55d75c040",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "For further information about these purposes see above at Part II: How We Use Your Information."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "8424134e7d72",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "7e9820dd4531",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": ""
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "3d408bcf62db",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "74caa7e0b7d2",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "2. Personal information sources"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "06a6b3659240",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "bdb4a910d2f3",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "With respect to each category above, your personal information is generally collected from you and/or from third parties except that internet or other electronic network activity information and IP address are collected automatically. See Part I: Collected information; Sources of information."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "8a91f270404e",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "4234078eaa46",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": ""
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "a47b1b0e97b0",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "b569118decec",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "3. Retention of personal information"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "58d3cac88da6",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "01e30fb3072a",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "With respect to all categories of personal information, see Part VII: Deletion and Retention. If we de-identify or anonymize your personal information, we may maintain it in anonymized form and not attempt to re-associate the information with you except to test our de-identification procedures."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "5d4be4535160",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "3d038baad74b",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": ""
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "25a2cb82a16c",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "d5c918ba55d1",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "4. Disclosure of personal information"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "39a1aef52903",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "97aafe054a83",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "With respect to all categories of information, we may disclose, and have disclosed in the preceding 12 months, personal information to our affiliates and to vendors, consultants, service providers, and agents for operational business purposes such as to enable vendors to perform services on our behalf, to coordinate efforts among PAM entities, or to facilitate recruiting efforts. See Part III: How We Disclose Your Information."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "531c22f0d034",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "62bac77be2db",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": ""
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "f855037e9cbe",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "3b970eb85801",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "5. Personal information sold or shared"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "442dbb92dbe0",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "765a4fd5c792",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We do not sell or share personal information for monetary consideration. To the extent the use of cookies or similar tracking technologies may be characterized as “selling” or “sharing” personal information, the following categories of personal information for recruiting or marketing purposes such as to serve advertisements, to analyze the success of recruiting campaigns, or to understand the use of our websites, and such receiving entities may use the personal information for their own purposes, such as to improve their ability to target advertisements: online/cookie identifier, internet protocol address, website activity, downloads of files offered online, operating system details."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "304294558be9",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "acbd6971509f",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": ""
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "7b2977f56798",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "5260c8eba0d2",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "6. Your rights under the CCPA"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "86bd23b8764e",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e379d93523ba",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Under the CCPA, you may have the following rights, subject to certain conditions or limitations:"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "e55c2e3edbc4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e57ef1aa4b56",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Right to Know (Collection). You have the right to request that we disclose to you the categories and specific pieces of personal information we have collected about you."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "3c7fe12562f8",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ab8594a39389",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Right to Know (Collection and Disclosure). You have the right to request that we disclose certain information about how we have handled your personal information, including the:"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "8dd925afde66",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "7b02d8d828ae",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "categories of personal information collected about you (see above);"
+                }
+              ],
+              "level": 1,
+              "listItem": "number",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "101fc21dbd24",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "cf5a2edc2dad",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "categories of sources from which we collected your personal information (see above);"
+                }
+              ],
+              "level": 1,
+              "listItem": "number",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "be045baa6bfc",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "9270c0d7d72b",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "business and/or commercial purposes for collecting, selling, sharing and/or disclosing your personal information (see above);"
+                }
+              ],
+              "level": 1,
+              "listItem": "number",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "8e858bac3ebd",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "98c17808b893",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "categories of third parties to/with whom your personal information has been disclosed, including for a business purpose (see above);"
+                }
+              ],
+              "level": 1,
+              "listItem": "number",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "031d37b675be",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "2f0e93118771",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "categories of third parties to/with whom your personal information has been sold or shared (see above); and"
+                }
+              ],
+              "level": 1,
+              "listItem": "number",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "3dc1c674e3dc",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "fc2adcb402a6",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "the specific pieces of personal information collected about you."
+                }
+              ],
+              "level": 1,
+              "listItem": "number",
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "5b26213dd6b4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "469179303b2a",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Access and Portability. You have the right to obtain a list of categories and a copy of the personal information collected about you, in a portable and (if technically feasible) readily usable format."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "e9b026696914",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "d3b816eaab07",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Deletion. You have the right to request the deletion of your personal information we have collected from you. This right may be subject to certain conditions and limitations under the law."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "857ded818f3e",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "80f456858894",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Correction. You have the right to request the correction of your personal information that we maintain."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "2f4c0335cf1f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "c5af46557b2a",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Right to Opt-Out of Selling or Sharing. We do not sell or share personal information for monetary consideration. Some uses of “cookies” and similar tracking technologies may be characterized as “selling” or “sharing” personal information. You have the right to opt-out of such “selling” or “sharing” of your personal information by going to the cookie settings of your internet browser and turning off “cookies.”"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "cbc85486d798",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "1768ed611943",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Right to Limit the Use of Sensitive Personal Information. We do not collect or process sensitive personal information for the purpose of inferring characteristics about you. Moreover, we do not use or disclose sensitive personal information unless permitted by applicable law. Such permitted purposes include the performance of services reasonably expected by an average applicant who requests those services; to prevent, detect and investigate security incidents; to resist malicious, deceptive, fraudulent or illegal actions directed at us; to ensure the physical safety of natural persons; short-term, transient uses such as non-personalized context-based advertising; to verify, maintain or improve the quality of a service; and purposes that do not infer characteristics about the applicant."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "d3779ffcc7ae",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "f9237031584e",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Right to be Free from Discrimination. We will not unlawfully discriminate against you for exercising your rights under the CCPA."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "b6f4e78e3d31",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e29894d808d0",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": ""
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "296e52e5c596",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "04f769ba23f4",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "7. Exercising Your Rights"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "75dfefc27b42",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "60ffb60be122",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "To exercise your rights as set out above, please contact us by you may submit a request to "
+                },
+                {
+                  "_key": "bfaa7c8973b3",
+                  "_type": "span",
+                  "marks": [
+                    "cd988532ae38"
+                  ],
+                  "text": "legal@peopleandmachines.com"
+                },
+                {
+                  "_key": "b7fc46cfd31f",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " or by mail to: Attention - Legal, 1400 PAM, Costa Mesa, California, 92626, USA. Please reference this Notice in your communication."
+                }
+              ],
+              "markDefs": [
+                {
+                  "_key": "cd988532ae38",
+                  "_type": "link",
+                  "href": "mailto:legal@peopleandmachines.com"
+                }
+              ],
+              "style": "normal"
+            },
+            {
+              "_key": "4a809302e43d",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "64223a6d08ba",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Depending on the sensitivity of your request, you may be required to provide additional information to verify your identity and request before further action is taken. If your request is for access to your personal data, we will confirm your email and one or more additional pieces of information provided in your request to verify against information already in our possession, such as name and state or country of residence. If we are unable to confirm that the data provided in your request matches our records, we will ask for additional information to verify your identity."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "dfba4520aef2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "fb975888aa7c",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Your authorized agent may make a request on your behalf. We will consider any evidence the agent submits to demonstrate that you gave the agent signed permission to submit the request. We may email you to confirm that the agent is indeed acting on your behalf."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "columnRatio": "ratio-5-7"
+        }
+      ]
+    },
+    {
+      "_key": "440cc29bbdc9",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "lg"
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "applicant-privacy-notice"
+  },
+  "title": "Applicant Privacy Notice",
+  "path": "applicant-privacy-notice"
+}

@@ -1,0 +1,1157 @@
+{
+  "_createdAt": "2025-04-10T23:42:37Z",
+  "_id": "f32705a1-28ae-463b-95db-399bb95c12b2",
+  "_rev": "uKUSe7ggQXp6fRmiIomOGJ",
+  "_system": {
+    "base": {
+      "id": "f32705a1-28ae-463b-95db-399bb95c12b2",
+      "rev": "qwwJBTovf5QTFC2kfUrrD3"
+    }
+  },
+  "_type": "page",
+  "_updatedAt": "2026-01-27T00:48:45Z",
+  "category": "company",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "3e91267af247",
+      "_type": "careerHero",
+      "colorPair": {
+        "_createdAt": "2025-04-24T09:57:44Z",
+        "_id": "31449b28-89ac-4c91-98d3-911a7688e422",
+        "_rev": "3h6Aq9HwJKloB0447GtDIQ",
+        "_type": "colorPair",
+        "_updatedAt": "2025-05-08T03:43:38Z",
+        "background": {
+          "_createdAt": "2025-03-28T19:57:45Z",
+          "_id": "312278d0-9291-4102-932f-2fbe38d107f5",
+          "_rev": "x8r7rwnZNJLuzU8uziaQjt",
+          "_system": {
+            "base": {
+              "id": "312278d0-9291-4102-932f-2fbe38d107f5",
+              "rev": "3h6Aq9HwJKloB0447GtDIQ"
+            }
+          },
+          "_type": "color",
+          "_updatedAt": "2025-06-18T01:03:01Z",
+          "contrastColor": "#FFFFFF",
+          "hex": "#505544",
+          "name": "Green"
+        },
+        "foreground": {
+          "_createdAt": "2025-03-28T19:48:15Z",
+          "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+          "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+          "_system": {
+            "base": {
+              "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+              "rev": "7VWAhJjM6fDIh2mauhtJEa"
+            }
+          },
+          "_type": "color",
+          "_updatedAt": "2025-09-03T17:57:51Z",
+          "contrastColor": "#010101",
+          "hex": "#FFFFFF",
+          "name": "White"
+        },
+        "name": "Green + White"
+      },
+      "headline": [
+        {
+          "_key": "d8fd3c60f287",
+          "_type": "internalLink",
+          "reference": {
+            "_id": "a3b29cea-a8b8-48f6-9786-be1c5301515a",
+            "language": null,
+            "parent": null,
+            "slug": {
+              "_type": "slug",
+              "current": "open-roles"
+            },
+            "title": "Open Roles"
+          },
+          "searchQuery": "search=skillbridge",
+          "targetBlank": false,
+          "text": "Explore Open Roles",
+          "type": "secondary"
+        }
+      ],
+      "image": {
+        "_type": "imageWithMeta",
+        "asset": {
+          "_createdAt": "2025-06-09T21:38:35Z",
+          "_id": "image-79672970cc2b210a7e39a20518c6ccc438bd771c-1200x673-png",
+          "_rev": "JbcYEUlxq1VrWXe8kX4bIz",
+          "_type": "sanity.imageAsset",
+          "_updatedAt": "2025-06-09T21:38:35Z",
+          "assetId": "79672970cc2b210a7e39a20518c6ccc438bd771c",
+          "extension": "png",
+          "metadata": {
+            "_type": "sanity.imageMetadata",
+            "dimensions": {
+              "_type": "sanity.imageDimensions",
+              "aspectRatio": 1.7830609212481427,
+              "height": 673,
+              "width": 1200
+            },
+            "hasAlpha": false,
+            "isOpaque": true,
+            "palette": {
+              "_type": "sanity.imagePalette",
+              "darkMuted": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#4c2c3a",
+                "foreground": "#fff",
+                "population": 0.01,
+                "title": "#fff"
+              },
+              "darkVibrant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#55462e",
+                "foreground": "#fff",
+                "population": 0,
+                "title": "#fff"
+              },
+              "dominant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#ccbca2",
+                "foreground": "#000",
+                "population": 1.92,
+                "title": "#fff"
+              },
+              "lightMuted": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#ccbca2",
+                "foreground": "#000",
+                "population": 1.92,
+                "title": "#fff"
+              },
+              "lightVibrant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#d0c1a9",
+                "foreground": "#000",
+                "population": 0,
+                "title": "#fff"
+              },
+              "muted": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#6a7b94",
+                "foreground": "#fff",
+                "population": 1.87,
+                "title": "#fff"
+              },
+              "vibrant": {
+                "_type": "sanity.imagePaletteSwatch",
+                "background": "#a4885a",
+                "foreground": "#fff",
+                "population": 0,
+                "title": "#fff"
+              }
+            }
+          },
+          "mimeType": "image/png",
+          "originalFilename": "Skillbridge-Masthead.png",
+          "path": "images/61nocsj5/production/79672970cc2b210a7e39a20518c6ccc438bd771c-1200x673.png",
+          "sha1hash": "79672970cc2b210a7e39a20518c6ccc438bd771c",
+          "size": 565584,
+          "uploadId": "ymWAqpMEE31dYwS0jyGZ5HCPxFRbvrvq",
+          "url": "https://cdn.sanity.io/images/61nocsj5/production/79672970cc2b210a7e39a20518c6ccc438bd771c-1200x673.png"
+        }
+      },
+      "shortTitle": "SkillBridge",
+      "title": "SkillBridge Program\nat PAM"
+    },
+    {
+      "_key": "091d25c31a2e",
+      "_type": "headlineSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:57:45Z",
+        "_id": "312278d0-9291-4102-932f-2fbe38d107f5",
+        "_rev": "x8r7rwnZNJLuzU8uziaQjt",
+        "_system": {
+          "base": {
+            "id": "312278d0-9291-4102-932f-2fbe38d107f5",
+            "rev": "3h6Aq9HwJKloB0447GtDIQ"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-06-18T01:03:01Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#505544",
+        "name": "Green"
+      },
+      "body": "At PAM, the internship typically spans 3-4 months and offers a unique experience compared to our summer intern program, with flexible start dates available year-round. Despite the varied start times, SkillBridge interns undergo both a midpoint and final evaluation to gauge their performance and potential for a full time offer. ",
+      "cta": [
+        {
+          "_key": "01a6e023de16",
+          "_type": "actionButton",
+          "actionType": "openForm",
+          "buttonText": "Join Our Talent Community",
+          "formId": {
+            "_type": "slug",
+            "current": "UHJvamVjdDoxMTU4MjM4"
+          }
+        }
+      ],
+      "headline": "The DOD SkillBridge program allows transitioning service members to gain civilian work experience through an internship in their last 180 days of service.",
+      "subheadline": "WORK WITH US"
+    },
+    {
+      "_key": "3c46ba14ed36",
+      "_type": "quoteCarouselSlice",
+      "items": [
+        {
+          "_key": "ea8d449bc9a4",
+          "author": "Miguel Verdugo",
+          "quote": "PAM allowed me to take my experiences with the Marine Corps and apply it to the professional world. PAM provided me with the opportunities and support needed to succeed in my position and build confidence outside of the military. ",
+          "role": "IT Technician"
+        },
+        {
+          "_key": "284cf426e37db05ebb5ff8f768b70f72",
+          "author": "Josh Chisholm",
+          "quote": "PAM allowed me to test if their unique culture was a fit and it allowed me to upskill as someone coming from a technical background in the military. I was able to lean on my military leadership experience but branch into a new technical field.\n",
+          "role": "Senior Manager"
+        },
+        {
+          "_key": "299b59c71d96",
+          "author": "Kristen Hansmann",
+          "quote": "I chose to peruse a Skillbridge with PAM because it allowed me to carry on my passion for supporting the warfighter with technical capabilities overseas. My experience in this role allowed me to explore greater opportunities outside of the military, live in a location I loved, and learn from talented engineers who also wanted to support the mission. It's incredible to see and be apart of the speed at which PAM can create, build and field enterprise software products to our service members.",
+          "role": "Technical Program Manager"
+        }
+      ],
+      "title": "SkillBridge at PAM"
+    },
+    {
+      "_key": "fead15004212",
+      "_type": "productQualitiesSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:48:15Z",
+        "_id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+        "_rev": "MK4UQb9SBoTA5h6iomzyZA",
+        "_system": {
+          "base": {
+            "id": "4ef72091-a5e5-4392-b0bb-30764a72ee0f",
+            "rev": "7VWAhJjM6fDIh2mauhtJEa"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-09-03T17:57:51Z",
+        "contrastColor": "#010101",
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "cardColor": {
+        "_createdAt": "2025-03-28T19:58:46Z",
+        "_id": "d2fa5ff3-9533-4568-8a11-b0df29ce9962",
+        "_rev": "x8r7rwnZNJLuzU8uziac7x",
+        "_system": {
+          "base": {
+            "id": "d2fa5ff3-9533-4568-8a11-b0df29ce9962",
+            "rev": "3h6Aq9HwJKloB0447GtDIQ"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-06-18T01:04:31Z",
+        "contrastColor": "#010101",
+        "hex": "#B0B0A9",
+        "name": "Medium Gray"
+      },
+      "qualities": [
+        {
+          "_key": "af94d8a53b42",
+          "_type": "productQuality",
+          "description": "Our SkillBridge talent is dedicated to tackling high-impact projects that contribute to our mission of saving lives and safeguarding the brave service members who selflessly defend the United States and our allies.",
+          "media": [
+            {
+              "_key": "22b9fa6522f6",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-09T21:41:37Z",
+                "_id": "image-9c5b1a92eb25eb7df2594c6caeca2deaef98b362-1920x1074-png",
+                "_rev": "OfeDqxQQkARMecYYhAq7uJ",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-09T21:41:37Z",
+                "assetId": "9c5b1a92eb25eb7df2594c6caeca2deaef98b362",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.7877094972067038,
+                    "height": 1074,
+                    "width": 1920
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#795744",
+                      "foreground": "#fff",
+                      "population": 0.11,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#6f330e",
+                      "foreground": "#fff",
+                      "population": 5.54,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#9c846c",
+                      "foreground": "#fff",
+                      "population": 6.58,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#cebfaa",
+                      "foreground": "#000",
+                      "population": 0.05,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#cc8a4f",
+                      "foreground": "#000",
+                      "population": 2.12,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#9c846c",
+                      "foreground": "#fff",
+                      "population": 6.58,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#a45d20",
+                      "foreground": "#fff",
+                      "population": 5.4,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "1.png",
+                "path": "images/61nocsj5/production/9c5b1a92eb25eb7df2594c6caeca2deaef98b362-1920x1074.png",
+                "sha1hash": "9c5b1a92eb25eb7df2594c6caeca2deaef98b362",
+                "size": 1391519,
+                "uploadId": "vZqnjUdnrXndv3j1cTe8CWI6FmAmQLWP",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/9c5b1a92eb25eb7df2594c6caeca2deaef98b362-1920x1074.png"
+              }
+            }
+          ],
+          "title": "Real World Impact"
+        },
+        {
+          "_key": "3c49c8ed10f6",
+          "_type": "productQuality",
+          "description": "Service members have the opportunity to acquire valuable work experience and may transition to full-time employment based on their performance and the operational requirements of the business.",
+          "media": [
+            {
+              "_key": "c9ba52278f96",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-09T21:41:56Z",
+                "_id": "image-97ef87c1646e604d3565fc6eb218bb4a0a984dd2-1920x1080-jpg",
+                "_rev": "JbcYEUlxq1VrWXe8kX4myH",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-09T21:41:56Z",
+                "assetId": "97ef87c1646e604d3565fc6eb218bb4a0a984dd2",
+                "extension": "jpg",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.7777777777777777,
+                    "height": 1080,
+                    "width": 1920
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#5f4b3f",
+                      "foreground": "#fff",
+                      "population": 6.08,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#231909",
+                      "foreground": "#fff",
+                      "population": 0.98,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#5f4b3f",
+                      "foreground": "#fff",
+                      "population": 6.08,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#ccc1b5",
+                      "foreground": "#000",
+                      "population": 4.49,
+                      "title": "#fff"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#dec8a8",
+                      "foreground": "#000",
+                      "population": 0.24,
+                      "title": "#000"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#958269",
+                      "foreground": "#fff",
+                      "population": 5.66,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#394da5",
+                      "foreground": "#fff",
+                      "population": 0.05,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/jpeg",
+                "originalFilename": "2.jpg",
+                "path": "images/61nocsj5/production/97ef87c1646e604d3565fc6eb218bb4a0a984dd2-1920x1080.jpg",
+                "sha1hash": "97ef87c1646e604d3565fc6eb218bb4a0a984dd2",
+                "size": 745121,
+                "uploadId": "NELdSwDRNsOAAhXyvBmiDjQ4gpZa01dA",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/97ef87c1646e604d3565fc6eb218bb4a0a984dd2-1920x1080.jpg"
+              }
+            }
+          ],
+          "title": "Opportunity for Full-Time Employment"
+        },
+        {
+          "_key": "0aad3b125c55",
+          "_type": "productQuality",
+          "description": "Our team offers invaluable guidance to service members during their tenure at PAM, equipping them with essential training and knowledge.",
+          "media": [
+            {
+              "_key": "9a7b3ba79166",
+              "_type": "imageWithMeta",
+              "asset": {
+                "_createdAt": "2025-06-09T21:42:09Z",
+                "_id": "image-0aa9daddc6baaa30cce8d27cdc495fc5187029cb-1920x1069-png",
+                "_rev": "JbcYEUlxq1VrWXe8kX4nCb",
+                "_type": "sanity.imageAsset",
+                "_updatedAt": "2025-06-09T21:42:09Z",
+                "assetId": "0aa9daddc6baaa30cce8d27cdc495fc5187029cb",
+                "extension": "png",
+                "metadata": {
+                  "_type": "sanity.imageMetadata",
+                  "dimensions": {
+                    "_type": "sanity.imageDimensions",
+                    "aspectRatio": 1.7960710944808231,
+                    "height": 1069,
+                    "width": 1920
+                  },
+                  "hasAlpha": false,
+                  "isOpaque": true,
+                  "palette": {
+                    "_type": "sanity.imagePalette",
+                    "darkMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#5d3346",
+                      "foreground": "#fff",
+                      "population": 0.12,
+                      "title": "#fff"
+                    },
+                    "darkVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#5c2c34",
+                      "foreground": "#fff",
+                      "population": 0,
+                      "title": "#fff"
+                    },
+                    "dominant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#65777f",
+                      "foreground": "#fff",
+                      "population": 7.85,
+                      "title": "#fff"
+                    },
+                    "lightMuted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#c1c9d9",
+                      "foreground": "#000",
+                      "population": 0.76,
+                      "title": "#000"
+                    },
+                    "lightVibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#e77799",
+                      "foreground": "#000",
+                      "population": 0.07,
+                      "title": "#fff"
+                    },
+                    "muted": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#65777f",
+                      "foreground": "#fff",
+                      "population": 7.85,
+                      "title": "#fff"
+                    },
+                    "vibrant": {
+                      "_type": "sanity.imagePaletteSwatch",
+                      "background": "#b44c6d",
+                      "foreground": "#fff",
+                      "population": 0.01,
+                      "title": "#fff"
+                    }
+                  }
+                },
+                "mimeType": "image/png",
+                "originalFilename": "3.png",
+                "path": "images/61nocsj5/production/0aa9daddc6baaa30cce8d27cdc495fc5187029cb-1920x1069.png",
+                "sha1hash": "0aa9daddc6baaa30cce8d27cdc495fc5187029cb",
+                "size": 1263405,
+                "uploadId": "T00zip0tmdYM9EUPNpJV1EZz7MeUbE5Y",
+                "url": "https://cdn.sanity.io/images/61nocsj5/production/0aa9daddc6baaa30cce8d27cdc495fc5187029cb-1920x1069.png"
+              }
+            }
+          ],
+          "title": "Mentorship"
+        }
+      ],
+      "title": "Opportunities"
+    },
+    {
+      "_key": "1553bec5b798",
+      "_type": "formSlice",
+      "backgroundColor": {
+        "_createdAt": "2025-03-28T19:47:50Z",
+        "_id": "0970ba10-788c-4613-b319-39009fd75a2a",
+        "_rev": "x4JZRaOP1yDdtde0FAtHLw",
+        "_system": {
+          "base": {
+            "id": "0970ba10-788c-4613-b319-39009fd75a2a",
+            "rev": "g3LktQjILKhofqwxYxP0ke"
+          }
+        },
+        "_type": "color",
+        "_updatedAt": "2025-10-30T20:54:28Z",
+        "contrastColor": "#FFFFFF",
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "form": {
+        "_type": "standardForm",
+        "confirmationText": "Thank you. Your information has been received successfully.",
+        "confirmationTitle": "Submitted",
+        "formEndpoint": "https://56qlv7ce5mevxwqkcswysspzqm0hheap.lambda-url.us-west-2.on.aws/",
+        "formError": "Something went wrong. Please review and resubmit.",
+        "formLayout": "standard",
+        "inputsList": [
+          {
+            "_key": "39f9a2dc85fd",
+            "_type": "inputsListItem",
+            "errorMessage": "This field is required.",
+            "id": "first_name",
+            "inputType": "textField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "d68c2925788e",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "c6f6ee158e09",
+                    "_type": "span",
+                    "text": "First Name"
+                  }
+                ],
+                "style": "normal"
+              }
+            ],
+            "placeholder": "Your first name",
+            "textType": "text"
+          },
+          {
+            "_key": "133123b8f46e",
+            "_type": "inputsListItem",
+            "errorMessage": "This field is required.",
+            "id": "last_name",
+            "inputType": "textField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "2fe53df6d790",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "110110ee0af8",
+                    "_type": "span",
+                    "text": "Last Name"
+                  }
+                ],
+                "style": "normal"
+              }
+            ],
+            "placeholder": "Your last name",
+            "textType": "text"
+          },
+          {
+            "_key": "7600c9a5f739",
+            "_type": "inputsListItem",
+            "errorMessage": "This field is required.",
+            "id": "email",
+            "inputType": "textField",
+            "isEmail": true,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "8fa617e8346a",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "1422d13dc705",
+                    "_type": "span",
+                    "text": "Email Address"
+                  }
+                ],
+                "style": "normal"
+              }
+            ],
+            "placeholder": "name@domain.com",
+            "textType": "email"
+          },
+          {
+            "_key": "d71154a3e8f1",
+            "_type": "inputsListItem",
+            "buttonText": "Upload Resume",
+            "errorMessage": "This field is required.",
+            "id": "resume",
+            "inputType": "fileUpload",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "1563d50d3bc7",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "6b3e6785bd72",
+                    "_type": "span",
+                    "text": "Resume"
+                  }
+                ],
+                "style": "normal"
+              }
+            ],
+            "limitedFileType": ".pdf, .doc, .docx"
+          },
+          {
+            "_key": "8a8713643e00",
+            "_type": "inputsListItem",
+            "checkboxesList": [
+              {
+                "_key": "ea9d76dd425e",
+                "_type": "checkboxesListItem",
+                "checkbox": "Yes",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDU1"
+                }
+              },
+              {
+                "_key": "1a5af431019e",
+                "_type": "checkboxesListItem",
+                "checkbox": "No",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDU2"
+                }
+              }
+            ],
+            "errorMessage": "This field is required.",
+            "id": "Q3VzdG9tRmllbGRDYXRlZ29yeTozMzA1MDE=",
+            "inputType": "singleSelectField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "7ee332fb9722",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "90d6bdaf64d6",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Are you active military?"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ]
+          },
+          {
+            "_key": "5006715091b3",
+            "_type": "inputsListItem",
+            "checkboxesList": [
+              {
+                "_key": "4f70220b4621",
+                "_type": "checkboxesListItem",
+                "checkbox": "Yes",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDU3"
+                }
+              },
+              {
+                "_key": "1e1a4d8cde5c",
+                "_type": "checkboxesListItem",
+                "checkbox": "No",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDU4"
+                }
+              }
+            ],
+            "errorMessage": "This field is required.",
+            "id": "Q3VzdG9tRmllbGRDYXRlZ29yeTozMzA1MDI=",
+            "inputType": "singleSelectField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "b0af28abbe31",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "bef62ddcfe3d",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Are you currently within your 180 days of separation?"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ]
+          },
+          {
+            "_key": "239058772c71",
+            "_type": "inputsListItem",
+            "checkboxesList": [
+              {
+                "_key": "2c38afec71ca",
+                "_type": "checkboxesListItem",
+                "checkbox": "Costa Mesa, CA",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDU5"
+                }
+              },
+              {
+                "_key": "6d6c4a2c55e1",
+                "_type": "checkboxesListItem",
+                "checkbox": "Boston, MA",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDYw"
+                }
+              },
+              {
+                "_key": "788bc4959bfc",
+                "_type": "checkboxesListItem",
+                "checkbox": "Seattle, WA",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDYx"
+                }
+              },
+              {
+                "_key": "966585b8dd96",
+                "_type": "checkboxesListItem",
+                "checkbox": " DC",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDYy"
+                }
+              },
+              {
+                "_key": "72fa0c91ab64",
+                "_type": "checkboxesListItem",
+                "checkbox": "Atlanta, GA",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDY0"
+                }
+              },
+              {
+                "_key": "b8a1a7a17166",
+                "_type": "checkboxesListItem",
+                "checkbox": "Other",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDYz"
+                }
+              }
+            ],
+            "errorMessage": "This field is required.",
+            "id": "Q3VzdG9tRmllbGRDYXRlZ29yeTozMzA1MDM=",
+            "inputType": "multiSelectField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "0a2a8c603782",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "3e68e0706324",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "What locations are you able to do an onsite SkillBridge internship?"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ]
+          },
+          {
+            "_key": "8a58e7654753",
+            "_type": "inputsListItem",
+            "checkboxesList": [
+              {
+                "_key": "d8f77fbef2a8",
+                "_type": "checkboxesListItem",
+                "checkbox": "Software Engineering",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDMx"
+                }
+              },
+              {
+                "_key": "71d18251acd2",
+                "_type": "checkboxesListItem",
+                "checkbox": "Robotics Software Engineer",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDMy"
+                }
+              },
+              {
+                "_key": "e29301ddf1b2",
+                "_type": "checkboxesListItem",
+                "checkbox": "Product Manager",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDMz"
+                }
+              },
+              {
+                "_key": "dc5c0f1219db",
+                "_type": "checkboxesListItem",
+                "checkbox": "Mechanical Engineer",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDM0"
+                }
+              },
+              {
+                "_key": "ca7a643aebfe",
+                "_type": "checkboxesListItem",
+                "checkbox": "Electrical Engineer",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDM1"
+                }
+              },
+              {
+                "_key": "1303f055b099",
+                "_type": "checkboxesListItem",
+                "checkbox": "Flight Engineer",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDM2"
+                }
+              },
+              {
+                "_key": "059948c65b03",
+                "_type": "checkboxesListItem",
+                "checkbox": " Manufacturing",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDM3"
+                }
+              },
+              {
+                "_key": "c243a31f1fe8",
+                "_type": "checkboxesListItem",
+                "checkbox": " Program Manager",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDM4"
+                }
+              },
+              {
+                "_key": "e57cc136f1e6",
+                "_type": "checkboxesListItem",
+                "checkbox": "Design",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDM5"
+                }
+              },
+              {
+                "_key": "ed74bd3d6b28",
+                "_type": "checkboxesListItem",
+                "checkbox": "Finance",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDQw"
+                }
+              },
+              {
+                "_key": "f0d3f24ce41a",
+                "_type": "checkboxesListItem",
+                "checkbox": "Marketing",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDQx"
+                }
+              },
+              {
+                "_key": "5945cbe4bfb3",
+                "_type": "checkboxesListItem",
+                "checkbox": "Operations",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDQy"
+                }
+              },
+              {
+                "_key": "752efbea0e8a",
+                "_type": "checkboxesListItem",
+                "checkbox": "People",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDQz"
+                }
+              },
+              {
+                "_key": "65ed3fbd9315",
+                "_type": "checkboxesListItem",
+                "checkbox": "Sales",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246ODg3MDQ0"
+                }
+              }
+            ],
+            "errorMessage": "This field is required.",
+            "id": "Q3VzdG9tRmllbGRDYXRlZ29yeTozMzA0OTU=",
+            "inputType": "multiSelectField",
+            "isEmail": false,
+            "isRequired": false,
+            "label": [
+              {
+                "_key": "2e893b87674b",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "50090725563d",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Job profiles that align with your background and interests?"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ]
+          },
+          {
+            "_key": "30a3ea512a07",
+            "_type": "inputsListItem",
+            "checkboxesList": [
+              {
+                "_key": "616b0228f03a",
+                "_type": "checkboxesListItem",
+                "checkbox": "Yes",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246OTAwNTkx"
+                }
+              },
+              {
+                "_key": "014340358d90",
+                "_type": "checkboxesListItem",
+                "checkbox": "No",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246OTAwNTky"
+                }
+              }
+            ],
+            "errorMessage": "This field is required.",
+            "id": "Q3VzdG9tRmllbGRDYXRlZ29yeTozMzQyOTc=",
+            "inputType": "singleSelectField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "87f8d954ad0e",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "886e33c59d26",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Are you authorized to work in the United States?"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ]
+          },
+          {
+            "_key": "1dacf2bfc0aa",
+            "_type": "inputsListItem",
+            "checkboxesList": [
+              {
+                "_key": "b8c91dbeecc6",
+                "_type": "checkboxesListItem",
+                "checkbox": "Yes",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246OTAwNTkz"
+                }
+              },
+              {
+                "_key": "2c1a1d7b645c",
+                "_type": "checkboxesListItem",
+                "checkbox": "No",
+                "checkboxId": {
+                  "_type": "slug",
+                  "current": "Q3VzdG9tRmllbGRPcHRpb246OTAwNTk0"
+                }
+              }
+            ],
+            "errorMessage": "This field is required.",
+            "id": "Q3VzdG9tRmllbGRDYXRlZ29yeTozMzQyOTg=",
+            "inputType": "singleSelectField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "03b58b4eba27",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "6b54bec7d71d",
+                    "_type": "span",
+                    "marks": [],
+                    "text": "Will you require sponsorship from PAM for employment now or in the future?"
+                  }
+                ],
+                "markDefs": [],
+                "style": "normal"
+              }
+            ]
+          },
+          {
+            "_key": "11d963cd6f3e",
+            "_type": "inputsListItem",
+            "errorMessage": "This field is required.",
+            "inputType": "checkboxField",
+            "isEmail": false,
+            "isRequired": true,
+            "label": [
+              {
+                "_key": "f1bbaff453a2",
+                "_type": "block",
+                "children": [
+                  {
+                    "_key": "9edde15f02ee",
+                    "_type": "span",
+                    "text": "By submitting you agree to Gem's "
+                  },
+                  {
+                    "_key": "72d1824f2ec8",
+                    "_type": "span",
+                    "marks": [
+                      "dfdd002db2d5"
+                    ],
+                    "text": "terms"
+                  },
+                  {
+                    "_key": "8932e32a35cb",
+                    "_type": "span",
+                    "text": " and "
+                  },
+                  {
+                    "_key": "d426378093c0",
+                    "_type": "span",
+                    "marks": [
+                      "1b4d5b4a5f70"
+                    ],
+                    "text": "privacy policy"
+                  },
+                  {
+                    "_key": "d474b9806eb2",
+                    "_type": "span",
+                    "text": "."
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "_key": "dfdd002db2d5",
+                    "_type": "link",
+                    "href": "https://www.gem.com/compliance/terms"
+                  },
+                  {
+                    "_key": "1b4d5b4a5f70",
+                    "_type": "link",
+                    "href": "https://www.gem.com/compliance/privacy"
+                  }
+                ],
+                "style": "normal"
+              }
+            ]
+          }
+        ],
+        "recaptcha": true,
+        "submitButtonText": "Submit",
+        "trackingId": {
+          "_type": "slug",
+          "current": "skillbridge"
+        }
+      },
+      "formId": {
+        "_type": "slug",
+        "current": "UHJvamVjdDoxMTU4MjM4"
+      }
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "skillbridge"
+  },
+  "title": "SkillBridge",
+  "path": "skillbridge"
+}

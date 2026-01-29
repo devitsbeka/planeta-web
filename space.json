@@ -1,0 +1,118 @@
+{
+  "_createdAt": "2026-01-27T00:00:00Z",
+  "_id": "dale-resume-001",
+  "_rev": "DALE-RS001",
+  "_type": "page",
+  "_updatedAt": "2026-01-27T00:00:00Z",
+  "category": "solution",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "nav-slice",
+      "_type": "navColorSlice",
+      "navColorMode": "dark"
+    },
+    {
+      "_key": "hero-slice",
+      "_type": "pageHero",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "shortTitle": "Resume Builder",
+      "title": "ATS-Optimized Resume Builder"
+    },
+    {
+      "_key": "headline-slice",
+      "_type": "headlineSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "headline": "Create resumes that get noticed. Dale's AI-powered resume builder optimizes your profile for Applicant Tracking Systems while showcasing your unique skills and experience.",
+      "subheadline": "RESUME & PROFILE"
+    },
+    {
+      "_key": "products-section",
+      "_type": "featureSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "features": [
+        {
+          "_key": "feat-ats-optimization",
+          "_type": "featureSliceBlock",
+          "headline": "ATS Optimization",
+          "subheadline": "BEAT THE BOTS",
+          "description": [
+            {
+              "_key": "desc-1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-1",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "AI analyzes job descriptions and optimizes your resume with the right keywords, formatting, and structure to pass Applicant Tracking Systems. Increase your chances of reaching human recruiters."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "feat-smart-templates",
+          "_type": "featureSliceBlock",
+          "headline": "Smart Templates",
+          "subheadline": "PROFESSIONAL DESIGN",
+          "description": [
+            {
+              "_key": "desc-2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-2",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Choose from industry-specific templates designed by professional recruiters. Each template is optimized for your target role and automatically adjusts to highlight your strongest qualifications."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "feat-ai-writing",
+          "_type": "featureSliceBlock",
+          "headline": "AI Writing Assistant",
+          "subheadline": "PERFECT DESCRIPTIONS",
+          "description": [
+            {
+              "_key": "desc-3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-3",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Get AI-powered suggestions for bullet points and achievement statements. Transform basic job duties into compelling accomplishments that demonstrate your impact."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "resume-builder"
+  },
+  "title": "Resume Builder",
+  "path": "resume-builder"
+}

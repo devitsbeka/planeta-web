@@ -1,0 +1,118 @@
+{
+  "_createdAt": "2026-01-27T00:00:00Z",
+  "_id": "dale-recruiter-001",
+  "_rev": "DALE-RC001",
+  "_type": "page",
+  "_updatedAt": "2026-01-27T00:00:00Z",
+  "category": "solution",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "nav-slice",
+      "_type": "navColorSlice",
+      "navColorMode": "dark"
+    },
+    {
+      "_key": "hero-slice",
+      "_type": "pageHero",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "shortTitle": "Recruiter Tools",
+      "title": "Intelligent Recruitment Platform"
+    },
+    {
+      "_key": "headline-slice",
+      "_type": "headlineSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "headline": "Find and hire top talent faster. Dale's recruiter tools streamline your hiring process with AI-powered candidate sourcing, intelligent screening, and automated workflows.",
+      "subheadline": "RECRUITMENT SOLUTIONS"
+    },
+    {
+      "_key": "products-section",
+      "_type": "featureSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "features": [
+        {
+          "_key": "feat-sourcing",
+          "_type": "featureSliceBlock",
+          "headline": "AI Candidate Sourcing",
+          "subheadline": "SMART TALENT DISCOVERY",
+          "description": [
+            {
+              "_key": "desc-1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-1",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Automatically discover qualified candidates from Dale's global talent pool. AI matching ensures you reach professionals with the exact skills and experience your role requires."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "feat-ats",
+          "_type": "featureSliceBlock",
+          "headline": "Applicant Tracking System",
+          "subheadline": "STREAMLINED WORKFLOW",
+          "description": [
+            {
+              "_key": "desc-2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-2",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Manage your entire recruitment pipeline in one place. Track applications, schedule interviews, collaborate with your team, and make data-driven hiring decisions."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "feat-analytics",
+          "_type": "featureSliceBlock",
+          "headline": "Hiring Analytics",
+          "subheadline": "DATA-DRIVEN INSIGHTS",
+          "description": [
+            {
+              "_key": "desc-3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "span-3",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Track time-to-hire, source quality, and recruiter performance. Identify bottlenecks in your hiring funnel and optimize your recruitment strategy with real-time analytics."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "recruiter-tools"
+  },
+  "title": "Recruiter Tools",
+  "path": "recruiter-tools"
+}

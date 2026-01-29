@@ -1,0 +1,164 @@
+{
+  "_createdAt": "2026-01-27T00:00:00Z",
+  "_id": "pam-anvil-001",
+  "_rev": "PAM-ANV001",
+  "_type": "page",
+  "_updatedAt": "2026-01-27T00:00:00Z",
+  "category": "product",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "header-slice",
+      "_type": "productHeaderSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "column1": [
+        {
+          "_key": "col1-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span1",
+              "_type": "span",
+              "marks": [],
+              "text": "Enterprise Observability Platform"
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "col1-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span2",
+              "_type": "span",
+              "marks": [],
+              "text": "[EOP]"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "column2": [
+        {
+          "_key": "col2-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span3",
+              "_type": "span",
+              "marks": [],
+              "text": "Anvil Monitor provides comprehensive observability across your entire infrastructure with unified metrics, logs, and distributed tracing."
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "col2-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span4",
+              "_type": "span",
+              "marks": [],
+              "text": "Real-time dashboards, intelligent alerting, and deep analytics help you understand system health and troubleshoot issues before they impact customers."
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        }
+      ],
+      "title": "Anvil Monitor"
+    },
+    {
+      "_key": "qualities-slice",
+      "_type": "productQualitiesSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "cardColor": {
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "qualities": [
+        {
+          "_key": "qual-1",
+          "_type": "productQuality",
+          "description": "Ingest millions of metrics, log lines, and traces per second. Purpose-built time-series database with intelligent data compression and retention policies.",
+          "title": "High-Volume Ingestion"
+        },
+        {
+          "_key": "qual-2",
+          "_type": "productQuality",
+          "description": "Correlate metrics, logs, and traces across all services. OpenTelemetry native with automatic instrumentation for popular frameworks.",
+          "title": "Distributed Tracing"
+        },
+        {
+          "_key": "qual-3",
+          "_type": "productQuality",
+          "description": "Machine learning-powered anomaly detection and predictive alerting. Reduce alert fatigue with intelligent alert grouping and correlation.",
+          "title": "Intelligent Alerting"
+        },
+        {
+          "_key": "qual-4",
+          "_type": "productQuality",
+          "description": "Query petabytes of observability data in seconds. Custom dashboards with real-time updates and collaborative sharing across teams.",
+          "title": "Real-Time Analytics"
+        }
+      ],
+      "title": "Observability Features"
+    },
+    {
+      "_key": "applications-slice",
+      "_type": "productApplicationSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "applications": [
+        {
+          "_key": "app-1",
+          "_type": "productApplication",
+          "description": "Monitor application performance, identify bottlenecks, and optimize user experience. Track latency, throughput, and error rates across all services.",
+          "title": "Application Performance Monitoring"
+        },
+        {
+          "_key": "app-2",
+          "_type": "productApplication",
+          "description": "Unified infrastructure monitoring for cloud, on-premise, and hybrid environments. Track resource utilization, capacity planning, and cost optimization.",
+          "title": "Infrastructure Monitoring"
+        },
+        {
+          "_key": "app-3",
+          "_type": "productApplication",
+          "description": "Rapid incident response with intelligent root cause analysis. Automated runbooks and integration with PagerDuty, Slack, and incident management tools.",
+          "title": "Incident Management"
+        }
+      ],
+      "title": "Use Cases"
+    },
+    {
+      "_key": "spacer-slice",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "xxl"
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "anvil"
+  },
+  "title": "Anvil Monitor",
+  "path": "anvil"
+}

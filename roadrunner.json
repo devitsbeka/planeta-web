@@ -1,0 +1,187 @@
+{
+  "_createdAt": "2026-01-27T00:00:00Z",
+  "_id": "pam-roadrunner-001",
+  "_rev": "PAM-RR001",
+  "_type": "page",
+  "_updatedAt": "2026-01-27T00:00:00Z",
+  "category": "product",
+  "parent": null,
+  "slices": [
+    {
+      "_key": "header-slice",
+      "_type": "productHeaderSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "column1": [
+        {
+          "_key": "col1-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span1",
+              "_type": "span",
+              "marks": [],
+              "text": "Zero-Downtime Deployment System"
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "col1-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span2",
+              "_type": "span",
+              "marks": [],
+              "text": "[ZDD]"
+            }
+          ],
+          "markDefs": [],
+          "style": "detailElios"
+        }
+      ],
+      "column2": [
+        {
+          "_key": "col2-1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span3",
+              "_type": "span",
+              "marks": [],
+              "text": "Roadrunner Deploy enables confident, high-velocity deployments with advanced strategies including blue-green, canary, and progressive rollout."
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        },
+        {
+          "_key": "col2-2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "span4",
+              "_type": "span",
+              "marks": [],
+              "text": "Intelligent traffic management, automated health checks, and instant rollback capabilities ensure your deployments never impact customer experience."
+            }
+          ],
+          "markDefs": [],
+          "style": "detail"
+        }
+      ],
+      "title": "Roadrunner Deploy"
+    },
+    {
+      "_key": "variations-slice",
+      "_type": "productVariationsSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "variations": [
+        {
+          "_key": "var-standard",
+          "_type": "productVariation",
+          "description": "Standard deployment orchestration for microservices and containerized applications. Supports Kubernetes, ECS, and VM-based deployments.",
+          "title": "Roadrunner Standard"
+        },
+        {
+          "_key": "var-edge",
+          "_type": "productVariation",
+          "description": "Edge-optimized deployment for CDN and edge computing workloads. Deploy to 200+ global edge locations with sub-second propagation.",
+          "title": "Roadrunner Edge"
+        }
+      ],
+      "title": "Deployment Variants"
+    },
+    {
+      "_key": "qualities-slice",
+      "_type": "productQualitiesSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "cardColor": {
+        "hex": "#FFFFFF",
+        "name": "White"
+      },
+      "qualities": [
+        {
+          "_key": "qual-1",
+          "_type": "productQuality",
+          "description": "Choose from blue-green, canary, linear, or custom progressive rollout strategies. Automated traffic shifting based on health metrics.",
+          "title": "Advanced Deployment Strategies"
+        },
+        {
+          "_key": "qual-2",
+          "_type": "productQuality",
+          "description": "Continuous health monitoring during deployments. Automatic rollback on error rate spikes, latency increases, or custom metric thresholds.",
+          "title": "Automatic Rollback"
+        },
+        {
+          "_key": "qual-3",
+          "_type": "productQuality",
+          "description": "Sophisticated traffic routing with A/B testing, feature flags, and gradual rollout capabilities. Test in production safely.",
+          "title": "Traffic Management"
+        },
+        {
+          "_key": "qual-4",
+          "_type": "productQuality",
+          "description": "Real-time deployment metrics and visualization. Track deployment velocity, success rates, and MTTR across all services.",
+          "title": "Deployment Analytics"
+        }
+      ],
+      "title": "Deployment Features"
+    },
+    {
+      "_key": "applications-slice",
+      "_type": "productApplicationSlice",
+      "backgroundColor": {
+        "hex": "#F1F0EA",
+        "name": "Sand"
+      },
+      "applications": [
+        {
+          "_key": "app-1",
+          "_type": "productApplication",
+          "description": "Deploy microservices to Kubernetes with confidence. Automated canary analysis and progressive traffic shifting minimize risk.",
+          "title": "Microservices Deployment"
+        },
+        {
+          "_key": "app-2",
+          "_type": "productApplication",
+          "description": "Update serverless functions and edge workers globally with zero downtime. Instant rollback across all edge locations.",
+          "title": "Serverless & Edge"
+        },
+        {
+          "_key": "app-3",
+          "_type": "productApplication",
+          "description": "Coordinate complex multi-service deployments. Dependency management and orchestrated rollout across service boundaries.",
+          "title": "Multi-Service Orchestration"
+        }
+      ],
+      "title": "Use Cases"
+    },
+    {
+      "_key": "spacer-slice",
+      "_type": "spacerSlice",
+      "backgroundColor": {
+        "hex": "#010101",
+        "name": "Black"
+      },
+      "horizontalRule": false,
+      "spacerHeight": "xxl"
+    }
+  ],
+  "slug": {
+    "_type": "slug",
+    "current": "roadrunner"
+  },
+  "title": "Roadrunner Deploy",
+  "path": "roadrunner"
+}
